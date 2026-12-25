@@ -1,31 +1,17 @@
 /** @type {import('tailwindcss').Config} */
+const names = ['page', 'panel', 'ink', 'soft', 'line', 'shell', 'shell-deep', 'action', 'action-deep', 'on-action', 'tint', 'danger']
+
 export default {
-  content: [
-    "./index.html",
-    "./src/**/*.{vue,js,ts,jsx,tsx}",
-  ],
+  // Touch screens keep :hover after a tap, so only use hover styles with a real pointer.
+  future: { hoverOnlyWhenSupported: true },
+  content: ['./index.html', './src/**/*.{vue,js}'],
+  // Colours are CSS variables in src/style.css, so dark mode changes them in one place.
   theme: {
     extend: {
-      colors: {
-        navy: {
-          50: '#f0f4f8',
-          100: '#d9e2ec',
-          200: '#bcccdc',
-          300: '#9fb3c8',
-          400: '#829ab1',
-          500: '#627d98',
-          600: '#486581',
-          700: '#334e68',
-          800: '#243b53',
-          900: '#102a43',
-        },
-        gold: {
-          400: '#d4a017',
-          500: '#b8860b',
-          600: '#9a6d00',
-        },
-      },
-    },
+      colors: Object.fromEntries(names.map((name) => [name, `var(--${name})`])),
+      // Atkinson Hyperlegible for English, Mukta for Marathi.
+      fontFamily: { sans: ['"Atkinson Hyperlegible Next Variable"', 'Mukta', '"Segoe UI"', 'sans-serif'] }
+    }
   },
-  plugins: [],
+  plugins: []
 }

@@ -1,323 +1,336 @@
 <template>
-  <div class="flex h-screen bg-gray-50 text-slate-800">
-    <!-- Sidebar -->
-    <div class="w-72 bg-navy-900 text-navy-100 flex flex-col border-r border-navy-800">
-      <div class="px-5 py-5 border-b border-navy-700">
-        <div class="text-white font-semibold text-lg tracking-wide">Scheme Assistant</div>
-        <div class="text-navy-300 text-xs mt-0.5">Government Schemes Chatbot</div>
-      </div>
+  <div class="flex h-full">
+    <ChatSidebar class="hidden w-72 flex-none md:flex" v-bind="sidebar" v-on="sidebarEvents" />
+    <dialog ref="drawer" class="drawer" aria-label="Chats" @click.self="closeDrawer">
+      <ChatSidebar v-bind="sidebar" v-on="sidebarEvents" />
+    </dialog>
 
-      <!-- Chat history -->
-      <div class="flex-1 overflow-y-auto custom-scroll py-2">
-        <div
-          v-for="(chat, index) in chats"
-          :key="chat.id"
-          class="group flex items-center justify-between px-4 py-2.5 mx-2 my-0.5 rounded cursor-pointer transition-colors"
-          :class="activeChatIndex === index ? 'bg-navy-700 text-white' : 'text-navy-200 hover:bg-navy-800'"
-        >
-          <div @click="switchChat(index)" class="flex items-center gap-2.5 flex-1 truncate">
-            <svg class="w-4 h-4 flex-shrink-0 opacity-70" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-            <span class="truncate text-sm">Session {{ index + 1 }}</span>
-          </div>
-          <button
-            @click.stop="deleteChat(index)"
-            class="ml-2 text-navy-400 hover:text-red-300 transition opacity-0 group-hover:opacity-100"
-            title="Delete chat"
-          >
-            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <path d="M3 6h18M8 6V4a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2m3 0-1 14a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1L5 6h14Z" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </button>
-        </div>
-      </div>
-
-      <!-- New chat -->
-      <div class="p-4 border-t border-navy-700">
-        <button
-          @click="newChat"
-          class="w-full py-2.5 rounded font-medium text-sm tracking-wide transition-colors bg-navy-700 hover:bg-navy-600 text-white flex items-center justify-center gap-2"
-        >
-          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M12 5v14M5 12h14" stroke-linecap="round"/>
-          </svg>
-          New Conversation
+    <main class="flex min-w-0 flex-1 flex-col">
+      <header class="flex items-center gap-2 border-b border-line pb-2 pl-2 pr-4 pt-[max(0.5rem,env(safe-area-inset-top))] md:pl-6">
+        <button type="button" class="icon-button press hover:bg-panel md:hidden" aria-label="Open chat list" @click="drawer.showModal()">
+          <Icon name="menu" />
         </button>
-      </div>
-    </div>
-
-    <!-- Main Chat Window -->
-    <div class="flex-1 flex flex-col">
-      <!-- Header -->
-      <div class="px-6 py-4 bg-white border-b border-gray-200 flex justify-between items-center shadow-sm sticky top-0 z-10">
-        <div>
-          <h1 class="font-semibold text-base text-navy-900">Session {{ activeChatIndex + 1 }}</h1>
-          <p class="text-xs text-gray-400 mt-0.5">Ask about government schemes, eligibility, or benefits</p>
+        <div class="flex min-w-0 flex-1 items-center">
+          <RenameInput v-if="renaming === 'header'" class="max-w-md" :title="nameOf(active)"
+            @save="renameChat(active.id, $event)" @cancel="renaming = null" />
+          <template v-else>
+            <h1 class="truncate text-lg font-bold">{{ nameOf(active) }}</h1>
+            <button type="button" class="icon-button press text-soft hover:text-ink max-sm:hidden" aria-label="Rename this chat" title="Rename"
+              @click="renaming = 'header'">
+              <Icon name="pencil" class="!h-4 !w-4" />
+            </button>
+          </template>
         </div>
-        <div class="flex items-center gap-3">
-          <label class="text-xs text-gray-500 hidden sm:inline">Language</label>
-          <select
-            v-model="speechLang"
-            class="text-sm text-navy-800 border border-gray-300 rounded px-2 py-1.5 bg-white focus:outline-none focus:ring-2 focus:ring-navy-500"
-          >
-            <option value="en-IN">English</option>
-            <option value="mr-IN">Marathi</option>
-          </select>
-          <button
-            @click="endChat"
-            class="px-3.5 py-1.5 rounded text-sm font-medium border border-gray-300 text-gray-600 hover:bg-gray-100 transition-colors"
-          >
-            End Chat
-          </button>
-        </div>
-      </div>
+        <button type="button" class="icon-button press text-soft hover:bg-panel hover:text-ink" @click="toggleTheme"
+          :aria-label="themeLabel" :title="themeLabel">
+          <Icon :name="theme === 'dark' ? 'sun' : 'moon'" />
+        </button>
+        <select v-model="speechLang" aria-label="Question language"
+          class="h-11 rounded-lg border border-line bg-page px-2 text-base">
+          <option value="en-IN">English</option>
+          <option value="mr-IN">मराठी</option>
+        </select>
+        <button type="button" :disabled="!active.messages.length || loadingId === active.id"
+          class="outline-button press hidden sm:block" @click="endChat">
+          End chat
+        </button>
+      </header>
 
-      <!-- Messages -->
-      <div ref="chatWindow" class="flex-1 overflow-y-auto p-6 space-y-4 bg-gray-50 custom-scroll">
-        <div
-          v-if="!(chats[activeChatIndex]?.messages || []).length"
-          class="h-full flex flex-col items-center justify-center text-center text-gray-400"
-        >
-          <svg class="w-10 h-10 mb-3 text-navy-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-          <p class="text-sm">Ask a question to begin, e.g. "schemes for farmers in Patna"</p>
-        </div>
+      <div ref="chatWindow" class="scroller flex-1 overflow-y-auto [scrollbar-gutter:stable_both-edges]">
+        <section v-if="!active.messages.length" class="mx-auto max-w-3xl px-5 py-10 sm:py-14">
+          <h2 class="text-3xl font-bold leading-tight sm:text-4xl">What do you need help with?</h2>
+          <p class="mt-3 max-w-[60ch] text-lg leading-relaxed text-soft">
+            Say who you are, where you live or what you need. Each milestone shows how far a scheme reaches.
+          </p>
+          <ul class="mt-8">
+            <li v-for="example in EXAMPLES" :key="example.question" class="border-b border-line first:border-t">
+              <button type="button" :disabled="!!loadingId" @click="ask(example.question)"
+                class="flex w-full items-center gap-5 px-2 py-4 text-left transition-colors duration-150 hover:bg-panel active:bg-panel disabled:opacity-50">
+                <Milestone class="h-[87px] w-[72px] flex-none" :reach="example.reach" :text="example.place" />
+                <span>
+                  <span class="block text-lg font-bold text-action">{{ example.question }}</span>
+                  <span class="text-soft">{{ example.hint }}</span>
+                </span>
+              </button>
+            </li>
+          </ul>
+          <p class="mt-6 text-[15px] text-soft">This is sample data. Check with the department before you apply.</p>
+        </section>
 
-        <div
-          v-for="(msg, idx) in chats[activeChatIndex]?.messages || []"
-          :key="idx"
-          class="flex items-end gap-2.5 animate-message-in"
-          :class="msg.sender === 'user' ? 'flex-row-reverse' : ''"
-        >
-          <div
-            class="w-7 h-7 rounded-full flex items-center justify-center text-[11px] font-semibold flex-shrink-0"
-            :class="msg.sender === 'user' ? 'bg-navy-700 text-white' : 'bg-navy-100 text-navy-700'"
-          >
-            {{ msg.sender === 'user' ? 'You' : 'AI' }}
-          </div>
-          <div class="max-w-xs md:max-w-md lg:max-w-lg">
-            <div
-              class="px-4 py-2.5 rounded-lg text-sm md:text-base shadow-sm"
-              :class="[
-                msg.sender === 'user'
-                  ? 'bg-navy-700 text-white rounded-br-sm'
-                  : msg.type === 'error'
-                    ? 'bg-red-50 text-red-700 border border-red-200 rounded-bl-sm'
-                    : 'bg-white text-slate-800 border border-gray-200 rounded-bl-sm'
-              ]"
-            >
-              <template v-if="msg.type === 'list'">
-                <ul class="list-disc pl-5 space-y-1">
-                  <li v-for="(item, i) in Array.isArray(msg.text) ? msg.text : JSON.parse(msg.text)" :key="i">
-                    {{ item }}
-                  </li>
-                </ul>
-              </template>
-              <template v-else>
-                <p class="whitespace-pre-wrap">{{ msg.text }}</p>
-              </template>
-            </div>
-            <div
-              class="text-xs text-gray-400 mt-1"
-              :class="msg.sender === 'user' ? 'text-right' : 'text-left'"
-            >
-              {{ msg.time }}
+        <div v-else ref="messageList" class="mx-auto max-w-3xl space-y-8 px-5 py-8" aria-live="polite">
+          <ChatMessage v-for="(message, i) in active.messages" :key="`${active.id}-${i}`" :message="message" :busy="!!loadingId"
+            :fresh="message.sender === 'bot' && arrived === `${active.id}-${i}`"
+            @ask="ask" @retry="retry" />
+          <div v-if="loadingId === active.id" role="status">
+            <p class="text-soft">{{ slow ? 'Still working. The first answer can take a minute or two.' : 'Searching the schemes…' }}</p>
+            <div v-for="i in 3" :key="i" class="flex gap-4 border-b border-line py-4" aria-hidden="true">
+              <div class="skeleton h-[58px] w-12 !rounded-t-full"></div>
+              <div class="flex-1 space-y-2.5 pt-1">
+                <div class="skeleton h-4 w-3/5"></div>
+                <div class="skeleton h-3.5 w-4/5"></div>
+                <div class="skeleton h-3.5 w-2/5"></div>
+              </div>
             </div>
           </div>
         </div>
-
-        <!-- Typing indicator -->
-        <div v-if="loading" class="flex items-end gap-2.5">
-          <div class="w-7 h-7 rounded-full flex items-center justify-center text-[11px] font-semibold bg-navy-100 text-navy-700 flex-shrink-0">
-            AI
-          </div>
-          <div class="px-4 py-3 rounded-lg bg-white border border-gray-200 shadow-sm rounded-bl-sm flex items-center gap-1">
-            <span class="w-1.5 h-1.5 rounded-full bg-navy-400 typing-dot" style="animation-delay: 0ms"></span>
-            <span class="w-1.5 h-1.5 rounded-full bg-navy-400 typing-dot" style="animation-delay: 150ms"></span>
-            <span class="w-1.5 h-1.5 rounded-full bg-navy-400 typing-dot" style="animation-delay: 300ms"></span>
-          </div>
-        </div>
       </div>
 
-      <!-- Input -->
-      <form @submit.prevent="sendQuestion" class="p-4 border-t border-gray-200 bg-white sticky bottom-0">
-        <div class="flex items-center gap-2">
-          <input
-            v-model="question"
-            type="text"
-            :disabled="loading"
-            placeholder="Type or speak your question..."
-            class="flex-1 border border-gray-300 rounded-lg px-4 py-2.5 text-sm focus:ring-2 focus:ring-navy-500 focus:border-navy-500 focus:outline-none disabled:bg-gray-50 disabled:text-gray-400"
-          />
-          <button
-            type="button"
-            @click="toggleListening"
-            :disabled="loading"
-            class="p-2.5 rounded-lg border transition-colors disabled:opacity-50"
-            :class="listening ? 'bg-red-50 border-red-300 text-red-600' : 'border-gray-300 text-navy-700 hover:bg-gray-100'"
-            :title="listening ? 'Stop Listening' : 'Start Listening'"
-          >
-            <span v-if="listening" class="relative flex w-5 h-5 items-center justify-center">
-              <span class="absolute inline-flex h-full w-full rounded-full bg-red-400 opacity-60 animate-ping"></span>
-              <svg class="relative w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
-                <rect x="9" y="2" width="6" height="12" rx="3"/>
-                <path d="M5 11a7 7 0 0 0 14 0M12 18v3" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/>
-              </svg>
-            </span>
-            <svg v-else class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
-              <rect x="9" y="2" width="6" height="12" rx="3"/>
-              <path d="M5 11a7 7 0 0 0 14 0M12 18v3" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/>
-            </svg>
+      <form class="relative mx-auto w-full max-w-3xl px-4 pb-[max(1rem,env(safe-area-inset-bottom))] pt-2" @submit.prevent="ask(question)">
+        <!-- Floats over the chat, so nothing moves when it appears. -->
+        <div role="status" class="pointer-events-none absolute inset-x-0 bottom-full flex justify-center">
+          <Transition name="toast">
+            <div v-if="deleted" class="pointer-events-auto flex items-center gap-2 rounded-lg bg-ink pl-4 pr-1 text-page shadow-lg">
+              Chat deleted
+              <button type="button" class="press h-11 px-3 font-semibold underline" @click="undoDelete">Undo</button>
+            </div>
+          </Transition>
+        </div>
+        <div class="flex items-end gap-1 rounded-xl border-2 border-line bg-page p-1 transition-colors duration-150 focus-within:border-action">
+          <textarea id="question" ref="questionBox" v-model="question" rows="1" aria-label="Your question" enterkeyhint="send"
+            :placeholder="listening ? 'Listening…' : 'Ask about a scheme'" @keydown.enter.exact="sendOnEnter"
+            class="scroller max-h-36 min-w-0 flex-1 resize-none bg-transparent px-3 py-2.5 leading-6 outline-none placeholder:text-soft"></textarea>
+          <button v-if="recognition" type="button" class="icon-button press" :disabled="!!loadingId" :aria-pressed="listening"
+            :class="listening ? 'bg-danger text-page' : 'text-soft hover:bg-panel'"
+            :aria-label="listening ? 'Stop listening' : 'Speak your question'" @click="toggleListening">
+            <Icon name="mic" />
           </button>
-          <button
-            type="submit"
-            :disabled="loading"
-            class="px-5 py-2.5 rounded-lg font-medium text-sm transition-colors bg-navy-700 hover:bg-navy-600 disabled:bg-navy-300 text-white flex items-center gap-2"
-          >
-            Send
-            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
+          <button type="submit" class="icon-button press bg-action text-on-action hover:bg-action-deep" aria-label="Send"
+            :disabled="!!loadingId || !question.trim()">
+            <Icon name="send" />
           </button>
         </div>
-        <p v-if="listening" class="text-xs text-red-500 mt-1.5 flex items-center gap-1">
-          <span class="w-1.5 h-1.5 rounded-full bg-red-500"></span>
-          Listening…
-        </p>
       </form>
-    </div>
+    </main>
   </div>
 </template>
 
 <script setup>
-import { ref, watch, nextTick } from 'vue'
+import { computed, nextTick, ref, watch } from 'vue'
 import axios from 'axios'
-
-const question = ref('')
-const speechLang = ref('en-IN')
-const listening = ref(false)
-const isSpeechInput = ref(false)
-const loading = ref(false)
+import ChatMessage from './ChatMessage.vue'
+import ChatSidebar from './ChatSidebar.vue'
+import Icon from './Icon.vue'
+import Milestone from './Milestone.vue'
+import RenameInput from './RenameInput.vue'
+import { theme, toggleTheme } from '../theme'
 
 const API_URL = import.meta.env.VITE_API_URL || 'http://127.0.0.1:5000'
+const STORAGE_KEY = 'scheme_assistant_chats'
+const EXAMPLES = [
+  { reach: 'local', place: 'Patna', question: 'Schemes for farmers in Patna', hint: 'For one city or district' },
+  { reach: 'state', place: 'Bihar', question: 'Compare farmer schemes in Bihar and Maharashtra', hint: 'For a whole state' },
+  { reach: 'national', place: 'India', question: 'Central schemes for widows', hint: 'For the whole country' }
+]
 
-const chats = ref([{ id: Date.now(), messages: [] }])
-const activeChatIndex = ref(0)
-
-let recognition = null
+const chats = ref(loadChats())
+const activeId = ref(chats.value.at(-1).id)
+const active = computed(() => chats.value.find((c) => c.id === activeId.value))
+const loadingId = ref(null) // the chat waiting for a reply
+const renaming = ref(null) // a chat id in the sidebar, or 'header'
+const deleted = ref(null)
+const themeLabel = computed(() => `Switch to ${theme.value === 'dark' ? 'light' : 'dark'} mode`)
+const drawer = ref(null)
+const question = ref('')
+const speechLang = ref('en-IN')
 const chatWindow = ref(null)
+const messageList = ref(null)
+const arrived = ref(null) // key of the answer that just came in
+const questionBox = ref(null)
+const slow = ref(false) // the current reply is taking a while
 
-watch(
-  [() => chats.value[activeChatIndex.value]?.messages, loading],
-  async () => {
-    await nextTick()
-    if (chatWindow.value) {
-      chatWindow.value.scrollTop = chatWindow.value.scrollHeight
+// ---------- Chats ----------
+
+function loadChats() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY))
+    if (saved?.length) return saved
+  } catch {
+    // Unreadable data: start fresh.
+  }
+  return [emptyChat()]
+}
+
+function emptyChat() {
+  return { id: Date.now(), title: '', messages: [] }
+}
+
+function saveChats() {
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(chats.value))
+}
+
+// The user's own name for a chat, or else its first question.
+function nameOf(chat) {
+  const first = chat.messages.find((m) => m.sender === 'user')?.text.slice(0, 60) || 'New chat'
+  return chat.title || first[0].toUpperCase() + first.slice(1)
+}
+
+function renameChat(id, title) {
+  chats.value.find((c) => c.id === id).title = title.trim()
+  renaming.value = null
+  saveChats()
+}
+
+function openChat(id) {
+  activeId.value = id
+  renaming.value = null
+  arrived.value = null
+  closeDrawer()
+}
+
+function closeDrawer() {
+  drawer.value.close()
+}
+
+function newChat() {
+  let chat = chats.value.find((c) => !c.messages.length && !c.title)
+  if (!chat) {
+    chat = emptyChat()
+    chats.value.push(chat)
+    saveChats()
+  }
+  openChat(chat.id)
+  // On a phone this would open the keyboard over the examples.
+  if (matchMedia('(pointer: fine)').matches) questionBox.value.focus()
+}
+
+let undoTimer = null
+function deleteChat(id) {
+  const index = chats.value.findIndex((c) => c.id === id)
+  const [chat] = chats.value.splice(index, 1)
+  if (!chats.value.length) chats.value.push(emptyChat())
+  if (activeId.value === id) activeId.value = chats.value[Math.min(index, chats.value.length - 1)].id
+  saveChats()
+  if (!chat.messages.length && !chat.title) return
+  deleted.value = { chat, index }
+  clearTimeout(undoTimer)
+  undoTimer = setTimeout(() => (deleted.value = null), 8000)
+}
+
+function undoDelete() {
+  const { chat, index } = deleted.value
+  chats.value.splice(index, 0, chat)
+  deleted.value = null
+  openChat(chat.id)
+  saveChats()
+}
+
+const sidebar = computed(() => ({
+  chats: chats.value.map((c) => ({ id: c.id, name: nameOf(c) })).reverse(),
+  activeId: activeId.value,
+  renamingId: renaming.value === 'header' ? null : renaming.value
+}))
+const sidebarEvents = {
+  new: newChat,
+  select: openChat,
+  delete: deleteChat,
+  close: closeDrawer,
+  rename: renameChat,
+  'rename-start': (id) => (renaming.value = id),
+  'rename-end': () => (renaming.value = null)
+}
+
+// ---------- Questions ----------
+
+function addMessage(chat, message) {
+  const time = new Date().toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })
+  chat.messages.push({ type: 'text', time, ...message })
+  saveChats()
+}
+
+// The last few question/answer pairs, so follow-ups like "the first one" work.
+function recentHistory(messages) {
+  const turns = []
+  messages.forEach((msg, i) => {
+    const reply = messages[i + 1]
+    if (msg.sender === 'user' && reply?.sender === 'bot' && reply.type === 'text') {
+      turns.push({
+        question: msg.text,
+        answer: reply.text,
+        schemes: (reply.schemes || []).slice(0, 5).map((s) => s.name)
+      })
     }
-  }
-)
+  })
+  return turns.slice(-3)
+}
 
-// Speech recognition
-if ('webkitSpeechRecognition' in window || 'SpeechRecognition' in window) {
-  const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition
-  recognition = new SpeechRecognition()
-  recognition.interimResults = false
-  recognition.maxAlternatives = 1
+async function ask(text, spoken = false) {
+  if (!text.trim() || loadingId.value) return
+  // Keep hold of this chat: the user may switch to another while waiting.
+  const chat = active.value
+  const history = recentHistory(chat.messages)
+  addMessage(chat, { sender: 'user', text: text.trim() })
+  question.value = ''
+  loadingId.value = chat.id
+  const slowTimer = setTimeout(() => (slow.value = true), 12000)
 
-  recognition.onresult = (event) => {
-    question.value = event.results[0][0].transcript
-    listening.value = false
-    isSpeechInput.value = true
-    sendQuestion()
+  try {
+    const { data } = await axios.post(`${API_URL}/ask`, {
+      question: text,
+      history,
+      speech_mode: spoken,
+      speech_lang: speechLang.value
+    })
+    arrived.value = `${chat.id}-${chat.messages.length}`
+    addMessage(chat, { sender: 'bot', text: data.answer, schemes: data.schemes || [], mode: data.mode, showAll: false })
+  } catch (err) {
+    const fallback = err.response ? 'Something went wrong. Please try again.' : "Can't reach the backend. Check that it's running, then try again."
+    addMessage(chat, { sender: 'bot', type: 'error', text: err.response?.data?.error || fallback, question: text })
+  } finally {
+    clearTimeout(slowTimer)
+    slow.value = false
+    loadingId.value = null
   }
-  recognition.onerror = () => (listening.value = false)
+}
+
+// Ask again, replacing the failed question and its error.
+function retry(error) {
+  const { messages } = active.value
+  messages.splice(messages.indexOf(error) - 1, 2)
+  ask(error.question)
+}
+
+function sendOnEnter(event) {
+  // Enter also confirms a word while typing Marathi, so don't send then.
+  if (event.isComposing || event.keyCode === 229) return
+  event.preventDefault()
+  ask(question.value)
+}
+
+// Grow the question box with its text.
+watch(question, async () => {
+  await nextTick()
+  questionBox.value.style.height = 'auto'
+  questionBox.value.style.height = `${questionBox.value.scrollHeight}px`
+})
+
+function endChat() {
+  addMessage(active.value, { sender: 'bot', text: 'This chat has been ended.' })
+}
+
+// Start at the latest question, so a long answer is read from its beginning.
+watch([activeId, () => active.value.messages.length, () => loadingId.value === activeId.value], async () => {
+  await nextTick()
+  const { messages } = active.value
+  if (!messages.length) return (chatWindow.value.scrollTop = 0)
+  const last = messages.length - 1
+  const start = messageList.value.children[messages[last - 1]?.sender === 'user' ? last - 1 : last]
+  chatWindow.value.scrollTop += start.getBoundingClientRect().top - chatWindow.value.getBoundingClientRect().top - 20
+}, { immediate: true, flush: 'post' })
+
+// ---------- Speech ----------
+
+const listening = ref(false)
+const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition
+const recognition = SpeechRecognition ? new SpeechRecognition() : null
+if (recognition) {
+  recognition.onresult = (event) => ask(event.results[0][0].transcript, true)
+  recognition.onstart = () => (listening.value = true)
   recognition.onend = () => (listening.value = false)
 }
 
 function toggleListening() {
-  if (!recognition) return alert('Speech recognition not supported')
-
-  if (listening.value) {
-    recognition.stop()
-  } else {
-    recognition.lang = speechLang.value
-    recognition.start()
-  }
-
-  listening.value = !listening.value
+  if (listening.value) return recognition.stop()
+  recognition.lang = speechLang.value
+  recognition.start()
 }
-async function sendQuestion() {
-  if (!question.value.trim() || loading.value) return
-  const userMessage = question.value
-  chats.value[activeChatIndex.value].messages.push({
-    sender: 'user',
-    text: userMessage,
-    type: 'text',
-    time: new Date().toLocaleTimeString()
-  })
-  question.value = ''
-  loading.value = true
-
-  try {
-    const res = await axios.post(`${API_URL}/ask`, {
-      question: userMessage,
-      speech_mode: isSpeechInput.value,
-      speech_lang: speechLang.value
-    })
-    const answer = res.data.answer
-    chats.value[activeChatIndex.value].messages.push({
-      sender: 'bot',
-      text: answer,
-      type: res.data.type || 'text',
-      time: new Date().toLocaleTimeString()
-    })
-    saveChats()
-  } catch (err) {
-    chats.value[activeChatIndex.value].messages.push({
-      sender: 'bot',
-      text: err.response?.data?.error || 'Something went wrong',
-      type: 'error',
-      time: new Date().toLocaleTimeString()
-    })
-  } finally {
-    isSpeechInput.value = false
-    loading.value = false
-  }
-}
-
-function newChat() {
-  chats.value.push({ id: Date.now(), messages: [] })
-  activeChatIndex.value = chats.value.length - 1
-  saveChats()
-}
-function switchChat(index) {
-  activeChatIndex.value = index
-}
-function endChat() {
-  chats.value[activeChatIndex.value].messages.push({
-    sender: 'bot',
-    text: 'This chat has been ended.',
-    type: 'text',
-    time: new Date().toLocaleTimeString()
-  })
-  saveChats()
-}
-function deleteChat(index) {
-  chats.value.splice(index, 1)
-  if (activeChatIndex.value >= chats.value.length) activeChatIndex.value = chats.value.length - 1
-  if (chats.value.length === 0) newChat()
-  saveChats()
-}
-
-// LocalStorage persistence
-function saveChats() {
-  localStorage.setItem('scheme_assistant_chats', JSON.stringify(chats.value))
-}
-function loadChats() {
-  const saved = localStorage.getItem('scheme_assistant_chats')
-  if (saved) chats.value = JSON.parse(saved)
-}
-loadChats()
 </script>
