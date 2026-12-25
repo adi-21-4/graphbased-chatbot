@@ -1,5 +1,5 @@
 /** @type {import('tailwindcss').Config} */
-const names = ['page', 'panel', 'ink', 'soft', 'line', 'shell', 'shell-deep', 'action', 'action-deep', 'on-action', 'tint', 'danger']
+const names = ['page', 'panel', 'ink', 'soft', 'line', 'edge', 'action', 'action-deep', 'on-action', 'tint', 'danger']
 
 export default {
   // Touch screens keep :hover after a tap, so only use hover styles with a real pointer.
@@ -9,8 +9,8 @@ export default {
   theme: {
     extend: {
       colors: Object.fromEntries(names.map((name) => [name, `var(--${name})`])),
-      // Atkinson Hyperlegible for English, Mukta for Marathi.
-      fontFamily: { sans: ['"Atkinson Hyperlegible Next Variable"', 'Mukta', '"Segoe UI"', 'sans-serif'] }
+      // Inter for English, Noto Sans Devanagari for Marathi.
+      fontFamily: { sans: ['"Inter Variable"', '"Noto Sans Devanagari Variable"', '"Segoe UI"', 'sans-serif'] }
     }
   },
   plugins: []

@@ -14,7 +14,7 @@ function show(name) {
 
 // Colour the phone's browser bar like the page.
 function matchBrowserBar() {
-  document.querySelector('meta[name="theme-color"]').content = getComputedStyle(document.body).backgroundColor
+  document.querySelector('meta[name="theme-color"]').content = getComputedStyle(document.documentElement).getPropertyValue('--page').trim()
 }
 matchBrowserBar()
 

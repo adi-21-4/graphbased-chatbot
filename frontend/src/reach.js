@@ -1,9 +1,8 @@
-// How far a scheme reaches. Cap colours follow Indian road milestones:
-// yellow for national highways, green for state highways, blue for city and district roads.
+// How far a scheme reaches.
 export const REACH = {
-  local: { label: 'City or district', cap: '#1f5fa8' },
-  state: { label: 'Whole state', cap: '#1e8a4c' },
-  national: { label: 'Across India', cap: '#f5b800' }
+  local: { label: 'City or district' },
+  state: { label: 'Whole state' },
+  national: { label: 'Across India' }
 }
 
 // Locations look like "Patna, Bihar", "Bihar" or "National".
@@ -13,5 +12,5 @@ export function reachOf(location) {
 }
 
 export function reachText(location) {
-  return { local: `Only in ${location}`, state: `All of ${location}`, national: 'Across India' }[reachOf(location)]
+  return { local: location, state: `All of ${location}`, national: 'Across India' }[reachOf(location)]
 }

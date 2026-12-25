@@ -260,9 +260,11 @@ frontend/
   src/components/
     Chat.vue                Main screen: sends questions, saves chats
     ChatSidebar.vue         Chat list
-    ChatMessage.vue         One question or reply, with its schemes
+    ChatMessage.vue         One question or reply
+    Composer.vue            Question box
+    SchemeList.vue          Schemes in an answer, with filters
+    Skeleton.vue            Placeholder while schemes load
     RenameInput.vue         Field for renaming a chat
-    Milestone.vue           Milestone picture showing how far a scheme reaches
     Icon.vue                Icons
 .vscode/tasks.json     "Run app" task
 ```
