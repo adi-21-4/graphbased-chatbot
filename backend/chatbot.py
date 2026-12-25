@@ -1,28 +1,32 @@
-# chatbot.py
+import truststore
+
+# Verify HTTPS against the operating system's certificates, so translation also
+# works behind antivirus or company proxies that scan HTTPS traffic.
+truststore.inject_into_ssl()
+
 from deep_translator import GoogleTranslator
 from langdetect import detect
 import pyttsx3
 
+
+class TranslationError(Exception):
+    """The question could not be translated to English."""
+
+
 def speak_text(text, lang="en"):
-    """
-    Synchronous TTS function (kept simple).
-    app.py will call this in a background thread so it does not block responses.
-    """
+    """TTS is synchronous; app.py runs it in a background thread so it doesn't block responses."""
     try:
         engine = pyttsx3.init()
         voices = engine.getProperty("voices")
 
-        # Default to first voice
         selected_voice = voices[0].id if voices else None
 
         if lang == "mr":
-            # try to find a Marathi/Hindi voice
             for v in voices:
                 if "marathi" in v.name.lower() or "hindi" in v.name.lower():
                     selected_voice = v.id
                     break
         else:
-            # prefer Indian English if available
             for v in voices:
                 if "english" in v.name.lower() and "india" in v.name.lower():
                     selected_voice = v.id
@@ -34,17 +38,11 @@ def speak_text(text, lang="en"):
         engine.say(text)
         engine.runAndWait()
     except Exception as e:
-        print("⚠️ Text-to-speech failed:", e)
+        print("Text-to-speech failed:", e)
 
 
 def handle_input(user_input: str, explicit_lang: str = None):
-    """
-    Handle text input (typed or frontend-transcribed speech).
-    Returns (original_question, translated_question, lang)
-    - original_question: the original text from frontend
-    - translated_question: English text to feed into cypher generator (if needed)
-    - lang: detected language code ('en' or 'mr', etc.)
-    """
+    """Returns (original_question, translated_question, lang) for typed or frontend-transcribed speech input."""
     if not user_input or not isinstance(user_input, str):
         return None, None, None
 
@@ -52,11 +50,9 @@ def handle_input(user_input: str, explicit_lang: str = None):
     if not question:
         return None, None, None
 
-    # exit shortcut
     if question.lower() == "exit" or "बाहेर पडा" in question:
         return "exit", None, None
 
-    # 👈 FIX: Use the explicitly provided language from the frontend
     lang = explicit_lang
     if not lang:
         try:
@@ -64,13 +60,12 @@ def handle_input(user_input: str, explicit_lang: str = None):
         except Exception:
             lang = "en"
 
-    # If Marathi is selected, translate to English for the LLM
-    if lang.startswith("mr"):  
+    if lang.startswith("mr"):
         try:
             translated_q = GoogleTranslator(source="mr", target="en").translate(question)
         except Exception as e:
-            print("⚠️ Translation failed:", e)
-            translated_q = question
+            print("Translation failed:", e)
+            raise TranslationError from e
     else:
         translated_q = question
 
