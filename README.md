@@ -333,8 +333,12 @@ frontend/
   src/api.js                Backend address
   src/theme.js              Switches and remembers light or dark mode
   src/reach.js              Works out if a scheme is local, state or national
+  src/dataset.js            How many schemes there are and when they were collected
+  src/seedScene.js          Draws the seed head in 3D with three.js: one point for each scheme
   src/components/
     Chat.vue                Main screen: sends questions, saves chats
+    SeedHead.vue            Shows the seed head: it ripples while listening, sends out a ring while searching
+    BrandMark.vue           The app's mark, a small seed head
     ChatSidebar.vue         Chat list
     ChatMessage.vue         One question or reply
     Composer.vue            Question box
