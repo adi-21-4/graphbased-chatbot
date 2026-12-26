@@ -318,6 +318,32 @@ class QuickPlans(unittest.TestCase):
         self.assertIsNone(assistant.quick_plan("schemes for women", history))
         self.assertIsNotNone(assistant.quick_plan("schemes for women in Goa", history))
 
+    def test_a_new_place_repeats_the_last_question_there(self):
+        history = [{"question": "schemes for farmers in Bihar", "answer": "", "schemes": []},
+                   {"question": "what about Punjab?", "answer": "", "schemes": []}]
+        self.assertEqual(assistant._whole_question("and in Goa?", history), "schemes for farmers in Goa")
+        for question, earlier in (("what about women in Goa", history), ("what about women", history), ("what about Goa", [])):
+            self.assertEqual(assistant._whole_question(question, earlier), "")
+
+    def test_questions_close_to_a_scheme_skip_the_llm(self):
+        with patch.object(meaning, "is_sure", return_value=True) as sure, \
+                patch.object(assistant, "_text_matches", return_value=["Some scheme"]):
+            plan = assistant.meaning_plan("help to buy a solar pump in Bihar", [])
+            self.assertEqual((plan["keywords"], plan["tags"], plan["locations"]), ("solar pump", [], ["Bihar"]))
+            # A whole sentence is searched by its meaning, not by its words.
+            plan = assistant.meaning_plan("my farmers pension was stopped", [])
+            self.assertEqual((plan["keywords"], plan["tags"]), ("", []))
+            self.assertEqual(assistant.meaning_plan("I am a farmer", [])["tags"], ["Farmer"])
+            for question in ("tractor schemes in Atlantis", "tractor schemes for farmers under 30", "tractor schemes for old farmers",
+                             "how many tractor schemes", "documents for a tractor", "which department has the most tractor schemes",
+                             "tractors in Bihar and Goa"):
+                self.assertIsNone(assistant.meaning_plan(question, []), question)
+            self.assertIsNone(assistant.meaning_plan("tractor schemes", [{"question": "x", "answer": "", "schemes": []}]))
+            sure.return_value = False
+            self.assertIsNone(assistant.meaning_plan("tractor schemes", []))
+            sure.side_effect = meaning.MeaningUnavailable("off")
+            self.assertIsNone(assistant.meaning_plan("tractor schemes", []))
+
 
 if __name__ == "__main__":
     unittest.main()

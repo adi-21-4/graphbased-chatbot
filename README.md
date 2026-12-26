@@ -41,7 +41,7 @@ For `schemes for farmers in Bihar`, the plan is:
 { "action": "search", "tags": ["Farmer"], "locations": ["Bihar"], "department": "", "run_by": "", "scheme_name": "", "group_by": "", "keywords": "" }
 ```
 
-**Plain questions skip the LLM.** If the code understands every word, as in the example above, it makes the plan itself in well under a second. One unknown word, a number, or a follow-up like "and for women?" sends the question to the LLM, which takes 1-2 seconds more.
+**Plain questions skip the LLM.** If the code understands every word, as in the example above, it makes the plan itself in well under a second. A question that is clearly close in meaning to some scheme, like "I want to buy a cow", skips it too and takes about 0.2 seconds. Numbers, follow-ups like "and for women?" and anything less clear go to the LLM, which takes 1-2 seconds more.
 
 **Answers come from the graph, not the data files.** Those are only read by the import script. Scheme names and eligibility data are kept in memory after first use, so restart the backend after importing.
 
@@ -244,6 +244,7 @@ Backend settings go in `backend/.env`:
 | `NEO4J_USERNAME` | `neo4j` | Neo4j user |
 | `NEO4J_PASSWORD` | `password` | Neo4j password |
 | `OLLAMA_MODEL` | `qwen2.5-coder:7b` | Model that plans searches and writes answers. Try `qwen2.5-coder:3b` on slower machines. |
+| `OLLAMA_ALL_ON_GPU` | `yes` | Puts the whole model on the graphics card, which is faster. Use `no` if the card has less than 6 GB. |
 | `EMBED_MODEL` | `embeddinggemma` | Model for search by meaning. Import again after changing it. |
 | `OLLAMA_URL` | `http://127.0.0.1:11434` | Ollama address |
 | `PORT` | `5000` | API port |

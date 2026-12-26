@@ -1,6 +1,7 @@
 """Answers a question in three steps:
 
-1. Code turns a plain question into a search plan. The LLM does it when any word isn't understood.
+1. Code turns a question into a search plan if it understands every word, or if some scheme is clearly close
+   in meaning. The LLM does it for the rest.
 2. Code turns the plan into a read-only Cypher query, so the LLM never writes Cypher.
 3. Code writes the reply. The LLM only does so for a specific question about one scheme.
 """
@@ -349,6 +350,24 @@ GREETING = re.compile(r"^\W*(?:hi|hello|hey|namaste|good (?:morning|afternoon|ev
 MEANINGFUL = {"old", "poor", "year", "years", "best", "under", "person", "money"}
 
 
+PLACE_ONLY = {"what", "how", "about", "and", "in", "for", "now", "ok", "okay", "same", "the"}
+
+
+def _place_only(question):
+    """The state in "what about Kerala?", or "" if the question says anything more."""
+    places, place_words = find_places(question)
+    rest = set(re.findall(r"\w+", question.lower())) - set(" ".join(place_words).split()) - PLACE_ONLY
+    return places[0] if len(places) == 1 and not rest else ""
+
+
+def _whole_question(question, history):
+    """"what about Kerala?" after "schemes for widows in Punjab" -> "schemes for widows in Kerala"."""
+    place = _place_only(question)
+    before = next((t["question"] for t in reversed(history) if not _place_only(t["question"])), "") if place else ""
+    words = find_places(before)[1]
+    return re.sub(rf"\b{re.escape(words[0])}\b", place, before, flags=re.I) if len(words) == 1 else ""
+
+
 def quick_plan(question, history):
     """A plan without the LLM, or None unless every word of the question is understood."""
     if GREETING.match(question):
@@ -366,6 +385,8 @@ def quick_plan(question, history):
         return None
 
     plan = keyword_plan(question)
+    if EXACT_DATA.search(question) and not history and (name := _named_scheme(question, plan)):
+        return {**EMPTY_PLAN, "action": "details", "scheme_name": name}
     # Numbers, such as an age, and words in other scripts need the LLM.
     if re.search(r"[^\W_a-z]", question, re.I) or plan["action"] == "chat":
         return None
@@ -384,6 +405,48 @@ def quick_plan(question, history):
     if not asks_for_schemes or not (plan["tags"] or plan["locations"] or plan["run_by"] or plan["action"] != "search"):
         return None
     return {**plan, "keywords": ""}
+
+
+# ---------- Step 1 for questions close to a scheme in meaning ----------
+
+FIRST_PERSON = re.compile(r"\b(?:i|me|my|we|us|our)\b", re.I)
+# What the person wants to do with the thing they named: "help to buy a solar pump".
+ACTION_WORDS = {"buy", "buying", "build", "building", "purchase", "start", "starting", "set", "make", "pay", "paying"}
+# Counting, ranking and departments need more than a list of similar schemes.
+NEEDS_LLM = re.compile(r"\b(?:most|least|fewest|highest|lowest|rank\w*|department|dept|ministry|versus|vs|not|except|without)\b", re.I)
+
+
+def meaning_plan(question, history):
+    """A plan without the LLM, or None unless some scheme is clearly about the same thing."""
+    # Numbers, such as an age, and words in other scripts need the LLM. So does a follow-up.
+    if history or EXACT_DATA.search(question) or ABOUT.match(question) or NEEDS_LLM.search(question) or re.search(
+            r"[^\W_a-z]", question, re.I):
+        return None
+    plan = keyword_plan(question)
+    places, place_words = find_places(question)
+    if plan["action"] not in ("search", "chat") or len(places) > 1 or plan["run_by"]:
+        return None
+    if not places and re.search(r"\b(in|near|from|at)\b", question, re.I):
+        return None  # It may be a place that isn't known.
+    covered = {_singular(w) for w in _words(" ".join([*plan["tags"], *places, *place_words]))}
+    covered |= {word for word, tag in SYNONYMS.items() if tag in plan["tags"]}
+    left = [w for w in re.findall(r"[a-z]{3,}", question.lower())
+            if w not in FILLER_WORDS | ACTION_WORDS and _singular(w) not in covered]
+    plan.update(action="search", keywords="")
+    if left and FIRST_PERSON.search(question):
+        # "My husband died" says more than any one of its words, so only the meaning counts.
+        plan["tags"] = []
+    elif left:
+        if MEANINGFUL & set(re.findall(r"[a-z]+", question.lower())) or not _text_matches(" ".join(left)):
+            return None
+        plan["keywords"] = " ".join(left)
+    elif not plan["tags"]:
+        return None
+    try:
+        return plan if meaning.is_sure(meaning.topic_of(question, place_words)) else None
+    except meaning.MeaningUnavailable as e:
+        print("Searching without meaning:", e)
+        return None
 
 
 # ---------- Step 2: query ----------
@@ -845,7 +908,8 @@ def _plain_answer(facts):
     if facts.get("covering_the_whole_state"):
         text += f" {facts['covering_the_whole_state']} of them cover the whole state."
     if facts.get("nationwide_schemes_also_available"):
-        text += f" Another {facts['nationwide_schemes_also_available']:,} are for all of India."
+        count = facts["nationwide_schemes_also_available"]
+        text += f" Another {count:,} {'is' if count == 1 else 'are'} for all of India."
     if facts.get("similar"):
         text += f" I also added {facts['similar']:,} that {'means' if facts['similar'] == 1 else 'mean'} something similar."
     if facts.get("examples"):
@@ -904,11 +968,18 @@ def warm_searches():
                      "schemes in Goa", "central schemes for women", "compare farmer schemes in Bihar and Goa",
                      "how many farmer schemes in Goa", "which department has the most schemes"):
         run_plan(keyword_plan(question))
+    # These also search by word and by meaning.
+    for question in ("I want to set up a dairy", "solar pump in Bihar", "greenhouse farming subsidy", "bicycle for school girls",
+                     "hostel for girls in Maharashtra", "fertilizer subsidy in Punjab", "skill training for tribal youth in Odisha",
+                     "scholarships for girls in Assam", "documents for Atal Pension Yojana"):
+        answer_question(question, [], use_llm=False)
 
 
 def answer_question(question, history, use_llm=True):
     """With use_llm=True, raises llm.LLMUnavailable if the model can't be used for planning."""
     question = fix_spelling(question)
+    if whole := _whole_question(question, history):
+        question, history = fix_spelling(whole), []
     if (known := _start_check(question)) is not None:
         return {"answer": START_CHECK, "schemes": [], "cypher": "", "start_check": True, "check_answers": known}
     picked = _scheme_by_position(question, history)
@@ -921,6 +992,7 @@ def answer_question(question, history, use_llm=True):
     else:
         plan = quick_plan(question, history)
         understood = bool(plan)
+        plan = plan or meaning_plan(question, history)
         if not plan and use_llm:
             if not llm.warm_up(wait_seconds=5):
                 raise llm.LLMUnavailable("model is still loading or not installed")

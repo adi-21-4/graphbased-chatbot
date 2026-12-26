@@ -11,7 +11,8 @@ SHORT SUMMARY: FROM A TYPED QUESTION TO THE ANSWER
  3. The backend fixes spelling mistakes, then turns the question into a "plan": what to do (search, count,
     rank, describe one scheme) and what to look for (tags, places, words).
       - If the code understands every word, it makes the plan itself. No AI is used.
-      - If not, a local AI model (qwen2.5-coder in Ollama) fills in the plan as a small form. The code then
+      - If not, but some scheme is clearly close in meaning, the code searches by meaning. No AI plan either.
+      - Otherwise, a local AI model (qwen2.5-coder in Ollama) fills in the plan as a small form. The code then
         checks the form and removes anything you didn't say.
  4. The code turns the plan into a Cypher query and runs it on the Neo4j graph. The AI never writes queries.
  5. If the question used everyday words, the code also asks Neo4j for schemes with a similar MEANING, using
@@ -89,8 +90,9 @@ When app.py starts, it does this in order:
      the 2 levels (Central, State). If Neo4j isn't ready, it tries 5 times, 2 seconds apart, then
      carries on. The vocabulary is read again when it is first needed.
   4. Starts loading the large AI model in the background. This can take 1-2 minutes from cold.
-  5. In another background thread, loads embeddinggemma and then runs 8 common searches. Neo4j is slow the
-     first time it sees a query, so this makes the first real question faster.
+  5. In another background thread, loads embeddinggemma and then runs 17 common searches. Neo4j is slow the
+     first time it sees a kind of query, so this makes the first real questions faster. It takes about 20
+     seconds.
   6. Starts the web server on port 5000 with 8 threads, so several requests can run at once.
 
 You can ask questions as soon as step 6 is done. Until the AI model is ready, questions that need it get
@@ -293,7 +295,18 @@ STEP 5. MAKING THE PLAN
       names. "Pune" becomes Maharashtra. UP, MP, AP, TN, WB, HP, UK and JK count only in capitals. City names
       found in more than one state, such as Aurangabad, are left out.
 
-  5b. THE AI WAY (make_plan). The AI gets instructions, examples, the allowed tags, places and departments,
+      Asking for one scheme's documents, amounts and so on also works if the name you typed is only close to
+      its real name.
+
+  5b. THE MEANING WAY: ALSO WITHOUT THE LARGE AI (meaning_plan). Neo4j looks up the scheme closest in meaning.
+      If its similarity is at least 0.40, the code makes the plan:
+      - A sentence about yourself ("I want to buy a cow") is searched by its meaning only.
+      - Anything else ("solar pump subsidy") is searched by its tags, its other words and its meaning. If no
+        scheme contains all those words, it goes to the AI.
+      Numbers, follow-ups, counting, ranking, departments, comparisons, "not", unknown places and, outside
+      sentences about yourself, words like "old" always go on to 5c.
+
+  5c. THE AI WAY (make_plan). The AI gets instructions, examples, the allowed tags, places and departments,
       the recent chat and the question. Ollama forces the answer into the form, and tags, places and
       departments can only be values from the graph. The randomness setting is 0, so the same question should
       give the same plan. Departments are offered only if you said "department" or "ministry", and only the
@@ -393,7 +406,7 @@ HOW IT WORKS
     30 are added.
 
 WHEN IT IS USED
-  - For searches that needed the AI to understand them.
+  - For searches planned the meaning way (5b) or by the AI (5c).
   - For plain searches that found nothing, only partial matches, or only nationwide schemes.
   - When the AI calls a first question chat or off-topic. Small models do that to real needs, so meaning
     search is tried before giving up.
@@ -418,15 +431,16 @@ These were run through the app's own code while writing this file.
   Every word is understood. Plan: search, tag Farmer, place Bihar.
   "I found 24 schemes for farmers in Bihar. Another 52 are for all of India." and 24 schemes.
 
-"widow pension in Pune"                                                AI used: for the plan
-  It doesn't say "schemes", so the AI plans it. Pune becomes Maharashtra.
-  "I found 2 schemes for widows in Maharashtra. Another 12 are for all of India."
+"widow pension in Pune"                                                AI used: no
+  Planned the meaning way (5b). Plan: search, tags Widow and Pension. Pune becomes Maharashtra.
+  "I found 1 scheme about pension for widows in Maharashtra. Another 1 is for all of India. I also added 1
+  that means something similar."
 
-"I need money to buy a cow"                                            AI used: for the plan
-  Plan: search, tag Farmer (guessed), keyword "cow". 16 match the word and 21 are added by meaning.
+"I need money to buy a cow"                                            AI used: no
+  A sentence about yourself, so it is searched by meaning only. "I found 30 schemes close to what you asked."
 
-"schemes for boat motor"                                               AI used: for the plan
-  Plan: search, tag Fisherman (guessed), keywords "boat motor". 1 matches and 4 are added by meaning.
+"schemes for boat motor"                                               AI used: no
+  Plan: search, keywords "boat motor". 1 matches and 4 are added by meaning.
 
 "how many schemes are available in maharashtra"                        AI used: no
   "I found 83 schemes in Maharashtra. Another 680 are for all of India."
@@ -465,8 +479,9 @@ The backend remembers nothing between questions. The page sends the last 3 turns
   "schemes for farmers in Bihar"            24 schemes
   "what documents do I need for             "second" is looked up in the list that was sent. The second scheme
    the second one"                          was Beej Masaale Ki Yojana, so its documents are copied out. No AI.
-  "what about Gujarat?"                     The AI sees the earlier question, keeps Farmer and changes the
-                                            place. 145 schemes.
+  "what about Gujarat?"                     Only the place is new, so the code asks the earlier question again
+                                            with Gujarat in it. 145 schemes. No AI.
+  "and for women?"                          The AI sees the earlier question and works out what still applies.
 
 - Only the first 5 schemes of each answer are sent, so "the fifth one" is the furthest you can point.
 - Results of the eligibility check count as an answer, so "the first one" works after it too.
@@ -647,6 +662,8 @@ backend/.env (never put this file in Git, it holds your password):
   OLLAMA_MODEL    qwen2.5-coder:7b              try qwen2.5-coder:3b on a slower computer
   EMBED_MODEL     embeddinggemma                import again after changing it
   OLLAMA_URL      http://127.0.0.1:11434
+  OLLAMA_ALL_ON_GPU   yes                       puts the whole large model on the graphics card. Use no if the
+                                                card has less than 6 GB
   PORT            5000
   FLASK_DEBUG     false                         true restarts the server when code changes
 
@@ -660,7 +677,7 @@ on a network you trust.
 17. TESTS AND ACCURACY REPORTS
 ==============================
 
-UNIT TESTS (backend/tests/test_schemes.py), 38 tests. Run from the backend folder:
+UNIT TESTS (backend/tests/test_schemes.py), 40 tests. Run from the backend folder:
 
     venv\Scripts\python -m unittest discover tests
 

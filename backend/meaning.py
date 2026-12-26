@@ -5,6 +5,7 @@ import_schemes.py stores one on every scheme, and Neo4j compares them with the q
 """
 import hashlib
 import re
+from functools import lru_cache
 from pathlib import Path
 
 import numpy as np
@@ -25,6 +26,8 @@ ON_PROCESSOR = {"num_gpu": 0}
 # Below this, even the closest scheme has nothing to do with the question. Set with practice questions:
 # real ones score 0.31 to 0.46 with their best scheme, and nonsense such as "wizards" at most 0.31.
 MIN_SIMILARITY = 0.33
+# From here up, the closest schemes are as good as the ones the LLM would find, so it isn't asked.
+SURE = 0.40
 # Schemes much further away than the closest one are left out.
 SHARE_OF_BEST = 0.75
 MAX_SIMILAR = 30
@@ -89,16 +92,35 @@ def topic_of(question, place_words=()):
     return " ".join(text.split()).strip(" ?.!,")
 
 
+@lru_cache(maxsize=500)
+def _question_vector(topic):
+    return _embed([f"task: search result | query: {topic}"], 20, **ON_PROCESSOR)[0]
+
+
+def _missing_vectors(error):
+    return MeaningUnavailable(f"run import_schemes.py to add the vectors ({error.code})")
+
+
+def is_sure(topic):
+    """Whether some scheme is clearly about this."""
+    try:
+        rows = run_read_query("CALL db.index.vector.queryNodes('scheme_meaning', 1, $vector) YIELD score "
+                              "RETURN 2 * score - 1 AS similarity", vector=_question_vector(topic))
+    except ClientError as e:
+        raise _missing_vectors(e) from e
+    return bool(rows) and rows[0]["similarity"] >= SURE
+
+
 def similarities(topic, where="", **params):
     """{scheme name: similarity} twice: for the closest schemes anywhere, and for those of them that pass the filter."""
-    vector = _embed([f"task: search result | query: {topic}"], 20, **ON_PROCESSOR)[0]
+    vector = _question_vector(topic)
     try:
         rows = run_read_query(
             "CALL db.index.vector.queryNodes('scheme_meaning', $look_at, $vector) YIELD node AS s, score "
             # Neo4j's score runs from 0 to 1. This puts it back on the usual scale from -1 to 1.
             f"RETURN s.name AS name, 2 * score - 1 AS similarity, {where or 'true'} AS fits", vector=vector, look_at=LOOK_AT, **params)
     except ClientError as e:
-        raise MeaningUnavailable(f"run import_schemes.py to add the vectors ({e.code})") from e
+        raise _missing_vectors(e) from e
     return {r["name"]: r["similarity"] for r in rows}, {r["name"]: r["similarity"] for r in rows if r["fits"]}
 
 

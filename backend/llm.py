@@ -10,13 +10,15 @@ import time
 
 import requests
 
-from config import OLLAMA_MODEL, OLLAMA_URL
+from config import OLLAMA_ALL_ON_GPU, OLLAMA_MODEL, OLLAMA_URL
 
 KEEP_ALIVE_SECONDS = 30 * 60
 LOAD_TIMEOUT = 300
 ANSWER_TIMEOUT = 60
 # Must be the same on every call: a different context size makes Ollama reload.
 CONTEXT_TOKENS = 4096
+# Ollama leaves part of the model off a 6 GB graphics card to be safe, which makes answers take 1.6 times as long.
+ALL_ON_GPU = {"num_gpu": 99}
 
 
 class LLMUnavailable(Exception):
@@ -26,6 +28,7 @@ class LLMUnavailable(Exception):
 _lock = threading.Lock()
 _loader = None
 _last_success = 0.0
+_gpu = ALL_ON_GPU if OLLAMA_ALL_ON_GPU else {}
 
 
 def _chat(messages, timeout, max_tokens, schema=None):
@@ -35,7 +38,7 @@ def _chat(messages, timeout, max_tokens, schema=None):
         "messages": messages,
         "stream": False,
         "keep_alive": KEEP_ALIVE_SECONDS,
-        "options": {"temperature": 0, "num_ctx": CONTEXT_TOKENS, "num_predict": max_tokens},
+        "options": {"temperature": 0, "num_ctx": CONTEXT_TOKENS, "num_predict": max_tokens, **_gpu},
     }
     if schema:
         body["format"] = schema
@@ -51,11 +54,17 @@ def _chat(messages, timeout, max_tokens, schema=None):
 
 
 def _load():
-    try:
-        _chat([{"role": "user", "content": "hi"}], LOAD_TIMEOUT, 1)
-        print(f"LLM ready: {OLLAMA_MODEL}")
-    except LLMUnavailable as e:
-        print("LLM could not be loaded:", e)
+    global _gpu
+    # If the whole model doesn't fit on the graphics card, let Ollama decide how much goes there.
+    wanted = _gpu
+    for _gpu in ([wanted, {}] if wanted else [{}]):
+        try:
+            _chat([{"role": "user", "content": "hi"}], LOAD_TIMEOUT, 1)
+            print(f"LLM ready: {OLLAMA_MODEL}")
+            return
+        except LLMUnavailable as e:
+            print("LLM could not be loaded:", e)
+    _gpu = wanted
 
 
 def warm_up(wait_seconds=0):
