@@ -8,3 +8,5 @@ deep-translator==1.11.4
 langdetect==1.0.9
 pyttsx3==2.99
 truststore==0.10.5
+waitress==3.0.2
+numpy==2.3.2

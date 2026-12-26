@@ -83,7 +83,9 @@ h2 {
   outline: none;
 }
 
+/* Positioned, so text hidden for screen readers can't stretch the page. */
 .scroller {
+  position: relative;
   scrollbar-width: thin;
   scrollbar-color: var(--edge) transparent;
   overscroll-behavior: contain;
@@ -95,6 +97,10 @@ h2 {
 
 .outline-button {
   @apply h-11 rounded-md border border-line px-4 font-medium hover:bg-panel disabled:opacity-50;
+}
+
+.field {
+  @apply h-12 w-full max-w-sm rounded-md border border-edge bg-page px-3 text-base text-ink;
 }
 
 /* Rename and delete in the chat list */

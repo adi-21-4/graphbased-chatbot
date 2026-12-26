@@ -1,0 +1,792 @@
+SCHEME ASSISTANT: HOW IT ALL WORKS
+==================================
+
+
+SHORT SUMMARY: FROM A TYPED QUESTION TO THE ANSWER
+--------------------------------------------------
+
+ 1. You type a question and press Enter. The page (Vue, in your browser) adds it to the chat and sends it
+    to the backend (Python, Flask) with the last 3 questions and answers.
+ 2. If the language is set to Marathi, the backend translates the question to English.
+ 3. The backend fixes spelling mistakes, then turns the question into a "plan": what to do (search, count,
+    rank, describe one scheme) and what to look for (tags, places, words).
+      - If the code understands every word, it makes the plan itself. No AI is used.
+      - If not, a local AI model (qwen2.5-coder in Ollama) fills in the plan as a small form. The code then
+        checks the form and removes anything you didn't say.
+ 4. The code turns the plan into a Cypher query and runs it on the Neo4j graph. The AI never writes queries.
+ 5. If the question used everyday words, the code also asks Neo4j for schemes with a similar MEANING, using
+    vectors. That is how "buy a cow" finds dairy schemes.
+ 6. The code writes the reply from the rows that came back. The AI writes it only for an unusual question
+    about one scheme, or for small talk.
+ 7. The backend sends back the reply and up to 200 schemes. The page shows the text, lists the schemes and
+    saves the chat in your browser.
+
+    You -> Chat page -> Flask -> (translate) -> plan -> Neo4j -> (search by meaning) -> reply -> Chat page
+
+
+CONTENTS
+--------
+  1. The parts and what each one does
+  2. What happens when the app starts
+  3. Where the data comes from
+  4. How eligibility rules are read from text
+  5. The graph, and how data gets into it
+  6. A question's journey, step by step
+  7. Search by meaning
+  8. Every kind of question, with real examples
+  9. Follow-up questions
+ 10. The eligibility check
+ 11. Marathi and speech
+ 12. The screen: every feature
+ 13. What is remembered, and where
+ 14. When something goes wrong
+ 15. The API
+ 16. Settings
+ 17. Tests and accuracy reports
+ 18. Every file
+ 19. Known limits
+ 20. Changing things
+
+
+1. THE PARTS AND WHAT EACH ONE DOES
+===================================
+
+  Part       Address                  Job
+  ---------  -----------------------  ----------------------------------------------------------------
+  Frontend   http://localhost:5173    The chat page. Vue 3, built with Vite, styled with Tailwind.
+  Backend    http://localhost:5000    Does all the thinking. Python, Flask, served by waitress.
+  Neo4j      bolt://localhost:7687    Stores the schemes as a graph, with a text index and a vector index.
+  Ollama     http://127.0.0.1:11434   Runs two AI models on this computer:
+                                        qwen2.5-coder:7b   fills in plans, writes a few replies
+                                        embeddinggemma     turns text into vectors for search by meaning
+
+Neo4j is the only part the backend can't answer without. Without Ollama it uses simpler word search.
+
+The internet is used while running for one thing only on the backend: translating Marathi (Google
+Translate). Speaking a question uses the browser's own speech service, which in Chrome normally sends the
+sound to Google. The two AI models run locally, so no question goes to a cloud AI.
+
+The main idea of the whole design: THE AI UNDERSTANDS, THE CODE DECIDES. A small AI model is good at working
+out what a sentence means, but it invents details. So the AI only fills in a form, and code does the
+searching, counting, copying and nearly all of the writing.
+
+
+2. WHAT HAPPENS WHEN THE APP STARTS
+===================================
+
+Ctrl+Shift+B in VS Code runs the "Run app" task in .vscode/tasks.json. It opens two terminals:
+
+  Backend    backend/venv/Scripts/python.exe app.py
+  Frontend   npm run dev
+
+It does NOT build or import data. It does not start Neo4j or Ollama either. Start those first.
+
+When app.py starts, it does this in order:
+
+  1. Reads settings from backend/.env (config.py).
+  2. Opens the connection to Neo4j (graph_query.py).
+  3. Reads the "vocabulary" from the graph: 47 tags, 36 states and union territories, 374 departments and
+     the 2 levels (Central, State). If Neo4j isn't ready, it tries 5 times, 2 seconds apart, then
+     carries on. The vocabulary is read again when it is first needed.
+  4. Starts loading the large AI model in the background. This can take 1-2 minutes from cold.
+  5. In another background thread, loads embeddinggemma and then runs 8 common searches. Neo4j is slow the
+     first time it sees a query, so this makes the first real question faster.
+  6. Starts the web server on port 5000 with 8 threads, so several requests can run at once.
+
+You can ask questions as soon as step 6 is done. Until the AI model is ready, questions that need it get
+"basic search" (see section 14).
+
+
+3. WHERE THE DATA COMES FROM
+============================
+
+This happens only when you run build_schemes.py. It is not part of answering questions.
+
+  Hugging Face  ->  Schemes.csv  ->  build_schemes.py  ->  schemes.json  ->  import_schemes.py  ->  Neo4j
+                                      + rules.py                              + meaning.py
+                                      + corrections.json
+
+SOURCE
+  "Indian Government Schemes Dataset 2026" by SmartDuke Technologies (schemefit.com), licence CC BY 4.0.
+  They collected it from myscheme.gov.in in July 2026. The file has 4,693 rows. It is downloaded (17 MB) the
+  first time and kept in backend/data/smartduke/.
+
+WHAT build_schemes.py DOES WITH EACH ROW
+  1. Cleans the text: undoes HTML codes, removes tags, bold marks and link code, and turns every kind of
+     list into lines starting with "- ", keeping lists inside lists.
+  2. Tidies the description. The source cuts it at 300 characters, so it is cut back to the last whole
+     sentence, or ends with "..." if there isn't one.
+  3. Works out the level and place. "Central" rows get the location "National". Others get their state.
+  4. Tidies the department and ministry names, and drops the state's name from the department.
+  5. Splits "how to apply" into ways, such as Online and Offline, each with its steps.
+  6. Adds tags (below).
+  7. Leaves the row out if it lacks an id, name, description, benefits, eligibility, tags or source link, or
+     if it repeats another one (same place, name, benefits and eligibility).
+  8. Applies corrections.json: facts checked by hand on official sites, for 4 schemes. They replace the
+     source's text.
+  9. Reads the eligibility rules (section 4).
+ 10. Makes names unique. When two schemes share a name, the state is added in brackets, then the department,
+     then the id if still needed.
+
+  Result: 4,687 schemes, 680 central and 4,007 from states, saved to backend/schemes.json (about 23 MB).
+
+HOW TAGS ARE CHOSEN
+  Tags are the main thing searches filter on. No AI is involved. A scheme gets a tag when:
+  - its name or description contains one of the tag's words. "kisan" or "farmer" gives Farmer. Names of
+    offices are ignored first, so "Department of Women and Child Development" doesn't give Women;
+  - the source marks it for women, SC/ST/OBC, disabled people or people below the poverty line;
+  - its category maps to a tag, such as "agriculture" to Agriculture. This gives most schemes at least one;
+  - it is an agriculture scheme whose eligibility text names farmers. Then it also gets Farmer.
+  Tags can overlap: a scheme for widows is also tagged Women.
+
+  All 47 tags:
+    People: Artisan, Child, Construction Worker, Disabled, Ex-Serviceman, Farmer, Fisherman, Girl, Minority,
+            OBC, Orphan, Poor, Pregnant Women, Rural, SC, ST, Senior Citizen, Student, Transgender,
+            Unemployed, Weaver, Widow, Women, Worker, Youth
+    Topics: Agriculture, Employment, Entrepreneurship, Financial Assistance, Health, Housing, Insurance,
+            Internship, Legal Aid, Loan, Marriage, Pension, Research, Sanitation, Scholarship, Skill
+            Development, Social Security, Sports and Culture, Subsidy, Tourism, Training, Transport
+
+
+4. HOW ELIGIBILITY RULES ARE READ FROM TEXT
+===========================================
+
+rules.py reads each scheme's eligibility text while the data is built. No AI is involved. Telling someone
+they don't qualify when they do is the worst mistake, so a rule counts only when a sentence says it plainly
+about the applicant. Everything else is marked "check", which means a person has to read it.
+
+For each sentence:
+  - Notes about preference, reservation or relaxation are skipped.
+  - If the sentence is one of several options ("any one of the following"), is about someone else (a child, a
+    husband), or has words like "if", "except" or "unless", its rules go to "check".
+  - AGE: "between 18 and 60" gives 18 to 60. "not less than 60" gives 60 or over. "below 35" gives 34 or
+    under. If a number is left unexplained, it goes to "check".
+  - INCOME: upper limits only. Lakh and crore are turned into rupees, and monthly limits are multiplied by
+    12. Amounts outside 5,000 to 50,00,000 rupees a year are not trusted.
+  - GENDER, CATEGORY (SC, ST, OBC, DNT, General) and SITUATION (farmer, student, widow and so on): only from
+    sentences that say must, should, shall, has to or only, and that say what the person must BE.
+  - If two sentences give different limits, the topic goes to "check".
+  - If the source's own software found a limit that this code didn't, the topic goes to "check".
+
+What is stored for each scheme:
+  age_min, age_max     the age limits
+  income_sure          at or below this yearly income, the person fits
+  income_max           above this, nobody fits. It is higher than income_sure when limits differ, for
+                       example between villages and cities. Set only when every limit is about the family's
+                       income.
+  gender, categories   who it is limited to
+  groups               the situations needed. Each entry is a list, and the person needs one from each list.
+  aimed_at             who the tags say it is for, when no sentence said it clearly enough
+  open_to              People, Businesses, or both
+  check                topics that were unclear
+  other                sentences the code couldn't turn into rules, kept word for word
+
+How good it is: 639 schemes have a minimum age, 432 a maximum age and 602 an income limit. 1,837 have at
+least one unclear topic. In two random samples (260 rules read by hand) about 4% were wrong. Those kinds of
+mistake were then fixed, but others will remain.
+
+
+5. THE GRAPH, AND HOW DATA GETS INTO IT
+=======================================
+
+WHAT IS IN THE GRAPH
+
+  Node          Count   What it is
+  -----------   -----   -----------------------------------------------------------------------------
+  Scheme        4,687   One scheme, with all its text: objective, benefits, eligibility, exclusions,
+                        documents, how to apply, links, dates, and its vector
+  Eligibility   4,687   One per scheme: the limits from section 4
+  Department      374   Labour Department...
+  Founder          88   The ministry or state government behind it
+  Tag              47   Farmer, Pension...
+  Location         37   36 states and union territories, and National
+  Beneficiary      20   Individual, Family, NGO... Stored and visible in the graph, not used by searches
+  Group            16   Farmer, Widow, Student... for eligibility
+  Category          5   SC, ST, OBC, DNT, General
+  SchemeBy          2   Central, State
+  Gender            1   Female. rules.py only looks for schemes limited to women
+
+  (Scheme)-[:HAS_TAG]->(Tag)                     (Scheme)-[:HAS_RULES]->(Eligibility)
+  (Scheme)-[:HAS_LOCATION]->(Location)           (Eligibility)-[:FOR_GENDER]->(Gender)
+  (Location)-[:PART_OF]->(Location)              (Eligibility)-[:FOR_CATEGORY]->(Category)
+  (Scheme)-[:LIES_UNDER]->(Department)           (Eligibility)-[:FOR_GROUP {condition}]->(Group)
+  (Scheme)-[:IS_UNDER]->(SchemeBy)               (Eligibility)-[:AIMED_AT]->(Group)
+  (Scheme)-[:FOUNDED_BY]->(Founder)              (Eligibility)-[:AIMED_AT_CATEGORY]->(Category)
+  (Scheme)-[:BENEFITS]->(Beneficiary)
+
+  Nodes such as Tag "Farmer" are shared. Every farmer scheme links to the same node, so finding them means
+  going to that node and following its links, not reading 4,687 schemes.
+  "condition" is a number: a person needs one group from each number.
+
+INDEXES (ready-made lookups)
+  - A unique name for every label. It prevents duplicates and makes finding a name fast.
+  - scheme_text: a full-text index on name, objective and description. It knows English word endings, so
+    "boats" finds "boat".
+  - scheme_meaning: a vector index, for search by meaning.
+
+WHAT import_schemes.py DOES
+  1. Reads schemes.json and stops if any scheme lacks something needed or a name is repeated.
+  2. Makes a vector for each scheme with embeddinggemma. They are saved in backend/data/vectors.npz, so only
+     new or changed schemes are done again. The first time takes about 8 minutes. If Ollama is off, it says
+     so and loads everything else.
+  3. Creates the indexes if they aren't there.
+  4. Loads everything as one transaction. If anything fails, the graph stays as it was. Schemes, tags,
+     places and so on that are no longer in the file are deleted.
+  5. Compares the whole graph with the file and lists any difference.
+
+  "import_schemes.py --check" does only steps 1 and 5 and changes nothing.
+  The running app never writes to the graph. Every query it makes is read-only.
+
+  RESTART THE BACKEND AFTER IMPORTING. It keeps names, tags and eligibility data in memory.
+
+
+6. A QUESTION'S JOURNEY, STEP BY STEP
+=====================================
+
+STEP 1. IN THE BROWSER (Chat.vue)
+  Enter, the send button, an example, a scheme's name or a spoken question all call the same function, ask().
+  It adds your message to the chat, saves the chat, shows "Searching the schemes...", and sends:
+    question, history (last 3 question/answer pairs with the first 5 scheme names of each), the language, and
+    whether it was spoken.
+  Only one question can be waiting at a time.
+
+STEP 2. ARRIVING AT THE BACKEND (app.py, "POST /ask")
+  - An empty question gets an error. "exit" gets "Goodbye!".
+  - If the language is Marathi, the question is translated to English (chatbot.py).
+  - The history is cleaned and shortened to 3 turns.
+  - The AI model is told to load, or stay loaded, in the background.
+  - answer_question() in assistant.py does the rest.
+
+STEP 3. SPELLING (fix_spelling)
+  "farmrs in Gujrat" becomes "farmers in gujarat". Only words of 5 or more letters that appear nowhere in the
+  data are changed, and only to a similar tag, state or common word. Names and unusual words are left alone.
+
+STEP 4. TWO SHORTCUTS
+  - "Which schemes am I eligible for?" can't be searched, so the reply opens the eligibility form (section
+    10). If it names a state, that state is already chosen in the form. If it names a tag or department, it
+    is searched as usual and the form doesn't open.
+  - "The second one", "the first scheme" and so on (first to fifth) is looked up in the last list shown. This
+    is exact, and no AI is needed.
+
+STEP 5. MAKING THE PLAN
+  A plan is a small form:
+
+    action        search, count, group (rank), details (one scheme), chat or off_topic
+    tags          up to 3, the most important first
+    locations     up to 3
+    department    one, if you named it
+    run_by        Central or State, if you said it
+    scheme_name   for details
+    group_by      what to rank: department, location, run_by or founder (ministry)
+    keywords      a word or two that no tag covers, such as "boat motor"
+
+  5a. THE FAST WAY: CODE ONLY (quick_plan). It is used when:
+      - it is just a greeting; or
+      - it asks something about one scheme and the scheme's name is written in the question. "PM-KISAN" and
+        other short forms count. If several schemes share the name, a state in the question picks one; or
+      - it says "schemes" and EVERY word is understood: a tag, a place, a known synonym ("elderly" is Senior
+        Citizen) or a filler word ("show", "me", "for").
+      One unknown word, a number, or a word that changes the meaning ("old", "poor", "best", "under",
+      "money") sends it to the AI. So does a follow-up, unless it names both a tag and a place.
+
+      Places: places.py knows the 36 states and territories and hundreds of cities, districts and other
+      names. "Pune" becomes Maharashtra. UP, MP, AP, TN, WB, HP, UK and JK count only in capitals. City names
+      found in more than one state, such as Aurangabad, are left out.
+
+  5b. THE AI WAY (make_plan). The AI gets instructions, examples, the allowed tags, places and departments,
+      the recent chat and the question. Ollama forces the answer into the form, and tags, places and
+      departments can only be values from the graph. The randomness setting is 0, so the same question should
+      give the same plan. Departments are offered only if you said "department" or "ministry", and only the
+      30 that share the most words with the question.
+
+      The code then corrects the usual mistakes of a small model:
+      - Places you didn't name are removed, and places you did name are added.
+      - If you named a place that isn't known, the reply says it couldn't tell which state you mean.
+      - A scheme name is dropped if no telling part of it was said or listed. This stops it swapping a
+        made-up scheme for a real one.
+      - "Who is eligible for PM Kisan" becomes details, even if the AI chose search.
+      - For rankings, it ranks by the word you said: department, ministry, state or place.
+      - Keywords you didn't say, or that a tag or place already covers, are removed.
+      - "Schemes for cobblers": if the AI just picked the nearest tag, "cobblers" is added as a keyword when
+        the data has it.
+      - It notes which tags you said yourself (said_tags). The others are guesses and can be dropped later.
+
+  5c. WITHOUT THE AI (keyword_plan). If the model isn't ready, the plan comes from word matching: tags,
+      synonyms, places, "how many" (count), "which ... most" (rank), and up to 3 leftover words.
+
+STEP 6. SEARCHING THE GRAPH (run_plan)
+  The code builds the Cypher query from fixed pieces. Your words are passed separately as values, never
+  pasted into the query, so a question can't change what the query does.
+
+  DETAILS. Finds the scheme by name:
+    1. An exact name or id, such as "pmjjby".
+    2. Otherwise the name sharing the most words, where rare words count for more than "Pradhan Mantri". At
+       least 60% of what you typed (by weight) must match. Small spelling mistakes in words are allowed.
+    3. If several tie, all are listed. If none is close, it says no such scheme was found.
+
+  KEYWORDS. The full-text index finds schemes with all the words, or else with the rarest single word. If
+  the AI's guessed tags leave nothing, the guesses are dropped and your words are kept. If no scheme has any
+  of the words, the reply says "Nothing in my data mentions ...".
+
+  SEARCH. Starts at the first tag's node and follows its links, then keeps the schemes that also match the
+  other tags, place, department and level. A search for a state counts nationwide schemes separately.
+    - If no scheme has all the tags, it looks for schemes with any of them and says so.
+    - If the state has none but there are nationwide ones, it shows those and says so.
+    - "Show me all schemes" finds all 4,687 and lists the first 200 by name.
+    - Order: the first tag counts more than all the later ones together, then name. With keywords, the text
+      index's best match comes first. At most 200 are returned.
+
+  COUNT. The same filters, but it only returns numbers. No list is shown.
+
+  COMPARE. With two or three places, each is counted on its own and the schemes of all are listed.
+
+  RANK. Counts schemes for each department, state or ministry and shows the top 10. "National" is left out
+  when ranking places. "Fewest" turns the order round, and for states it first names those with none.
+
+STEP 7. SEARCH BY MEANING, IF NEEDED
+  See section 7.
+
+STEP 8. WRITING THE REPLY (_reply)
+  The first one that fits is used:
+
+    1. The words found nothing suitable, but the meaning did      "I found 5 schemes close to what you asked.
+                                                                  Check that they fit."
+    2. Nothing in the state, but nationwide schemes match         says so, with an example
+    3. Nothing at all                                             says so. The AI is not asked, because with
+                                                                  no facts it would invent schemes.
+    4. Documents, eligibility, amounts or how to apply            copies those parts of the scheme's own text,
+                                                                  up to 1,500 characters each. If several
+                                                                  schemes match, it asks which one.
+    5. No scheme has everything asked for                         a count for each tag, and the closest scheme
+    6. "Tell me about ..."                                        description, benefits and who can apply, up
+                                                                  to 500 characters each
+    7. Any other question about one scheme                        THE AI WRITES IT, from that scheme's facts
+                                                                  only, in 2 to 4 sentences. If the AI fails,
+                                                                  a standard reply is used.
+    8. Everything else                                            a standard sentence with the numbers and one
+                                                                  example
+
+  Every reply about one scheme ends with where to check it: any note, the date it was collected or checked,
+  the source page and the official link. Code adds this, so the AI can't get it wrong.
+
+STEP 9. BACK TO THE BROWSER
+  The backend sends the answer, the schemes (name, description, department, place, level, ministry, matched
+  tags), whether it was "llm" or "basic" mode, and the Cypher it ran. If the question was spoken, the backend
+  also reads the answer aloud. The page adds the reply to the chat you asked in, even if you have since
+  opened another one, and saves it.
+
+
+7. SEARCH BY MEANING
+====================
+
+Word search can't connect "buy a cow" to "dairy". Meaning search can.
+
+HOW IT WORKS
+  - A vector is a list of 768 numbers that stands for a text's meaning. Similar meanings get similar numbers.
+  - While importing, embeddinggemma makes one for every scheme from its name and the first 300 characters of
+    its description.
+  - When you ask, it makes one for your question. Words every scheme shares ("schemes for") and place names
+    are taken out first. This runs on the processor, not the graphics card, which leaves the card to the
+    larger model. It takes about 0.1 seconds.
+  - Neo4j's vector index finds the 500 closest schemes, and the place filter is applied to those.
+  - A scheme is added only if its similarity is at least 0.33, and at least 75% of the closest one's. At most
+    30 are added.
+
+WHEN IT IS USED
+  - For searches that needed the AI to understand them.
+  - For plain searches that found nothing, only partial matches, or only nationwide schemes.
+  - When the AI calls a first question chat or off-topic. Small models do that to real needs, so meaning
+    search is tried before giving up.
+  Not for: counts, rankings, comparisons, one scheme, questions about documents or amounts, or "all schemes".
+
+WHAT IT CHANGES
+  - Close schemes are added, and the list is sorted by similarity. Schemes that also matched the words or tags
+    get a small bonus (0.05).
+  - If none of the closest schemes has a tag the AI only guessed, that tag was wrong. Its results are removed.
+  - With a state in the question, nationwide schemes are added only when the state has nothing of its own.
+  - The reply says how many were added: "I also added 21 that mean something similar."
+
+If embeddinggemma isn't available, searches carry on without this step.
+
+
+8. EVERY KIND OF QUESTION, WITH REAL EXAMPLES
+=============================================
+
+These were run through the app's own code while writing this file.
+
+"schemes for farmers in Bihar"                                         AI used: no
+  Every word is understood. Plan: search, tag Farmer, place Bihar.
+  "I found 24 schemes for farmers in Bihar. Another 52 are for all of India." and 24 schemes.
+
+"widow pension in Pune"                                                AI used: for the plan
+  It doesn't say "schemes", so the AI plans it. Pune becomes Maharashtra.
+  "I found 2 schemes for widows in Maharashtra. Another 12 are for all of India."
+
+"I need money to buy a cow"                                            AI used: for the plan
+  Plan: search, tag Farmer (guessed), keyword "cow". 16 match the word and 21 are added by meaning.
+
+"schemes for boat motor"                                               AI used: for the plan
+  Plan: search, tag Fisherman (guessed), keywords "boat motor". 1 matches and 4 are added by meaning.
+
+"how many schemes are available in maharashtra"                        AI used: no
+  "I found 83 schemes in Maharashtra. Another 680 are for all of India."
+
+"compare farmer schemes in bihar and maharashtra"                      AI used: no
+  "I found 31 schemes for farmers in Bihar and Maharashtra. Bihar: 24, Maharashtra: 7."
+
+"which department has the most schemes"                                AI used: no
+  "Labour Department has the most schemes, with 302." and the top 10.
+
+"tell me about PM-KISAN"                                               AI used: no
+  The name is recognised. Its description, benefits and who can apply are copied from the graph.
+
+"is PM-KISAN paid in instalments?"                                     AI used: for the plan and the reply
+  "Yes, PM-KISAN is paid in instalments. Each eligible family receives an amount of 2,000 rupees every four
+  months." Code adds the note, date and link.
+
+"Pradhan Mantri Moon Travel Yojana" (made up)                          AI used: for the plan
+  "No scheme called 'Pradhan Mantri Moon Travel Yojana' was found."
+
+"which schemes am I eligible for"                                      AI used: no
+  Opens the eligibility form. Add "in Bihar" and Bihar is already chosen.
+
+"hello"                                                                AI used: no
+  A fixed greeting. Other small talk, such as "what can you do", is answered by the AI.
+
+"what is the capital of France"                                        AI used: for the plan
+  "I can only help with Indian government schemes."
+
+
+9. FOLLOW-UP QUESTIONS
+======================
+
+The backend remembers nothing between questions. The page sends the last 3 turns each time.
+
+  "schemes for farmers in Bihar"            24 schemes
+  "what documents do I need for             "second" is looked up in the list that was sent. The second scheme
+   the second one"                          was Beej Masaale Ki Yojana, so its documents are copied out. No AI.
+  "what about Gujarat?"                     The AI sees the earlier question, keeps Farmer and changes the
+                                            place. 145 schemes.
+
+- Only the first 5 schemes of each answer are sent, so "the fifth one" is the furthest you can point.
+- Results of the eligibility check count as an answer, so "the first one" works after it too.
+- Error messages and unfinished forms are not sent.
+- Clicking a scheme's name asks "Tell me about (that scheme)", so it works at any position in the list. For
+  the few schemes with nearly the same name, the similar ones are listed too.
+
+
+10. THE ELIGIBILITY CHECK
+=========================
+
+No AI is involved. It opens from "Check my eligibility" on the start page, the same button under the latest
+answer that lists more than one scheme, or by asking which schemes you are eligible for.
+
+THE QUESTIONS (EligibilityForm.vue)
+  1. State (required)   2. Age   3. Gender   4. Social category   5. Yearly family income   6. Situation
+     (tick all that apply)
+  - Everything except the state can be skipped. Back returns to earlier questions.
+  - Choosing a gender or category moves on by itself. Income accepts commas and the rupee sign.
+  - States and situations come from the graph (GET /eligibility).
+  - Widow and pregnancy are hidden for men.
+  - A half-finished form is saved with the chat, so it survives a reload.
+
+THE MATCHING (eligibility.py)
+  All schemes for the state and for all of India are read once and kept in memory. Each is compared:
+
+  Rule                The scheme is ruled out when                    It needs checking when
+  ------------------  ----------------------------------------------  ----------------------------------
+  Who can apply       it isn't for people, and not for businesses     it is for businesses
+                      either, or it is only for businesses and
+                      you said you don't own one
+  Age                 you are outside the limits                      you skipped age
+  Income              you earn more than income_max                   you skipped it, or are between limits
+  Gender              it is for women and you said male               skipped, or transgender
+  Category            yours isn't on its list                         you skipped it
+  Situation           you have none of those it needs                 skipped, or "below poverty line" not
+                                                                      ticked (people may not know)
+  Aimed at            it is for widows or new mothers and             the tags say it is for a group you
+                      you said male                                   didn't tick
+  Unclear topics      never                                           always
+  Illness             never                                           it mentions a disease or patients
+
+  Skipping a question never rules a scheme out.
+
+  BEST MATCH      nothing needs checking, at least one rule fits, no unread condition asks for something
+                  special (a course, land, registration), and either it is for people like you or it has no
+                  other conditions. Fitting only by age isn't enough if there are other conditions.
+  NEEDS CHECKING  everything else that isn't ruled out. Under each scheme it says what fits you, what to
+                  check, and up to 3 conditions word for word.
+
+  Order: best matches come before those that need checking. Within each, schemes aimed at someone else or at
+  businesses go last. The rest go by how much they match about who you are, then the most rules matched, the
+  fewest things to check, and your own state before nationwide. The first 200 are shown.
+
+  Example: a 68-year-old SC widow in Bihar with an income of 60,000 rupees. 792 schemes checked, 1 good match
+  and 424 that might fit. Few are "best matches" on purpose: it says so only when it is sure.
+
+"Change my answers" reopens the form filled in with what you said.
+
+
+11. MARATHI AND SPEECH
+======================
+
+MARATHI
+  Choose the language at the top. The question is translated with Google Translate, then treated like any
+  English one. Replies are in English. The chat shows your original words. If translation fails, it says so
+  and suggests asking in English. If a program calls the API with an empty language, the backend guesses it.
+
+SPEAKING
+  The microphone button appears if the browser supports speech recognition (Chrome and Edge do). The browser
+  turns speech into text, in English or Marathi, and it is sent straight away.
+
+READING ALOUD
+  Answers to spoken questions are read aloud by the BACKEND's computer, using Windows' own voices, at the same
+  time as the reply is sent. On another device you won't hear it. For Marathi it looks for a Marathi or Hindi
+  voice. For English it prefers an Indian English one.
+
+
+12. THE SCREEN: EVERY FEATURE
+=============================
+
+START PAGE        The question box, the eligibility button and three example questions you can click.
+
+QUESTION BOX      Grows as you type. Enter sends, Shift+Enter starts a new line. Enter while choosing a Marathi
+                  word doesn't send. It can't send while an answer is on its way.
+
+ANSWERS           Web links can be clicked. The time is shown under each message. "Basic search" appears when
+                  the AI wasn't available. After 12 seconds of waiting, the message changes to "Still working".
+                  The chat scrolls to the start of the latest question, so you read from the beginning.
+
+SCHEME LIST       Shows 5 schemes, with a button for all. Each has its number, name, description, where it
+                  applies and its department.
+                  - Click a name to ask about that scheme.
+                  - Filter by where it applies (whole state, across India) or, after an eligibility check, by
+                    best matches or need checking. Filters appear only when there is more than one kind.
+                  - Numbers don't change when filtered, so "the second one" still means number 2.
+
+WIDE SCREENS      At 1280 pixels or wider, schemes are in a panel beside the chat. It shows the latest list. Each
+                  answer has a button to show its own list there. On smaller screens the list is in the chat.
+
+CHATS             Kept in a list at the side, or behind the menu button on smaller screens.
+                  - New chat reuses an empty one if there is one.
+                  - Rename with the pencil or a double-click. Enter saves, Esc cancels. Up to 60 characters.
+                  - Without a name, a chat is called by its first question.
+                  - Delete shows an Undo bar for 8 seconds.
+                  - "End chat" closes a chat. You can still read it, but the question box, scheme names and
+                    eligibility buttons stop working. "Continue it" opens it again.
+                  - You can open another chat while waiting. The answer goes to the right one.
+
+LIGHT AND DARK    Follows your computer until you choose with the sun or moon button. Then your choice is kept.
+
+ERRORS            Shown in the chat with "Try again", which replaces the failed question and asks it again.
+
+PHONES            The chat list slides in from the side, and theme and "End chat" move into it. Buttons are large
+                  enough to tap.
+
+ACCESSIBILITY     Labels for screen readers, new messages announced, keyboard focus shown, and no animation if
+                  the computer is set to reduce motion.
+
+
+13. WHAT IS REMEMBERED, AND WHERE
+=================================
+
+  In the browser (localStorage)        All chats, with their answers and scheme lists, and the chosen theme.
+                                       Clearing the browser's data for this site deletes them.
+  In the backend's memory, until it    Tags, places and departments; every scheme's name and words; the
+  restarts                             eligibility data of states already checked.
+  In Ollama's memory                   Both models, for 30 minutes after they were last used.
+  On disk                              Neo4j's own database, schemes.json, the source file and vectors.npz.
+
+There are no user accounts. The backend doesn't save chats, but it does print each question, its translation
+and its plan in its terminal.
+
+
+14. WHEN SOMETHING GOES WRONG
+=============================
+
+  Problem                              What the app does
+  -----------------------------------  --------------------------------------------------------------------
+  AI model loading or missing          Plain questions work as normal. Others wait up to 5 seconds, then use
+                                       word matching, and the page shows "Basic search". Loading goes on in
+                                       the background. Search by meaning still works if its model is there.
+  AI fails while writing a reply       A standard reply is used.
+  embeddinggemma missing               No search by meaning. Everything else works.
+  Neo4j off                            "Can't reach the scheme database. Check that Neo4j is running."
+  Graph is empty                       The backend's terminal says to run import_schemes.py.
+  Translation fails                    "Couldn't translate your question right now..."
+  Backend off                          The page says it can't reach the backend, with "Try again".
+  Any other error                      A general message on the page. The details go to the backend's terminal.
+
+Why loading runs in the background: Ollama gives up loading a model if the request that asked for it is
+cancelled. So one long request (up to 5 minutes) loads it, and questions use it only once it is ready.
+
+
+15. THE API
+===========
+
+  POST /ask           Sends: question (required), history, speech_lang ("en-IN" or "mr-IN"), speech_mode
+                      Gets:  answer, schemes, mode ("llm" or "basic"), cypher, question, lang, type, and
+                             start_check and check_answers when the form should open
+  GET  /eligibility   The choices for the form: states, genders, categories, groups
+  POST /eligibility   Sends: state (required), age, gender, category, income, groups
+                      Gets:  answer, counts, and schemes with fit, matches, to_check, conditions
+  GET  /health        {"status": "ok"}
+
+  Errors come as {"error": "message"}: 400 for a bad request, 503 when Neo4j or translation is unavailable,
+  500 for anything else.
+
+  "mode" is "basic" only when the AI was needed but unavailable. "llm" doesn't mean the AI was used: plain
+  questions also say "llm".
+
+
+16. SETTINGS
+============
+
+backend/.env (never put this file in Git, it holds your password):
+  NEO4J_URI, NEO4J_USERNAME, NEO4J_PASSWORD     how to reach Neo4j
+  OLLAMA_MODEL    qwen2.5-coder:7b              try qwen2.5-coder:3b on a slower computer
+  EMBED_MODEL     embeddinggemma                import again after changing it
+  OLLAMA_URL      http://127.0.0.1:11434
+  PORT            5000
+  FLASK_DEBUG     false                         true restarts the server when code changes
+
+frontend/.env (optional):
+  VITE_API_URL    http://127.0.0.1:5000
+
+The backend accepts connections from other devices on your network and has no login. Turn on FLASK_DEBUG only
+on a network you trust.
+
+
+17. TESTS AND ACCURACY REPORTS
+==============================
+
+UNIT TESTS (backend/tests/test_schemes.py), 38 tests. Run from the backend folder:
+
+    venv\Scripts\python -m unittest discover tests
+
+  They cover building the data, reading rules, eligibility matching, checking the file before import, copied
+  answers, places, search by meaning, fast plans and spelling.
+
+ACCURACY TESTS (evaluation/). They compare the app with two ways of searching the same schemes in a CSV file:
+  Basic    keeps the rows containing every word, like filtering a spreadsheet
+  Ranked   BM25, the standard way to order text by how well its words match
+
+  How a test works:
+  1. Questions are written and locked first, so they can't be adjusted to suit the results.
+  2. run.py asks them all and saves the results and times.
+  3. The results are mixed together, so the judges can't tell which system found them.
+  4. AI judges mark each one, following judging_rules.md.
+  5. The scoring scripts apply pass marks that were fixed in advance.
+
+  Results, as questions answered well:
+    Accuracy report, 50 new questions      app 46 (34 before fixes), ranked CSV 25, basic CSV 22
+    Search by meaning, 40 new questions    app 30 (20 without it), ranked CSV 12, basic CSV 12
+
+  A person checked 50 of the AI's marks behind the accuracy report and agreed with 37, so treat the numbers as
+  a good guide, not as exact.
+
+
+18. EVERY FILE
+==============
+
+backend/
+  app.py               The web server: receives questions, returns answers, handles errors
+  assistant.py         The brain: spelling, plans, searches, replies
+  llm.py               Talks to the large AI model and loads it in the background
+  meaning.py           Search by meaning: makes and compares vectors
+  places.py            States, their other names, cities and districts
+  graph_query.py       The Neo4j connection, read-only queries, the vocabulary
+  chatbot.py           Marathi translation and reading aloud
+  eligibility.py       Compares a person's answers with the rules
+  rules.py             Reads the rules from eligibility text, while building
+  build_schemes.py     Makes schemes.json from the source file
+  import_schemes.py    Loads schemes.json into Neo4j, or checks that they match
+  corrections.json     Facts checked by hand
+  config.py            Reads the settings
+  requirements.txt     Python packages
+  .env, .env.example   Your settings, and a blank copy
+  schemes.json         The built data. Not in Git, rebuild it with build_schemes.py
+  data/                The source file and saved vectors. Not in Git. data/umang holds 11 files from an early
+                       trial, which nothing uses
+  tests/               Unit tests
+
+frontend/
+  public/icon.svg      The browser tab's icon
+  index.html           The page. Sets light or dark before anything is drawn, so it doesn't flash
+  src/main.js          Starts Vue
+  src/App.vue          Shows Chat.vue
+  src/api.js           The backend's address
+  src/theme.js         Light and dark mode
+  src/reach.js         Turns a location into "All of Bihar" or "Across India"
+  src/style.css        Colours, both themes, layout of the scheme list
+  src/components/
+    Chat.vue             The main screen: chats, asking, saving, speech, the side panel
+    ChatSidebar.vue      The list of chats
+    ChatMessage.vue      One message: yours, a reply, an error or the form
+    Composer.vue         The question box
+    EligibilityForm.vue  The six questions
+    SchemeList.vue       The list of schemes, with filters
+    RenameInput.vue      The field for renaming a chat
+    Skeleton.vue         Grey bars shown while waiting
+    Icon.vue             All icons
+  package.json, vite.config.js, tailwind.config.js, postcss.config.js     Packages and build settings
+
+evaluation/
+  csv_search.py                        The two CSV searches
+  run.py                               Asks every question and saves the results
+  make_sheets.py, make_sheets_after.py Make the mixed-up lists for the judges
+  score.py, score_after.py             Turn the marks into scores
+  meaning_test.py                      The same for search by meaning
+  accuracy_report.py, meaning_report.py  Write the two reports (.html, printed to .pdf)
+  questions*.csv, lock*.json           The questions, and the records of when they were fixed
+  results*/                            Results and marks
+  judging_rules.md                     What the judges were told
+  check_these_50.csv                   The marks a person checked
+  schemes.csv                          The schemes as a CSV. Not in Git, csv_search.py makes it
+  report_style.css, requirements.txt   How the reports look, and the packages the tests need
+
+Top folder
+  README.md              Setup, data and API
+  brains.txt             This file
+  .vscode/tasks.json     What Ctrl+Shift+B runs
+  package.json           Leftover styling packages. The frontend has its own
+
+
+19. KNOWN LIMITS
+================
+
+- The data is from July 2026. Only 4 schemes have been checked by hand since. Amounts can be out of date.
+- There are no deadlines or phone numbers. Who is EXCLUDED is known only for a few corrected schemes. The bot
+  says so when asked.
+- Tags come from word matching, so some schemes have a wrong tag or lack one.
+- The small AI model sometimes picks the wrong tag. Known cases: actors and musicians treated as artisans, and
+  toddy tappers as fishermen.
+- Some real needs still get "I can only help with schemes". A known case is "my husband drinks and beats me".
+- Search by meaning uses only a scheme's name and the start of its description, not its full rules.
+- The eligibility check only knows about age, income, gender, category and situation.
+- "Cypher" in a reply shows the main query only, not the extra ones for counting or meaning.
+- Replies are always in English.
+
+
+20. CHANGING THINGS
+===================
+
+  To...                                Do this
+  -----------------------------------  --------------------------------------------------------------------
+  Correct a scheme                     Add it to corrections.json, build, import, restart the backend
+  Get newer source data                Delete data/smartduke/Schemes.csv, build, import, restart
+  Add or change a tag                  Edit TAG_WORDS in build_schemes.py, build, import, restart. If it is
+                                       for people, add it to PEOPLE in assistant.py so replies read well
+  Teach it an everyday word            Add it to SYNONYMS in assistant.py, restart
+  Add a city                           Add it to PLACES in places.py, restart
+  Add an example question              EXAMPLES in Chat.vue
+  Change colours                       The variables at the top of style.css
+  Make search by meaning stricter      Raise MIN_SIMILARITY or SHARE_OF_BEST in meaning.py, restart
+  Change how the AI understands        PLAN_PROMPT in assistant.py, restart
+  Check that the graph is up to date   import_schemes.py --check
+
+Commands, from the project's top folder:
+
+    backend\venv\Scripts\python backend\build_schemes.py
+    backend\venv\Scripts\python backend\import_schemes.py
+    backend\venv\Scripts\python backend\import_schemes.py --check

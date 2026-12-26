@@ -1,0 +1,636 @@
+{
+ "load_seconds": 0.4896311000920832,
+ "M1": {
+  "seconds": [
+   0.025750599917955697,
+   0.02890760009177029,
+   0.028258200036361814
+  ],
+  "names": [
+   "Aatmanirbhar Gujarat Scheme for assistance to MSMEs: Assistance for Reimbursement of CGTMSE Fees",
+   "Deen Dayal Upadhyaya Swawlamban Yojana",
+   "Mahila Adhikarita Yojana under NSKFDC- Haryana",
+   "Pradhan Mantri Formalisation Of Micro Food Processing Enterprises",
+   "Scheme for Small Business Owners of Scheduled Castes to Buy a Place of Business/Shop"
+  ],
+  "total": 5
+ },
+ "M2": {
+  "seconds": [
+   0.021949299960397184,
+   0.021699300035834312,
+   0.023956799996085465
+  ],
+  "names": [],
+  "total": 0
+ },
+ "M3": {
+  "seconds": [
+   0.016809900058433414,
+   0.017577399965375662,
+   0.017890800023451447
+  ],
+  "names": [],
+  "total": 0
+ },
+ "M4": {
+  "seconds": [
+   0.021629199967719615,
+   0.0264035000000149,
+   0.028333100024610758
+  ],
+  "names": [],
+  "total": 0
+ },
+ "M5": {
+  "seconds": [
+   0.019922100007534027,
+   0.021257800050079823,
+   0.02218279999215156
+  ],
+  "names": [],
+  "total": 0
+ },
+ "M6": {
+  "seconds": [
+   0.015274500008672476,
+   0.019837999949231744,
+   0.018187799956649542
+  ],
+  "names": [
+   "Maintenance Of Pregnant Desi Indigenous Cows Ration For BPL Families",
+   "MMKY-New Tank Excavation Under Brackish Water Aquaculture",
+   "Mukhyamantri Ayushman Aarogya Yojana",
+   "Mukhyamantri Chiranjeevi Swasthya Beema Yojana",
+   "Mukhyamantri Nijee Nalkup Yojana",
+   "Mukhyamantri Sudharit Kamdhenu Scheme",
+   "Nalkoop Khanan Yojana- Madhya Pradesh",
+   "Niji Talabon Ka Jirnoddhar Ki Yojana",
+   "Pathari Kshetr Talab Nirman Aadharit Matsya Paalan ki Yojana",
+   "Personal Accident Assistance Scheme",
+   "Talab Matsyiki Vishesh Sahayata Yojana (Anusuchit Jaati/Janajati/Ati Pichhada)"
+  ],
+  "total": 11
+ },
+ "M7": {
+  "seconds": [
+   0.018647999968379736,
+   0.02544840006157756,
+   0.025992800015956163
+  ],
+  "names": [],
+  "total": 0
+ },
+ "M8": {
+  "seconds": [
+   0.020631900057196617,
+   0.017600400024093688,
+   0.02317560010123998
+  ],
+  "names": [],
+  "total": 0
+ },
+ "M9": {
+  "seconds": [
+   0.022013199981302023,
+   0.030102599994279444,
+   0.023455000016838312
+  ],
+  "names": [
+   "Chikitsa Pratipoorti Yojana",
+   "Financial Assistance for the Treatment of Blind, Disabled, Deaf, Dumb, or Mentally Challenged Ex-Servicemen and their Dependents (Wife and Children)",
+   "Financial Assistance for Treatment of Chronic Diseases (HBOCWWB)",
+   "Free Medical Assistance (Gujarat)",
+   "Gambhir Bimari Sahayata Yojana",
+   "Goa Mediclaim Scheme",
+   "Labour Welfare Scheme (Health)",
+   "Medical Assistance (A.B.O.C.W.W.B)",
+   "Medical Expenses for Treatment of Major Ailments of a Beneficiary",
+   "Medical Expenses-Treatment for Major Ailments Including Surgery",
+   "Pradhan Mantri Awaas Yojana - Gramin"
+  ],
+  "total": 11
+ },
+ "M10": {
+  "seconds": [
+   0.028561900020577013,
+   0.02529829996638,
+   0.03297049994580448
+  ],
+  "names": [
+   "6% Interest Subsidy on Loans taken through Banks for Study Abroad",
+   "ASEAN-India Research Training Fellowship",
+   "Backward Classes Foreign Study Scholarship Scheme",
+   "Begum Hazrat Mahal National Scholarship Program",
+   "Central Vigilance Commission (CVC) Internship Scheme",
+   "Chief Minister's Overseas Scholarship Scheme for Minorities",
+   "Chief Ministers’ Education Assistance Scheme",
+   "Comprehensive Educational Loan Scheme - Sikkim",
+   "Dr. Baba Saheb Ambedkar Loan for Higher Study in Foreign Countries",
+   "Education Loan Scheme (NSFDC)",
+   "Education Loan Scheme under NSFDC- Haryana",
+   "Education Loan Scheme under NSKFDC- Haryana",
+   "Education Loan Scheme: Haryana Women Development Corporation",
+   "Foreign Study Loan",
+   "Foreign Study Loan Scheme (GUEEDC)",
+   "Free Education For Sports Medal Winners / Participants Of National/ International Events",
+   "Goa State Export Market Development Scheme, 2008",
+   "INAE Travel Grant Scheme for Engineering Students from IITs/NITs/Govt. Approved Engineering Colleges/Institutions other than AICTE",
+   "Interest Subsidy Scheme on Education Loan",
+   "Internship Scheme By The Unique Identification Authority Of India (UIDAI)",
+   "Internship Scheme Of Employees’ Provident Fund Organisation (EPFO)",
+   "Junior Research Fellowship (JRF) And Research Associateship (RA) For Foreign Nationals",
+   "Loan Based Schemes For Safai Karamchari - Education Loan",
+   "Loan For Foreign Study (E.B.C.)",
+   "Loan For Foreign Study (S.E.B.C.)",
+   "Loans to Tribal Students for Higher Studies Abroad",
+   "Mahatma Jyothiba Phule Overseas Vidya Nidhi for BC and EBC Students",
+   "Manohar Parrikar Goa Scholars Scheme",
+   "Marang Gomke Jaipal Singh Munda Overseas Scholarship Scheme",
+   "Marketing Development Assistance Scheme",
+   "Maulana Azad Education Finance Foundation Scheme",
+   "Mukhyamantri Noni Babu Medhavi Shiksha Sahayata Yojana",
+   "National AIDS Control Organisation (NACO) Internship Programme",
+   "National Centre For Communication Security (NCCS) Internship Scheme",
+   "National Overseas Scholarship For Scheduled Caste Etc. Candidates",
+   "National Overseas Scholarship For Scheduled Tribes (ST) Students",
+   "National Overseas Scholarship For Students With Disabilities",
+   "NIELIT Internship Programme",
+   "Overseas Educational Loan Scheme",
+   "Padho Pardesh",
+   "Prime Minister's Scholarship Scheme",
+   "Prime Minister's Scholarship Scheme for Railway Protection Force",
+   "Research Study/Seminar (Grant-in-Aid Scheme)",
+   "Scheme For Study In Abroad",
+   "Scholarships for Meritorious Students to Study Abroad",
+   "Study Abroad Scholarships (Scheduled Tribe)",
+   "Tagore National Fellowship for Cultural Research",
+   "TEC Internship Scheme",
+   "Videsh Siksha Yojana (MPBOCWWB)"
+  ],
+  "total": 49
+ },
+ "M11": {
+  "seconds": [
+   0.023114899988286197,
+   0.01926219998858869,
+   0.017081900034099817
+  ],
+  "names": [
+   "Alpshankhyak Vikas Nidhi",
+   "Assistance for Installation of Sprinkler / Drip Micro Irrigation Systems",
+   "Assistance For Purchase of Aids/Appliances",
+   "Chief Minister’s Solar Rooftop Capital Incentive Scheme",
+   "Coaching Assistance Scheme for Preparation of Recruitment Exams for Scheduled Caste Students",
+   "Coaching Assistance to Scheduled Castes Students for Preparation of Examination Like IIM, NIFT, NLU, CEPT",
+   "Coir Vikas Yojana- Coir Industry Technology Upgradation Scheme",
+   "Credit Linked Subsidy Scheme for Middle Income Group",
+   "Disable Marriage Scheme (Divyang Lagna Sahay)",
+   "Distribution of Seeds of more productions varieties/ Hybrids varieties Seeds and fertilizer at subsidies etc. to Adivasi farmers in Tribal Area: Agricultural Fair/Exhibition/Farmer Camp Gujarat",
+   "Dr. Ambedkar Awas Yojana",
+   "Dr. Baba Saheb Ambedkar Loan for Higher Study in Foreign Countries",
+   "Dr. P. G. Solanki Scheme for Loan/Assistance to Law Graduates of Scheduled Caste",
+   "Dr. P. G. Solanki Scheme for Loan/Assistance to Medical Graduate Doctors of Scheduled Caste",
+   "Dr. P. G. Solanki Scheme for Loan/Assistance to Medical Post Graduate Doctors of Scheduled Caste",
+   "Dr. P. G. Solanki Scheme for Stipend to Scheduled Caste Lawyers",
+   "Dr. S. Radhakrishnan UGC Post-Doctoral Fellowship",
+   "Dr. Savitaben Ambedkar Inter Caste Marriage Assistance Scheme",
+   "Establishment of 12 Milch Animal Farm",
+   "Establishment of 50 Milch Animals Dairy Unit",
+   "Establishment of Entrepreneur for Breed Development in Small Ruminant Sector (Sheep and Goat Farming)",
+   "Establishment of Regional Semen Production Laboratory and Semen Bank for sheep and goat",
+   "Financial Assistance for the Marriage of Daughters of Widows/Destitute Women belonging to the Scheduled Caste",
+   "Financial Assistance To Dependent Children Of Widows And Destitute Women",
+   "Free Travel in S.T Bus to the Disabled Persons",
+   "Grant-in-Aid to Non-governmental Organisations Running Residential Homes for the Children, Aged, and Vulnerable Persons Under Social Defence",
+   "Hostel Scheme for Disabled Students",
+   "Incentive Scheme for MSMEs in Powerloom Sector: Interest Subsidy on Term Loan",
+   "Incentive Scheme for MSMEs in Powerloom Sector: State Capital Investment Subsidy",
+   "Incentive Scheme for MSMEs in Powerloom Sector: Subsidy for Energy Efficiency",
+   "Incentive Scheme for MSMEs in Powerloom Sector: Subsidy for Patent Registration",
+   "Incentive Scheme for MSMEs in Powerloom Sector: Subsidy for Standard Quality Compliance",
+   "Incentive Scheme for MSMEs in Powerloom Sector: Subsidy for Water Conservation/ Environment Compliance",
+   "Incentive Scheme for MSMEs in Powerloom Sector: Subsidy on Stamp Duty and Registration Fees",
+   "Incentive Scheme for MSMEs in Powerloom Sector: Waiver of Electricity Duty",
+   "Incentive Scheme for MSMEs in Powerloom Sector: Work Force Welfare Assistance",
+   "Incentives by MSME Department for Setting Up of Aromatic Industries in Aroma Park located at SIIDCUL, Kashipur - Centre for Aromatic Plants",
+   "Integrated Horticulture Development Program for Tribal Area Farmers (TASP) HRT-3",
+   "Interest Subvention Scheme For Housing Loan For Regular State Government Employee Under APUN GHAR",
+   "Junior Research Fellowship (JRF) And Research Associateship (RA) For Foreign Nationals",
+   "Kanya Sumangala Yojana",
+   "Kisan Suryoday Yojana (KSY)",
+   "Loan Assistance to Scheduled Castes Students for Commercial Pilot Training",
+   "Maintenance of Govt Boys and Girls Hostels (SC)",
+   "Mamata Scheme",
+   "Manav Garima Yojana",
+   "Marketing Development Assistance Scheme",
+   "Meghalaya Tourism Development & Investment Promotion",
+   "Mukhya Mantri Grihini Suvidha Yojana",
+   "Nandaa Gaura Yojana",
+   "National Agriculture Market",
+   "National Food Security Scheme (Priority Households - White Ration Card) - Uttarakhand",
+   "National Livestock Mission: Establishment of Entrepreneurship for Breed Development of Rural Poultry",
+   "National Livestock Mission: Establishment of State Semen Bank",
+   "National Livestock Mission: Promotion of Piggery Entrepreneur",
+   "NSAP - Indira Gandhi National Old Age Pension Scheme",
+   "Old Age Pension - Chandigarh",
+   "Orunodoi 3.0",
+   "Package for strengthening to sugar co-operatives as may be policy decided by the State Government",
+   "Pashu Palan Yojana (GSKVN)",
+   "Pension To Widows And Destitute Women-Chandigarh",
+   "Petrol Subsidy To Persons With Disability",
+   "Pradhan Mantri Awaas Yojana - Gramin",
+   "Pradhan Mantri Awas Yojana – Urban: Individual House Construction Component - Beneficiary Led Construction (BLC) Uttarakhand",
+   "Pradhan Mantri Fasal Bima Yojna (PMFBY)",
+   "Pradhan Mantri Formalisation Of Micro Food Processing Enterprises",
+   "Prosthetic Aid and Appliances for Person with Disabilities",
+   "Relief and Rehabilitation Assistance to Sri Lankan Refugees in the Refugee Camps",
+   "Sagar Khedu Sarvangi Vikas Yojana",
+   "Sant Surdas Scheme",
+   "Sardar Patel Awas Yojana",
+   "Satyvadi Raja Harishchandra Marnotar Sahay Yojana",
+   "Savitribai Jyotirao Phule Fellowship For Single Girl Child",
+   "Scheme for Integrated Development for Horticulture (HRT-2)",
+   "Scheme for Small Business Owners of Scheduled Castes to Buy a Place of Business/Shop",
+   "Scheme to Provide Financial Assistance to Registered Organizations/Government Organization/Non-Government Organizations/Institutions for Running Residential Facilities/Half Way Homes for Persons with Disabilities",
+   "Single Point Registration Scheme",
+   "Student Housing Scheme for Students with Disabilities",
+   "Sub-mission on Breed Development of Livestock and Poultry",
+   "Yashwantrao Chavan Mukta Vasahat Yojana for VJNTs"
+  ],
+  "total": 80
+ },
+ "M12": {
+  "seconds": [
+   0.0253173999954015,
+   0.023134499904699624,
+   0.02619180001784116
+  ],
+  "names": [],
+  "total": 0
+ },
+ "M13": {
+  "seconds": [
+   0.02512050000950694,
+   0.027060899999924004,
+   0.027272799983620644
+  ],
+  "names": [
+   "Mukhyamantri Majadoor Suraksha Yojana"
+  ],
+  "total": 1
+ },
+ "M14": {
+  "seconds": [
+   0.0246478000190109,
+   0.03823569999076426,
+   0.026218899991363287
+  ],
+  "names": [],
+  "total": 0
+ },
+ "M15": {
+  "seconds": [
+   0.02906060009263456,
+   0.024689999991096556,
+   0.027616000035777688
+  ],
+  "names": [],
+  "total": 0
+ },
+ "M16": {
+  "seconds": [
+   0.013432799954898655,
+   0.016296699992381036,
+   0.017127100029028952
+  ],
+  "names": [],
+  "total": 0
+ },
+ "M17": {
+  "seconds": [
+   0.013269499992020428,
+   0.013199799926951528,
+   0.01993359997868538
+  ],
+  "names": [],
+  "total": 0
+ },
+ "M18": {
+  "seconds": [
+   0.02585979993455112,
+   0.03193860000465065,
+   0.02961149998009205
+  ],
+  "names": [],
+  "total": 0
+ },
+ "M19": {
+  "seconds": [
+   0.021055800025351346,
+   0.02420370001345873,
+   0.02380929992068559
+  ],
+  "names": [
+   "Barbershop Renovation Grant",
+   "Financial Assistance to Launderers and Barbers",
+   "Nai Hetu Avashyak Upkaran Sahayata Yojana"
+  ],
+  "total": 3
+ },
+ "M20": {
+  "seconds": [
+   0.019228000077418983,
+   0.018784500076435506,
+   0.02263909997418523
+  ],
+  "names": [
+   "West Bengal Transport Workers’ Social Security Scheme: Assistance for Education of Children",
+   "West Bengal Transport Workers’ Social Security Scheme: Assistance for Marriage",
+   "West Bengal Transport Workers’ Social Security Scheme: Assistance for Purchase of Spectacles",
+   "West Bengal Transport Workers’ Social Security Scheme: Assistance on Death and Permanent Disablement",
+   "West Bengal Transport Workers’ Social Security Scheme: Assistance on Hospitalization",
+   "West Bengal Transport Workers’ Social Security Scheme: Family Pension",
+   "West Bengal Transport Workers’ Social Security Scheme: Funeral Expenses",
+   "West Bengal Transport Workers’ Social Security Scheme: Maternity Benefit",
+   "West Bengal Transport Workers’ Social Security Scheme: Medical Benefit for Major Ailments",
+   "West Bengal Transport Workers’ Social Security Scheme: Pension"
+  ],
+  "total": 10
+ },
+ "M21": {
+  "seconds": [
+   0.02134560002014041,
+   0.017380100092850626,
+   0.01940440002363175
+  ],
+  "names": [],
+  "total": 0
+ },
+ "M22": {
+  "seconds": [
+   0.025761099997907877,
+   0.025842900038696826,
+   0.02526139991823584
+  ],
+  "names": [
+   "Artificial Limbs and Assistive Devices Supply Scheme",
+   "Assistance to Persons with Disabilities for Purchase/Fitting of Artificial Limbs/Appliances",
+   "Behind the Ear Hearing Aids by Welfare of Differently Abled Persons",
+   "Bhima Bhoi Bhinnakshyama Samarthya Abhiyan",
+   "Cost of Hearing Aid for the Construction Workers",
+   "Financial Assistance For Aids And Appliances For Disabled Persons",
+   "Financial Assistance of Hearing Machine/Hearing Aid to Workers and their Dependents- Haryana Labour Welfare Board",
+   "Financial Assistive Devices for Persons with Disabilities",
+   "Government Special School for the Visually Handicapped and the Hearing Impaired",
+   "Grant for Purchase and Repair of Various Assistive Devices/Equipment for Persons with Disabilities",
+   "Persons With Disabilities Scheme In Colleges: Higher Education For Persons With Special Needs",
+   "Prosthetic Aid and Appliances for Person with Disabilities",
+   "Prosthetic Aid Scheme",
+   "Rehabilitation Treatment For The Disabled",
+   "Scheme Of Assistance To Disabled Persons For Purchase/Fitting Of Aids/Appliances",
+   "Scheme Of Assistance To Persons With Disabilities For Purchase/Fitting Of Aids And Appliances",
+   "State Programme For Rehabilitation Of Persons With Disabilities",
+   "Supply of Prosthetic Appliances to Differently Abled Persons",
+   "Top Class Education For Students With Disabilities",
+   "Welfare Services for Disabled Persons"
+  ],
+  "total": 20
+ },
+ "M23": {
+  "seconds": [
+   0.025527299963869154,
+   0.023038299987092614,
+   0.028547100024297833
+  ],
+  "names": [
+   "Chief Minister Kanya Utthan Yojana"
+  ],
+  "total": 1
+ },
+ "M24": {
+  "seconds": [
+   0.028634199989028275,
+   0.029302599956281483,
+   0.027301300084218383
+  ],
+  "names": [
+   "Lifetime Contribution to Tiatr Awards (Commercial)"
+  ],
+  "total": 1
+ },
+ "M25": {
+  "seconds": [
+   0.0311802999349311,
+   0.025354500045068562,
+   0.026830699993297458
+  ],
+  "names": [],
+  "total": 0
+ },
+ "M26": {
+  "seconds": [
+   0.03459699999075383,
+   0.03247999993618578,
+   0.03270330000668764
+  ],
+  "names": [
+   "Assam Tea Plantations Provident Fund Scheme",
+   "Establishment of Tea Factories - Uttarakhand Tea Development Board",
+   "Mukhya Mantrir Eti koli duti paat",
+   "Promotion And Development Of Tea Tourism Infrastructure In Assam",
+   "Social Security for Tea Plantation Workers in Assam",
+   "Tea Development Programme in the Hilly Districts of Uttarakhand - Uttarakhand Tea Development Board"
+  ],
+  "total": 6
+ },
+ "M27": {
+  "seconds": [
+   0.0223865999141708,
+   0.02333410002756864,
+   0.021179999923333526
+  ],
+  "names": [
+   "Annapurna Scheme: Seed Production Programme",
+   "Arka Vertical Garden",
+   "Assistance for Establishment of On farm Storage for Sorting-Grading",
+   "Farm Storage Structure Scheme",
+   "Feed The Seed",
+   "Integrated Horticulture Development",
+   "Integrated Scheme on Agriculture Cooperation",
+   "Krishonnati Yojana - Sub Mission On Seed And Planting Material (SMSP)",
+   "Meghalaya Agriculture Warehouse Scheme",
+   "Mission on Integrated Development of Horticulture- NHM and HMNEH",
+   "Payment Related to Wheat Procurement",
+   "Procurement of Food Grains From Farmers at Support Price",
+   "Registration for Crop Procurement",
+   "Scheme for Integrated Development for Horticulture (HRT-2)"
+  ],
+  "total": 14
+ },
+ "M28": {
+  "seconds": [
+   0.02485240006353706,
+   0.02488639997318387,
+   0.026066199992783368
+  ],
+  "names": [
+   "Educational Assistance To Children Of Prisoners",
+   "Educational Assistance To Children Of Prisoners (Pursuing Professional Course)",
+   "Haryana Shubhra Jyotsna Pension Scheme",
+   "Ladli Laxmi Yojana",
+   "Marriage Assistance To Daughters Of Prisoners",
+   "SAKSHAM - KVK 2.0",
+   "Sanjay Gandhi Niradhar Grant Scheme",
+   "Sathya Ammaiyar Ninaivu Government Children Homes",
+   "Self-Employment Scheme For Dependents Of Prisoners",
+   "Swatantrata Sainik Samman Pension Scheme"
+  ],
+  "total": 10
+ },
+ "M29": {
+  "seconds": [
+   0.024682999937795103,
+   0.026846099994145334,
+   0.022411399986594915
+  ],
+  "names": [
+   "\"Integrated Farming for Productivity Improvement Scheme\" by the Coconut Development Board",
+   "AGR-4 Scheduled Castes Sub-Plan for Distribution of Seeds and Fertilizers Input Kits at Subsidised Rates to Scheduled Caste Cultivators",
+   "Development of Manures & Fertilizers: Assistance for Construction/Installation of Biogas Plants",
+   "Development of Manures & Fertilizers: Assistance for construction/Installation of Organic Manure Units",
+   "Development of Manures & Fertilizers: Assistance for Construction/Installation of Vermi-Compost Units",
+   "Distribution of Seeds of more productions varieties/ Hybrids varieties Seeds and fertilizer at subsidies etc. to Adivasi farmers in Tribal Area: Castor cake/Neem cake/ Liquid Fermented Organic Manure / Green manure seed (For mix in the soil) Gujarat",
+   "Galvanizing Organic Bio-Agro Resources Dhan (GOBARdhan)",
+   "Integrated Horticultural Development Program Through Diversification of Agriculture",
+   "Market Development Assistance",
+   "Organic Manure Scheme",
+   "Paramparagat Krishi Vikas Yojana",
+   "Paramparagat Krishi Vikas Yojana - Uttarakhand",
+   "Ramie Crop Scheme",
+   "Scheme on Promotion of Use of Liquid Fermented Organic Manure (LFOM) for Increasing Organic Carbon in Soil"
+  ],
+  "total": 14
+ },
+ "M30": {
+  "seconds": [
+   0.01942390005569905,
+   0.017810899997130036,
+   0.016962100053206086
+  ],
+  "names": [
+   "Deepawali Cash Gift Scheme (PULWS)",
+   "Funeral Assistance Scheme (PULWS)",
+   "Medical Termination of Pregnancy Scheme (PULWS)"
+  ],
+  "total": 3
+ },
+ "M31": {
+  "seconds": [
+   0.02279429999180138,
+   0.021351699950173497,
+   0.026030800072476268
+  ],
+  "names": [],
+  "total": 0
+ },
+ "M32": {
+  "seconds": [
+   0.02465519995894283,
+   0.025216300040483475,
+   0.021423400030471385
+  ],
+  "names": [],
+  "total": 0
+ },
+ "M33": {
+  "seconds": [
+   0.027754399925470352,
+   0.025399900041520596,
+   0.027774900081567466
+  ],
+  "names": [],
+  "total": 0
+ },
+ "M34": {
+  "seconds": [
+   0.025797799928113818,
+   0.027364399982616305,
+   0.028831199975684285
+  ],
+  "names": [
+   "Scheme for Conservation and Development of Indigenous Cattle and Murrah Development",
+   "Special Livestock Insurance Scheme"
+  ],
+  "total": 2
+ },
+ "M35": {
+  "seconds": [
+   0.02428909996524453,
+   0.024500900064595044,
+   0.02314689999911934
+  ],
+  "names": [],
+  "total": 0
+ },
+ "M36": {
+  "seconds": [
+   0.016117299906909466,
+   0.023637000005692244,
+   0.018122700043022633
+  ],
+  "names": [],
+  "total": 0
+ },
+ "M37": {
+  "seconds": [
+   0.01623079995624721,
+   0.01787410001270473,
+   0.015483899973332882
+  ],
+  "names": [],
+  "total": 0
+ },
+ "M38": {
+  "seconds": [
+   0.02443269989453256,
+   0.02438259997870773,
+   0.0292026000097394
+  ],
+  "names": [],
+  "total": 0
+ },
+ "M39": {
+  "seconds": [
+   0.015881699975579977,
+   0.015467599965631962,
+   0.021004000096581876
+  ],
+  "names": [
+   "AICTE Grant for Organizing Conference",
+   "Banglashree for Micro, Small and Medium Enterprises: State Capital Investment Subsidy (CIS)",
+   "Banglashree for Micro, Small and Medium Enterprises: Subsidy for State Goods and Services Tax (SGST)",
+   "Capital Subsidy",
+   "Coir Vikas Yojana- Coir Industry Technology Upgradation Scheme",
+   "Deen Dayal Upadhyaya Swawlamban Yojana",
+   "Financial Support To The Students Of N.E.R For Higher Professional Courses (NEC Merit Scholarship)",
+   "Pradhan Mantri Formalisation Of Micro Food Processing Enterprises",
+   "Pradhan Mantri Kaushal Vikas Yojana 4.0 - Recognition Of Prior Learning",
+   "Scheme for Enhancement of Technical Competence and Manpower: Scheme of Financial Assistance for Running Short-term Bridge Courses",
+   "Scheme for Enhancement of Technical Competence and Manpower: Skill Up-gradation Centers (SUCs)",
+   "Scheme for Promotion of Manufacturing of Electronic Components and Semiconductors (SPECS)\""
+  ],
+  "total": 12
+ },
+ "M40": {
+  "seconds": [
+   0.025818699970841408,
+   0.026809199946001172,
+   0.023879299988038838
+  ],
+  "names": [
+   "Young Achievers Awards"
+  ],
+  "total": 1
+ }
+}

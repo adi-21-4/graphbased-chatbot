@@ -1,0 +1,18 @@
+{
+ "locked": "2026-12-26",
+ "sha256": {
+  "evaluation/questions.csv": "bf875b57a3a1d28764407a069920660f13ac7a9d0cea03c40ec0f8857bde90b8",
+  "backend/schemes.json": "6b81d921ad67a9ffb0542361bb10345a8fc97ccb11af998b7dfa0c0a0f58aaa5",
+  "backend/app.py": "c1d48799cc2288c0a26b6e08d71559d0417802815e5eca0d80c0baffaba8315c",
+  "backend/assistant.py": "b5cd4d45f4b509c29c9ce46e61b77fb2dbef63be9b33aef00981920769db44c2",
+  "backend/build_schemes.py": "e82ea71cd930fea5f6a9c8f17c9be86958c739062b10e844cb7480ce6afac28c",
+  "backend/chatbot.py": "a8c5ac599f76f30dd7046b4f9efac4d881ba416a7f03a9d3d71fd9ee203dd1c6",
+  "backend/config.py": "d8d5e16f73a1e76970006eb3b37e6259946c47b4253f0aa04b19cc7c89e504a2",
+  "backend/eligibility.py": "ae18abb5784e09afee95d918ff53caa30f1e31320c123d5c117ab6110da9e487",
+  "backend/graph_query.py": "30d950968c1e3854a6a56b64adebe9c3b9ef530067568a8569028a69c07a61cb",
+  "backend/import_schemes.py": "48823215e71be82f43aa6d7649210d0a84c7b5f49e2459539c5950526b2aa576",
+  "backend/llm.py": "dfda7e59b90c2df6a4762713482b40483bd1d585b6d32b45846618648699d623",
+  "backend/places.py": "342208a329ac09240c7fc1796de9380c837eb5c6eef60dfba32547bd0d754c9f",
+  "backend/rules.py": "12d1864c258006a08fdeffac759dbbc261bb67a4c6813e08ef13ed5731317b8e"
+ }
+}

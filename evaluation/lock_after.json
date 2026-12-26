@@ -1,0 +1,18 @@
+{
+ "locked": "2026-12-26, after the fixes and before testing them",
+ "sha256": {
+  "evaluation/questions.csv": "bf875b57a3a1d28764407a069920660f13ac7a9d0cea03c40ec0f8857bde90b8",
+  "backend/schemes.json": "cc3807d75c4f361d4b3fb14787132b4880b377e1b5d7fdd01b7c7439d5f1ce3d",
+  "backend/app.py": "8d28dcce7675be9cdf10282d5b9fd538c9a720a57fa0490405fb5d43d74887a7",
+  "backend/assistant.py": "406bbe77ab49924fd10ec2d8a15204528b98edfd659785e16134d91265ac365f",
+  "backend/build_schemes.py": "70c5b245eca1029c2177413f011212e3ca9bdc7a1b362bf13e00dd4e12459120",
+  "backend/chatbot.py": "a8c5ac599f76f30dd7046b4f9efac4d881ba416a7f03a9d3d71fd9ee203dd1c6",
+  "backend/config.py": "d8d5e16f73a1e76970006eb3b37e6259946c47b4253f0aa04b19cc7c89e504a2",
+  "backend/eligibility.py": "e7020f1b7f4fea06881daa947f6e391081d490e2e7be1ffbc638f8b417b5190b",
+  "backend/graph_query.py": "30d950968c1e3854a6a56b64adebe9c3b9ef530067568a8569028a69c07a61cb",
+  "backend/import_schemes.py": "48823215e71be82f43aa6d7649210d0a84c7b5f49e2459539c5950526b2aa576",
+  "backend/llm.py": "dfda7e59b90c2df6a4762713482b40483bd1d585b6d32b45846618648699d623",
+  "backend/places.py": "342208a329ac09240c7fc1796de9380c837eb5c6eef60dfba32547bd0d754c9f",
+  "backend/rules.py": "12d1864c258006a08fdeffac759dbbc261bb67a4c6813e08ef13ed5731317b8e"
+ }
+}

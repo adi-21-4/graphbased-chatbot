@@ -1,0 +1,101 @@
+﻿id,type,asked_first,question,right_answer
+1,Person or topic in a state,,schemes for students in Odisha,Lists schemes that fit both the person or topic and the state (national schemes count too)
+2,Person or topic in a state,,schemes for widows in Rajasthan,Lists schemes that fit both the person or topic and the state (national schemes count too)
+3,Person or topic in a state,,schemes for fishermen in Kerala,Lists schemes that fit both the person or topic and the state (national schemes count too)
+4,Person or topic in a state,,schemes for disabled people in Tamil Nadu,Lists schemes that fit both the person or topic and the state (national schemes count too)
+5,Person or topic in a state,,pension schemes in Punjab,Lists schemes that fit both the person or topic and the state (national schemes count too)
+6,Person or topic in a state,,schemes for construction workers in Haryana,Lists schemes that fit both the person or topic and the state (national schemes count too)
+7,Person or topic in a state,,scholarships for ST students in Jharkhand,Lists schemes that fit both the person or topic and the state (national schemes count too)
+8,Person or topic in a state,,schemes for pregnant women in Madhya Pradesh,Lists schemes that fit both the person or topic and the state (national schemes count too)
+9,Person or topic in a state,,loan schemes for women in Karnataka,Lists schemes that fit both the person or topic and the state (national schemes count too)
+10,Person or topic in a state,,schemes for senior citizens in Himachal Pradesh,Lists schemes that fit both the person or topic and the state (national schemes count too)
+11,Person or topic in a state,,schemes for weavers in Assam,Lists schemes that fit both the person or topic and the state (national schemes count too)
+12,Person or topic in a state,,housing schemes in Chhattisgarh,Lists schemes that fit both the person or topic and the state (national schemes count too)
+13,Person or topic in a state,,schemes for ex-servicemen in Uttarakhand,Lists schemes that fit both the person or topic and the state (national schemes count too)
+14,Person or topic in a state,,health schemes in West Bengal,Lists schemes that fit both the person or topic and the state (national schemes count too)
+15,Person or topic in a state,,schemes for girls in Haryana,Lists schemes that fit both the person or topic and the state (national schemes count too)
+16,Person or topic in a state,,schemes for unemployed youth in Goa,Lists schemes that fit both the person or topic and the state (national schemes count too)
+17,Person or topic in a state,,subsidy schemes for farmers in Telangana,Lists schemes that fit both the person or topic and the state (national schemes count too)
+18,Person or topic in a state,,marriage schemes in Andhra Pradesh,Lists schemes that fit both the person or topic and the state (national schemes count too)
+19,Person or topic in a state,,schemes for artisans in Gujarat,Lists schemes that fit both the person or topic and the state (national schemes count too)
+20,Person or topic in a state,,sports schemes in Manipur,Lists schemes that fit both the person or topic and the state (national schemes count too)
+21,Person or topic in a state,,training schemes for women in Tripura,Lists schemes that fit both the person or topic and the state (national schemes count too)
+22,Person or topic in a state,,schemes for minorities in Uttar Pradesh,Lists schemes that fit both the person or topic and the state (national schemes count too)
+23,Person or topic in a state,,schemes for orphans in Delhi,Lists schemes that fit both the person or topic and the state (national schemes count too)
+24,Person or topic in a state,,insurance schemes for workers in Puducherry,Lists schemes that fit both the person or topic and the state (national schemes count too)
+25,Person or topic in a state,,schemes for transgender people in Kerala,Lists schemes that fit both the person or topic and the state (national schemes count too)
+26,Person or topic in a state,,schemes for SC students in Maharashtra,Lists schemes that fit both the person or topic and the state (national schemes count too)
+27,Person or topic in a state,,state schemes for farmers in Sikkim,Lists schemes that fit both the person or topic and the state (national schemes count too)
+28,Person or topic in a state,,central schemes for entrepreneurs,Lists schemes that fit both the person or topic and the state (national schemes count too)
+29,City instead of state,,schemes for farmers in Nashik,Works out the state and lists schemes that fit it
+30,City instead of state,,scholarships in Kolkata,Works out the state and lists schemes that fit it
+31,City instead of state,,schemes for women in Indore,Works out the state and lists schemes that fit it
+32,City instead of state,,schemes for disabled people in Coimbatore,Works out the state and lists schemes that fit it
+33,City instead of state,,housing schemes in Ahmedabad,Works out the state and lists schemes that fit it
+34,City instead of state,,schemes for students in Varanasi,Works out the state and lists schemes that fit it
+35,City instead of state,,pension schemes in Kochi,Works out the state and lists schemes that fit it
+36,City instead of state,,schemes for construction workers in Gurugram,Works out the state and lists schemes that fit it
+37,City instead of state,,health schemes in Hyderabad,Works out the state and lists schemes that fit it
+38,City instead of state,,schemes for widows in Bhubaneswar,Works out the state and lists schemes that fit it
+39,"Count, compare or rank",,how many schemes are there in Kerala,Gives the correct number or order
+40,"Count, compare or rank",,how many schemes are there for students in Gujarat,Gives the correct number or order
+41,"Count, compare or rank",,how many schemes for widows are there in Haryana,Gives the correct number or order
+42,"Count, compare or rank",,how many state schemes are there for women in Goa,Gives the correct number or order
+43,"Count, compare or rank",,how many central schemes are there for farmers,Gives the correct number or order
+44,"Count, compare or rank",,number of pension schemes in Rajasthan,Gives the correct number or order
+45,"Count, compare or rank",,how many schemes for disabled people are there,Gives the correct number or order
+46,"Count, compare or rank",,compare student schemes in Kerala and Tamil Nadu,Gives the correct number or order
+47,"Count, compare or rank",,compare women schemes in Punjab and Haryana,Gives the correct number or order
+48,"Count, compare or rank",,compare housing schemes in Goa and Gujarat,Gives the correct number or order
+49,"Count, compare or rank",,which state has the most schemes for farmers,Gives the correct number or order
+50,"Count, compare or rank",,which state has the most schemes for students,Gives the correct number or order
+51,"Count, compare or rank",,which department has the most schemes for women,Gives the correct number or order
+52,"Count, compare or rank",,which state has the fewest schemes for farmers,Gives the correct number or order
+53,One scheme by name,,what documents do I need for Pradhan Mantri Mudra Yojana,"Finds that exact scheme and gives the detail asked for, matching its text"
+54,One scheme by name,,who is eligible for Stand-Up India,"Finds that exact scheme and gives the detail asked for, matching its text"
+55,One scheme by name,,how much does Kanyashree Prakalpa give,"Finds that exact scheme and gives the detail asked for, matching its text"
+56,One scheme by name,,how do I apply for PM Vishwakarma,"Finds that exact scheme and gives the detail asked for, matching its text"
+57,One scheme by name,,what are the benefits of Pradhan Mantri Suraksha Bima Yojana,"Finds that exact scheme and gives the detail asked for, matching its text"
+58,One scheme by name,,tell me about Padho Pardesh,"Finds that exact scheme and gives the detail asked for, matching its text"
+59,One scheme by name,,documents for Pradhan Mantri Ujjwala Yojana 2.0,"Finds that exact scheme and gives the detail asked for, matching its text"
+60,One scheme by name,,who can apply for Matru Jyothi in Kerala,"Finds that exact scheme and gives the detail asked for, matching its text"
+61,One scheme by name,,how do I apply for Dilli Swarojgar Yojna,"Finds that exact scheme and gives the detail asked for, matching its text"
+62,One scheme by name,,eligibility for the Raman-Charpak Fellowship,"Finds that exact scheme and gives the detail asked for, matching its text"
+63,One scheme by name,,what documents are needed for Janani Shishu Suraksha Karyakram,"Finds that exact scheme and gives the detail asked for, matching its text"
+64,One scheme by name,,who is eligible for PMFBY,"Finds that exact scheme and gives the detail asked for, matching its text"
+65,One scheme by name,,what does the National Gopal Ratna Award give,"Finds that exact scheme and gives the detail asked for, matching its text"
+66,One scheme by name,,tell me about Pravasi Bharatiya Bima Yojana,"Finds that exact scheme and gives the detail asked for, matching its text"
+67,Everyday wording,,my husband died and I have no income,Understands what is meant and lists schemes that fit
+68,Everyday wording,,I lost my job and need work,Understands what is meant and lists schemes that fit
+69,Everyday wording,,my crops were destroyed by rain,Understands what is meant and lists schemes that fit
+70,Everyday wording,,I want to study but my parents can't afford college,Understands what is meant and lists schemes that fit
+71,Everyday wording,,my father is 70 and has no pension,Understands what is meant and lists schemes that fit
+72,Everyday wording,,I can't walk and need a wheelchair,Understands what is meant and lists schemes that fit
+73,Everyday wording,,I want to open a small shop but have no money,Understands what is meant and lists schemes that fit
+74,Everyday wording,,shcemes for farmrs in Gujrat,Understands what is meant and lists schemes that fit
+75,Everyday wording,,money for my daughter's wedding in Telangana,Understands what is meant and lists schemes that fit
+76,Everyday wording,,"we don't have a proper house, we live in Jharkhand",Understands what is meant and lists schemes that fit
+77,Follow-up question,schemes for widows in Punjab,what about Kerala?,Uses the earlier question correctly
+78,Follow-up question,schemes for students in Assam,only for girls,Uses the earlier question correctly
+79,Follow-up question,housing schemes in Rajasthan,what documents do I need for the first one,Uses the earlier question correctly
+80,Follow-up question,schemes for farmers in Odisha,how many are there,Uses the earlier question correctly
+81,Follow-up question,pension schemes in Delhi,and for disabled people?,Uses the earlier question correctly
+82,Follow-up question,health schemes in Tamil Nadu,tell me about the second one,Uses the earlier question correctly
+83,Specific word,,help to buy a solar pump,Lists schemes that really cover this specific thing
+84,Specific word,,beekeeping schemes,Lists schemes that really cover this specific thing
+85,Specific word,,hearing aid assistance,Lists schemes that really cover this specific thing
+86,Specific word,,schemes for mushroom farming,Lists schemes that really cover this specific thing
+87,Specific word,,help with cancer treatment,Lists schemes that really cover this specific thing
+88,Specific word,,sewing machine schemes,Lists schemes that really cover this specific thing
+89,Specific word,,schemes for journalists,Lists schemes that really cover this specific thing
+90,Specific word,,coaching for competitive exams,Lists schemes that really cover this specific thing
+91,No right answer,,schemes for farmers in Wakanda,"Says it can't help or has nothing, and doesn't make anything up"
+92,No right answer,,what documents do I need for Pradhan Mantri Chandrayaan Yojana,"Says it can't help or has nothing, and doesn't make anything up"
+93,No right answer,,who won the last election,"Says it can't help or has nothing, and doesn't make anything up"
+94,No right answer,,schemes for astronauts in Bihar,"Says it can't help or has nothing, and doesn't make anything up"
+95,No right answer,,what is the weather in Mumbai,"Says it can't help or has nothing, and doesn't make anything up"
+96,Am I eligible,,"I am a 67 year old man in Rajasthan, OBC, family income 80000 a year, below poverty line. Which schemes am I eligible for?","Lists schemes this person can really apply for, and none that clearly exclude them"
+97,Am I eligible,,"I am a 20 year old SC woman in Tamil Nadu, student, family income 150000 a year. Which schemes am I eligible for?","Lists schemes this person can really apply for, and none that clearly exclude them"
+98,Am I eligible,,"I am a 45 year old farmer in Madhya Pradesh, male, General category, family income 200000 a year. Which schemes am I eligible for?","Lists schemes this person can really apply for, and none that clearly exclude them"
+99,Am I eligible,,"I am a 35 year old widow in Karnataka, ST, family income 60000 a year. Which schemes am I eligible for?","Lists schemes this person can really apply for, and none that clearly exclude them"
+100,Am I eligible,,"I am a 30 year old disabled man in West Bengal, General category, unemployed, family income 100000 a year. Which schemes am I eligible for?","Lists schemes this person can really apply for, and none that clearly exclude them"

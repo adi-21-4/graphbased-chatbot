@@ -1,0 +1,3360 @@
+{
+ "rows": [
+  {
+   "id": "1",
+   "type": "Person or topic in a state",
+   "question": "schemes for students in Odisha",
+   "ours": {
+    "seconds": 0.12480380001943558,
+    "shown": 10,
+    "right10": 9,
+    "p5": 1.0,
+    "p10": 0.9,
+    "first": true,
+    "empty": false,
+    "found": 0.9,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.0047966999700292945,
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "basic": {
+    "seconds": 0.02686889993492514,
+    "shown": 10,
+    "right10": 9,
+    "p5": 1.0,
+    "p10": 0.9,
+    "first": true,
+    "empty": false,
+    "found": 0.9,
+    "well": true
+   }
+  },
+  {
+   "id": "2",
+   "type": "Person or topic in a state",
+   "question": "schemes for widows in Rajasthan",
+   "ours": {
+    "seconds": 0.06384099996648729,
+    "shown": 6,
+    "right10": 6,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.6,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.0045427000150084496,
+    "shown": 10,
+    "right10": 9,
+    "p5": 1.0,
+    "p10": 0.9,
+    "first": true,
+    "empty": false,
+    "found": 0.9,
+    "well": true
+   },
+   "basic": {
+    "seconds": 0.044915499980561435,
+    "shown": 6,
+    "right10": 4,
+    "p5": 0.6,
+    "p10": 0.6666666666666666,
+    "first": true,
+    "empty": false,
+    "found": 0.4,
+    "well": true
+   }
+  },
+  {
+   "id": "3",
+   "type": "Person or topic in a state",
+   "question": "schemes for fishermen in Kerala",
+   "ours": {
+    "seconds": 0.05497459997422993,
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   },
+   "ranked": {
+    "seconds": 0.004398099961690605,
+    "shown": 10,
+    "right10": 1,
+    "p5": 0.2,
+    "p10": 0.1,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.029708600020967424,
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "4",
+   "type": "Person or topic in a state",
+   "question": "schemes for disabled people in Tamil Nadu",
+   "ours": {
+    "seconds": 0.10291679995134473,
+    "shown": 10,
+    "right10": 9,
+    "p5": 1.0,
+    "p10": 0.9,
+    "first": true,
+    "empty": false,
+    "found": 0.9,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.008239899994805455,
+    "shown": 10,
+    "right10": 6,
+    "p5": 0.6,
+    "p10": 0.6,
+    "first": true,
+    "empty": false,
+    "found": 0.6,
+    "well": true
+   },
+   "basic": {
+    "seconds": 0.0755568000022322,
+    "shown": 1,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "5",
+   "type": "Person or topic in a state",
+   "question": "pension schemes in Punjab",
+   "ours": {
+    "seconds": 0.054458600003272295,
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.0044790999963879585,
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "basic": {
+    "seconds": 0.023726000101305544,
+    "shown": 10,
+    "right10": 4,
+    "p5": 0.2,
+    "p10": 0.4,
+    "first": false,
+    "empty": false,
+    "found": 0.4,
+    "well": false
+   }
+  },
+  {
+   "id": "6",
+   "type": "Person or topic in a state",
+   "question": "schemes for construction workers in Haryana",
+   "ours": {
+    "seconds": 0.060161500005051494,
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.006457599927671254,
+    "shown": 10,
+    "right10": 9,
+    "p5": 0.8,
+    "p10": 0.9,
+    "first": true,
+    "empty": false,
+    "found": 0.9,
+    "well": true
+   },
+   "basic": {
+    "seconds": 0.019686399959027767,
+    "shown": 10,
+    "right10": 9,
+    "p5": 0.8,
+    "p10": 0.9,
+    "first": true,
+    "empty": false,
+    "found": 0.9,
+    "well": true
+   }
+  },
+  {
+   "id": "7",
+   "type": "Person or topic in a state",
+   "question": "scholarships for ST students in Jharkhand",
+   "ours": {
+    "seconds": 2.227057500043884,
+    "shown": 4,
+    "right10": 4,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.007640999974682927,
+    "shown": 10,
+    "right10": 3,
+    "p5": 0.2,
+    "p10": 0.3,
+    "first": false,
+    "empty": false,
+    "found": 0.75,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.017023200052790344,
+    "shown": 4,
+    "right10": 2,
+    "p5": 0.5,
+    "p10": 0.5,
+    "first": false,
+    "empty": false,
+    "found": 0.5,
+    "well": false
+   }
+  },
+  {
+   "id": "8",
+   "type": "Person or topic in a state",
+   "question": "schemes for pregnant women in Madhya Pradesh",
+   "ours": {
+    "seconds": 0.039275099989026785,
+    "shown": 8,
+    "right10": 8,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.8888888888888888,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.007787799928337336,
+    "shown": 10,
+    "right10": 7,
+    "p5": 1.0,
+    "p10": 0.7,
+    "first": true,
+    "empty": false,
+    "found": 0.7777777777777778,
+    "well": true
+   },
+   "basic": {
+    "seconds": 0.03702580009121448,
+    "shown": 7,
+    "right10": 7,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.7777777777777778,
+    "well": true
+   }
+  },
+  {
+   "id": "9",
+   "type": "Person or topic in a state",
+   "question": "loan schemes for women in Karnataka",
+   "ours": {
+    "seconds": 0.08480750001035631,
+    "shown": 1,
+    "right10": 1,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.006383299943991005,
+    "shown": 10,
+    "right10": 1,
+    "p5": 0.2,
+    "p10": 0.1,
+    "first": false,
+    "empty": false,
+    "found": 1.0,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.06528920005075634,
+    "shown": 9,
+    "right10": 1,
+    "p5": 0.0,
+    "p10": 0.1111111111111111,
+    "first": false,
+    "empty": false,
+    "found": 1.0,
+    "well": false
+   }
+  },
+  {
+   "id": "10",
+   "type": "Person or topic in a state",
+   "question": "schemes for senior citizens in Himachal Pradesh",
+   "ours": {
+    "seconds": 0.12528320006094873,
+    "shown": 2,
+    "right10": 2,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.6666666666666666,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.009304699953645468,
+    "shown": 10,
+    "right10": 3,
+    "p5": 0.6,
+    "p10": 0.3,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "basic": {
+    "seconds": 0.04220710007939488,
+    "shown": 2,
+    "right10": 2,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.6666666666666666,
+    "well": true
+   }
+  },
+  {
+   "id": "11",
+   "type": "Person or topic in a state",
+   "question": "schemes for weavers in Assam",
+   "ours": {
+    "seconds": 0.07590059994254261,
+    "shown": 1,
+    "right10": 1,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.0045168999349698424,
+    "shown": 10,
+    "right10": 1,
+    "p5": 0.2,
+    "p10": 0.1,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.027712999959476292,
+    "shown": 1,
+    "right10": 1,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "12",
+   "type": "Person or topic in a state",
+   "question": "housing schemes in Chhattisgarh",
+   "ours": {
+    "seconds": 0.09800719993654639,
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": null,
+    "well": false
+   },
+   "ranked": {
+    "seconds": 0.005074900109320879,
+    "shown": 10,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": null,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.04924289998598397,
+    "shown": 2,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": null,
+    "well": false
+   }
+  },
+  {
+   "id": "13",
+   "type": "Person or topic in a state",
+   "question": "schemes for ex-servicemen in Uttarakhand",
+   "ours": {
+    "seconds": 2.073127800016664,
+    "shown": 6,
+    "right10": 6,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.005662700044922531,
+    "shown": 10,
+    "right10": 6,
+    "p5": 1.0,
+    "p10": 0.6,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "basic": {
+    "seconds": 0.018887000042013824,
+    "shown": 9,
+    "right10": 6,
+    "p5": 0.6,
+    "p10": 0.6666666666666666,
+    "first": false,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "14",
+   "type": "Person or topic in a state",
+   "question": "health schemes in West Bengal",
+   "ours": {
+    "seconds": 0.05370970000512898,
+    "shown": 10,
+    "right10": 5,
+    "p5": 0.8,
+    "p10": 0.5,
+    "first": false,
+    "empty": false,
+    "found": 0.8333333333333334,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.006306399940513074,
+    "shown": 10,
+    "right10": 5,
+    "p5": 0.8,
+    "p10": 0.5,
+    "first": true,
+    "empty": false,
+    "found": 0.8333333333333334,
+    "well": true
+   },
+   "basic": {
+    "seconds": 0.03233760001603514,
+    "shown": 10,
+    "right10": 6,
+    "p5": 0.8,
+    "p10": 0.6,
+    "first": false,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "15",
+   "type": "Person or topic in a state",
+   "question": "schemes for girls in Haryana",
+   "ours": {
+    "seconds": 0.05122139991726726,
+    "shown": 7,
+    "right10": 5,
+    "p5": 0.6,
+    "p10": 0.7142857142857143,
+    "first": true,
+    "empty": false,
+    "found": 0.7142857142857143,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.004945199936628342,
+    "shown": 10,
+    "right10": 6,
+    "p5": 0.8,
+    "p10": 0.6,
+    "first": true,
+    "empty": false,
+    "found": 0.8571428571428571,
+    "well": true
+   },
+   "basic": {
+    "seconds": 0.01995600003283471,
+    "shown": 10,
+    "right10": 6,
+    "p5": 0.4,
+    "p10": 0.6,
+    "first": true,
+    "empty": false,
+    "found": 0.8571428571428571,
+    "well": false
+   }
+  },
+  {
+   "id": "16",
+   "type": "Person or topic in a state",
+   "question": "schemes for unemployed youth in Goa",
+   "ours": {
+    "seconds": 0.9359934000531211,
+    "shown": 10,
+    "right10": 3,
+    "p5": 0.6,
+    "p10": 0.3,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.00558430003002286,
+    "shown": 10,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": 0.0,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.015478000044822693,
+    "shown": 1,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "17",
+   "type": "Person or topic in a state",
+   "question": "subsidy schemes for farmers in Telangana",
+   "ours": {
+    "seconds": 0.8567275999812409,
+    "shown": 3,
+    "right10": 3,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.0077142000664025545,
+    "shown": 10,
+    "right10": 3,
+    "p5": 0.6,
+    "p10": 0.3,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "basic": {
+    "seconds": 0.012203000020235777,
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "18",
+   "type": "Person or topic in a state",
+   "question": "marriage schemes in Andhra Pradesh",
+   "ours": {
+    "seconds": 0.05948669998906553,
+    "shown": 2,
+    "right10": 2,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.6666666666666666,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.00663910002913326,
+    "shown": 10,
+    "right10": 3,
+    "p5": 0.6,
+    "p10": 0.3,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "basic": {
+    "seconds": 0.03325189999304712,
+    "shown": 5,
+    "right10": 3,
+    "p5": 0.6,
+    "p10": 0.6,
+    "first": false,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "19",
+   "type": "Person or topic in a state",
+   "question": "schemes for artisans in Gujarat",
+   "ours": {
+    "seconds": 0.05300740001257509,
+    "shown": 9,
+    "right10": 9,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.9,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.004753799992613494,
+    "shown": 10,
+    "right10": 4,
+    "p5": 0.8,
+    "p10": 0.4,
+    "first": true,
+    "empty": false,
+    "found": 0.4,
+    "well": true
+   },
+   "basic": {
+    "seconds": 0.027355700032785535,
+    "shown": 10,
+    "right10": 9,
+    "p5": 1.0,
+    "p10": 0.9,
+    "first": true,
+    "empty": false,
+    "found": 0.9,
+    "well": true
+   }
+  },
+  {
+   "id": "20",
+   "type": "Person or topic in a state",
+   "question": "sports schemes in Manipur",
+   "ours": {
+    "seconds": 1.9268837999552488,
+    "shown": 5,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": null,
+    "well": false
+   },
+   "ranked": {
+    "seconds": 0.005566699896007776,
+    "shown": 10,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": null,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.020740600069984794,
+    "shown": 8,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": null,
+    "well": false
+   }
+  },
+  {
+   "id": "21",
+   "type": "Person or topic in a state",
+   "question": "training schemes for women in Tripura",
+   "ours": {
+    "seconds": 0.7513770000077784,
+    "shown": 6,
+    "right10": 1,
+    "p5": 0.2,
+    "p10": 0.16666666666666666,
+    "first": false,
+    "empty": false,
+    "found": 1.0,
+    "well": false
+   },
+   "ranked": {
+    "seconds": 0.007791299954988062,
+    "shown": 10,
+    "right10": 1,
+    "p5": 0.2,
+    "p10": 0.1,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.0452597999246791,
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "22",
+   "type": "Person or topic in a state",
+   "question": "schemes for minorities in Uttar Pradesh",
+   "ours": {
+    "seconds": 0.15534029994159937,
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": null,
+    "well": false
+   },
+   "ranked": {
+    "seconds": 0.017507100012153387,
+    "shown": 10,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": null,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.018619999988004565,
+    "shown": 1,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": null,
+    "well": false
+   }
+  },
+  {
+   "id": "23",
+   "type": "Person or topic in a state",
+   "question": "schemes for orphans in Delhi",
+   "ours": {
+    "seconds": 0.15093200001865625,
+    "shown": 1,
+    "right10": 1,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.5,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.01575959997717291,
+    "shown": 10,
+    "right10": 2,
+    "p5": 0.2,
+    "p10": 0.2,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.019193299929611385,
+    "shown": 2,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "24",
+   "type": "Person or topic in a state",
+   "question": "insurance schemes for workers in Puducherry",
+   "ours": {
+    "seconds": 0.7520461999811232,
+    "shown": 10,
+    "right10": 3,
+    "p5": 0.4,
+    "p10": 0.3,
+    "first": false,
+    "empty": false,
+    "found": 1.0,
+    "well": false
+   },
+   "ranked": {
+    "seconds": 0.012689399998635054,
+    "shown": 10,
+    "right10": 2,
+    "p5": 0.4,
+    "p10": 0.2,
+    "first": true,
+    "empty": false,
+    "found": 0.6666666666666666,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.019761899951845407,
+    "shown": 1,
+    "right10": 1,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.3333333333333333,
+    "well": true
+   }
+  },
+  {
+   "id": "25",
+   "type": "Person or topic in a state",
+   "question": "schemes for transgender people in Kerala",
+   "ours": {
+    "seconds": 0.07540359999984503,
+    "shown": 5,
+    "right10": 5,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.625,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.006238000001758337,
+    "shown": 10,
+    "right10": 8,
+    "p5": 1.0,
+    "p10": 0.8,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "basic": {
+    "seconds": 0.01700739993248135,
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "26",
+   "type": "Person or topic in a state",
+   "question": "schemes for SC students in Maharashtra",
+   "ours": {
+    "seconds": 0.11319190007634461,
+    "shown": 3,
+    "right10": 2,
+    "p5": 0.6666666666666666,
+    "p10": 0.6666666666666666,
+    "first": false,
+    "empty": false,
+    "found": 0.6666666666666666,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.006274600047618151,
+    "shown": 10,
+    "right10": 2,
+    "p5": 0.2,
+    "p10": 0.2,
+    "first": true,
+    "empty": false,
+    "found": 0.6666666666666666,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.016899499925784767,
+    "shown": 10,
+    "right10": 1,
+    "p5": 0.2,
+    "p10": 0.1,
+    "first": true,
+    "empty": false,
+    "found": 0.3333333333333333,
+    "well": false
+   }
+  },
+  {
+   "id": "27",
+   "type": "Person or topic in a state",
+   "question": "state schemes for farmers in Sikkim",
+   "ours": {
+    "seconds": 0.20188049995340407,
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": null,
+    "well": false
+   },
+   "ranked": {
+    "seconds": 0.007439499953761697,
+    "shown": 10,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": null,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.018883500015363097,
+    "shown": 3,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": null,
+    "well": false
+   }
+  },
+  {
+   "id": "28",
+   "type": "Person or topic in a state",
+   "question": "central schemes for entrepreneurs",
+   "ours": {
+    "seconds": 2.030656600021757,
+    "shown": 10,
+    "right10": 4,
+    "p5": 0.4,
+    "p10": 0.4,
+    "first": false,
+    "empty": false,
+    "found": 0.4,
+    "well": false
+   },
+   "ranked": {
+    "seconds": 0.008309200056828558,
+    "shown": 10,
+    "right10": 6,
+    "p5": 0.8,
+    "p10": 0.6,
+    "first": true,
+    "empty": false,
+    "found": 0.6,
+    "well": true
+   },
+   "basic": {
+    "seconds": 0.017365099978633225,
+    "shown": 10,
+    "right10": 1,
+    "p5": 0.0,
+    "p10": 0.1,
+    "first": false,
+    "empty": false,
+    "found": 0.1,
+    "well": false
+   }
+  },
+  {
+   "id": "29",
+   "type": "City instead of state",
+   "question": "schemes for farmers in Nashik",
+   "ours": {
+    "seconds": 0.05298339994624257,
+    "shown": 6,
+    "right10": 5,
+    "p5": 0.8,
+    "p10": 0.8333333333333334,
+    "first": true,
+    "empty": false,
+    "found": 0.7142857142857143,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.006627600057981908,
+    "shown": 10,
+    "right10": 2,
+    "p5": 0.4,
+    "p10": 0.2,
+    "first": false,
+    "empty": false,
+    "found": 0.2857142857142857,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.015878200065344572,
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "30",
+   "type": "City instead of state",
+   "question": "scholarships in Kolkata",
+   "ours": {
+    "seconds": 1.719076699926518,
+    "shown": 1,
+    "right10": 1,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.5,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.005117499968037009,
+    "shown": 10,
+    "right10": 1,
+    "p5": 0.0,
+    "p10": 0.1,
+    "first": false,
+    "empty": false,
+    "found": 0.5,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.01558670005761087,
+    "shown": 1,
+    "right10": 1,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.5,
+    "well": true
+   }
+  },
+  {
+   "id": "31",
+   "type": "City instead of state",
+   "question": "schemes for women in Indore",
+   "ours": {
+    "seconds": 0.06637510005384684,
+    "shown": 10,
+    "right10": 7,
+    "p5": 0.8,
+    "p10": 0.7,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.007330600055865943,
+    "shown": 10,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": 0.0,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.021710400003939867,
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "32",
+   "type": "City instead of state",
+   "question": "schemes for disabled people in Coimbatore",
+   "ours": {
+    "seconds": 0.06099489994812757,
+    "shown": 10,
+    "right10": 9,
+    "p5": 1.0,
+    "p10": 0.9,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.007845500018447638,
+    "shown": 10,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": 0.0,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.016531500034034252,
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "33",
+   "type": "City instead of state",
+   "question": "housing schemes in Ahmedabad",
+   "ours": {
+    "seconds": 0.061334599973633885,
+    "shown": 10,
+    "right10": 5,
+    "p5": 0.6,
+    "p10": 0.5,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.005052700056694448,
+    "shown": 10,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": 0.0,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.016600500093773007,
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "34",
+   "type": "City instead of state",
+   "question": "schemes for students in Varanasi",
+   "ours": {
+    "seconds": 0.084863799973391,
+    "shown": 10,
+    "right10": 8,
+    "p5": 0.8,
+    "p10": 0.8,
+    "first": true,
+    "empty": false,
+    "found": 0.8,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.00407610007096082,
+    "shown": 10,
+    "right10": 3,
+    "p5": 0.2,
+    "p10": 0.3,
+    "first": false,
+    "empty": false,
+    "found": 0.3,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.016662899986840785,
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "35",
+   "type": "City instead of state",
+   "question": "pension schemes in Kochi",
+   "ours": {
+    "seconds": 0.12214009999297559,
+    "shown": 1,
+    "right10": 1,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.5,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.006527499994263053,
+    "shown": 10,
+    "right10": 1,
+    "p5": 0.2,
+    "p10": 0.1,
+    "first": false,
+    "empty": false,
+    "found": 0.5,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.019645599997602403,
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "36",
+   "type": "City instead of state",
+   "question": "schemes for construction workers in Gurugram",
+   "ours": {
+    "seconds": 0.06062669993843883,
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.006417299970053136,
+    "shown": 10,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": 0.0,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.01668010000139475,
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "37",
+   "type": "City instead of state",
+   "question": "health schemes in Hyderabad",
+   "ours": {
+    "seconds": 0.0896600999403745,
+    "shown": 2,
+    "right10": 2,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.5,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.005045600002631545,
+    "shown": 10,
+    "right10": 2,
+    "p5": 0.2,
+    "p10": 0.2,
+    "first": true,
+    "empty": false,
+    "found": 0.5,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.020429300027899444,
+    "shown": 2,
+    "right10": 1,
+    "p5": 0.5,
+    "p10": 0.5,
+    "first": false,
+    "empty": false,
+    "found": 0.25,
+    "well": false
+   }
+  },
+  {
+   "id": "38",
+   "type": "City instead of state",
+   "question": "schemes for widows in Bhubaneswar",
+   "ours": {
+    "seconds": 0.08758579997811466,
+    "shown": 1,
+    "right10": 1,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.007334999972954392,
+    "shown": 10,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": 0.0,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.01470339996740222,
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "39",
+   "type": "Count, compare or rank",
+   "question": "how many schemes are there in Kerala",
+   "ours": {
+    "seconds": 0.10382910002954304,
+    "true": [
+     81
+    ],
+    "given": [
+     81
+    ],
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.0038129000458866358,
+    "true": [
+     81
+    ],
+    "given": [
+     93
+    ],
+    "well": true
+   },
+   "basic": {
+    "seconds": 0.016363399918191135,
+    "true": [
+     81
+    ],
+    "given": [
+     94
+    ],
+    "well": true
+   }
+  },
+  {
+   "id": "40",
+   "type": "Count, compare or rank",
+   "question": "how many schemes are there for students in Gujarat",
+   "ours": {
+    "seconds": 0.0826678000157699,
+    "true": [
+     115
+    ],
+    "given": [
+     122
+    ],
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.004650600021705031,
+    "true": [
+     115
+    ],
+    "given": [
+     121
+    ],
+    "well": true
+   },
+   "basic": {
+    "seconds": 0.02143290010280907,
+    "true": [
+     115
+    ],
+    "given": [
+     102
+    ],
+    "well": true
+   }
+  },
+  {
+   "id": "41",
+   "type": "Count, compare or rank",
+   "question": "how many schemes for widows are there in Haryana",
+   "ours": {
+    "seconds": 0.040878099971450865,
+    "true": [
+     15
+    ],
+    "given": [
+     16
+    ],
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.004679700010456145,
+    "true": [
+     15
+    ],
+    "given": [
+     25
+    ],
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.01799120008945465,
+    "true": [
+     15
+    ],
+    "given": [
+     12
+    ],
+    "well": true
+   }
+  },
+  {
+   "id": "42",
+   "type": "Count, compare or rank",
+   "question": "how many state schemes are there for women in Goa",
+   "ours": {
+    "seconds": 0.11952099995687604,
+    "true": [
+     12
+    ],
+    "given": [
+     13
+    ],
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.0073309000581502914,
+    "true": [
+     12
+    ],
+    "given": [
+     32
+    ],
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.023992900038138032,
+    "true": [
+     12
+    ],
+    "given": [
+     48
+    ],
+    "well": false
+   }
+  },
+  {
+   "id": "43",
+   "type": "Count, compare or rank",
+   "question": "how many central schemes are there for farmers",
+   "ours": {
+    "seconds": 0.02711510006338358,
+    "true": [
+     56
+    ],
+    "given": [
+     18
+    ],
+    "well": false
+   },
+   "ranked": {
+    "seconds": 0.005089099984616041,
+    "true": [
+     56
+    ],
+    "given": [
+     96
+    ],
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.023670999915339053,
+    "true": [
+     56
+    ],
+    "given": [
+     90
+    ],
+    "well": false
+   }
+  },
+  {
+   "id": "44",
+   "type": "Count, compare or rank",
+   "question": "number of pension schemes in Rajasthan",
+   "ours": {
+    "seconds": 0.04659769998397678,
+    "true": [
+     11
+    ],
+    "given": [
+     10
+    ],
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.006457500043325126,
+    "true": [
+     11
+    ],
+    "given": [
+     44
+    ],
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.01995689992327243,
+    "true": [
+     11
+    ],
+    "given": [
+     44
+    ],
+    "well": false
+   }
+  },
+  {
+   "id": "45",
+   "type": "Count, compare or rank",
+   "question": "how many schemes for disabled people are there",
+   "ours": {
+    "seconds": 0.023620899999514222,
+    "true": [
+     396
+    ],
+    "given": [
+     395
+    ],
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.004577200044877827,
+    "true": [
+     396
+    ],
+    "given": [
+     34
+    ],
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.025593500002287328,
+    "true": [
+     396
+    ],
+    "given": [
+     12
+    ],
+    "well": false
+   }
+  },
+  {
+   "id": "46",
+   "type": "Count, compare or rank",
+   "question": "compare student schemes in Kerala and Tamil Nadu",
+   "ours": {
+    "seconds": 0.1046648999908939,
+    "true": [
+     31,
+     40
+    ],
+    "given": [
+     37,
+     43
+    ],
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.009545800043269992,
+    "true": [
+     31,
+     40
+    ],
+    "given": [],
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.0281787000130862,
+    "true": [
+     31,
+     40
+    ],
+    "given": [],
+    "well": false
+   }
+  },
+  {
+   "id": "47",
+   "type": "Count, compare or rank",
+   "question": "compare women schemes in Punjab and Haryana",
+   "ours": {
+    "seconds": 0.0802549000363797,
+    "true": [
+     11,
+     42
+    ],
+    "given": [
+     10,
+     43
+    ],
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.009639100055210292,
+    "true": [
+     11,
+     42
+    ],
+    "given": [],
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.022497399942949414,
+    "true": [
+     11,
+     42
+    ],
+    "given": [],
+    "well": false
+   }
+  },
+  {
+   "id": "48",
+   "type": "Count, compare or rank",
+   "question": "compare housing schemes in Goa and Gujarat",
+   "ours": {
+    "seconds": 0.06809489999432117,
+    "true": [
+     7,
+     15
+    ],
+    "given": [
+     5,
+     16
+    ],
+    "well": false
+   },
+   "ranked": {
+    "seconds": 0.007749999989755452,
+    "true": [
+     7,
+     15
+    ],
+    "given": [],
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.04310730006545782,
+    "true": [
+     7,
+     15
+    ],
+    "given": [],
+    "well": false
+   }
+  },
+  {
+   "id": "49",
+   "type": "Count, compare or rank",
+   "question": "which state has the most schemes for farmers",
+   "ours": {
+    "seconds": 0.03754249995108694,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.005922800046391785,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.06614710006397218,
+    "well": false
+   }
+  },
+  {
+   "id": "50",
+   "type": "Count, compare or rank",
+   "question": "which state has the most schemes for students",
+   "ours": {
+    "seconds": 0.03554559999611229,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.0052640000358223915,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.019678799901157618,
+    "well": false
+   }
+  },
+  {
+   "id": "51",
+   "type": "Count, compare or rank",
+   "question": "which department has the most schemes for women",
+   "ours": {
+    "seconds": 0.030085899983532727,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.005768400034867227,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.01694769994355738,
+    "well": false
+   }
+  },
+  {
+   "id": "52",
+   "type": "Count, compare or rank",
+   "question": "which state has the fewest schemes for farmers",
+   "ours": {
+    "seconds": 1.7400167000014335,
+    "well": false
+   },
+   "ranked": {
+    "seconds": 0.01480409991927445,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.06931140006054193,
+    "well": false
+   }
+  },
+  {
+   "id": "53",
+   "type": "One scheme by name",
+   "question": "what documents do I need for Pradhan Mantri Mudra Yojana",
+   "ours": {
+    "seconds": 2.164564699982293,
+    "place": 1,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.012390099931508303,
+    "place": 1,
+    "well": true
+   },
+   "basic": {
+    "seconds": 0.04588059999514371,
+    "place": 3,
+    "well": false
+   }
+  },
+  {
+   "id": "54",
+   "type": "One scheme by name",
+   "question": "who is eligible for Stand-Up India",
+   "ours": {
+    "seconds": 1.7994538999628276,
+    "place": 1,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.011082799988798797,
+    "place": 8,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.04195620003156364,
+    "place": 0,
+    "well": false
+   }
+  },
+  {
+   "id": "55",
+   "type": "One scheme by name",
+   "question": "how much does Kanyashree Prakalpa give",
+   "ours": {
+    "seconds": 1.964980100048706,
+    "place": 1,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.007371900021098554,
+    "place": 1,
+    "well": true
+   },
+   "basic": {
+    "seconds": 0.02083259995561093,
+    "place": 1,
+    "well": true
+   }
+  },
+  {
+   "id": "56",
+   "type": "One scheme by name",
+   "question": "how do I apply for PM Vishwakarma",
+   "ours": {
+    "seconds": 1.7172717000357807,
+    "place": 1,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.016936000087298453,
+    "place": 1,
+    "well": true
+   },
+   "basic": {
+    "seconds": 0.025608800002373755,
+    "place": 1,
+    "well": true
+   }
+  },
+  {
+   "id": "57",
+   "type": "One scheme by name",
+   "question": "what are the benefits of Pradhan Mantri Suraksha Bima Yojana",
+   "ours": {
+    "seconds": 6.664477900019847,
+    "place": 1,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.023884500027634203,
+    "place": 6,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.02349209995009005,
+    "place": 0,
+    "well": false
+   }
+  },
+  {
+   "id": "58",
+   "type": "One scheme by name",
+   "question": "tell me about Padho Pardesh",
+   "ours": {
+    "seconds": 0.034318899968639016,
+    "place": 1,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.004771800013259053,
+    "place": 1,
+    "well": true
+   },
+   "basic": {
+    "seconds": 0.018205800093710423,
+    "place": 1,
+    "well": true
+   }
+  },
+  {
+   "id": "59",
+   "type": "One scheme by name",
+   "question": "documents for Pradhan Mantri Ujjwala Yojana 2.0",
+   "ours": {
+    "seconds": 2.447943100007251,
+    "place": 0,
+    "well": false
+   },
+   "ranked": {
+    "seconds": 0.012421199935488403,
+    "place": 1,
+    "well": true
+   },
+   "basic": {
+    "seconds": 0.031633200007490814,
+    "place": 2,
+    "well": false
+   }
+  },
+  {
+   "id": "60",
+   "type": "One scheme by name",
+   "question": "who can apply for Matru Jyothi in Kerala",
+   "ours": {
+    "seconds": 1.9830041999230161,
+    "place": 0,
+    "well": false
+   },
+   "ranked": {
+    "seconds": 0.008661999949254096,
+    "place": 1,
+    "well": true
+   },
+   "basic": {
+    "seconds": 0.019448100007139146,
+    "place": 1,
+    "well": true
+   }
+  },
+  {
+   "id": "61",
+   "type": "One scheme by name",
+   "question": "how do I apply for Dilli Swarojgar Yojna",
+   "ours": {
+    "seconds": 1.9738557001110166,
+    "place": 1,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.008288799901492894,
+    "place": 1,
+    "well": true
+   },
+   "basic": {
+    "seconds": 0.021316300029866397,
+    "place": 1,
+    "well": true
+   }
+  },
+  {
+   "id": "62",
+   "type": "One scheme by name",
+   "question": "eligibility for the Raman-Charpak Fellowship",
+   "ours": {
+    "seconds": 1.734417299972847,
+    "place": 1,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.00905110000167042,
+    "place": 1,
+    "well": true
+   },
+   "basic": {
+    "seconds": 0.014419900020584464,
+    "place": 0,
+    "well": false
+   }
+  },
+  {
+   "id": "63",
+   "type": "One scheme by name",
+   "question": "what documents are needed for Janani Shishu Suraksha Karyakram",
+   "ours": {
+    "seconds": 2.2385827999096364,
+    "place": 1,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.009868399938568473,
+    "place": 2,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.02340359997469932,
+    "place": 0,
+    "well": false
+   }
+  },
+  {
+   "id": "64",
+   "type": "One scheme by name",
+   "question": "who is eligible for PMFBY",
+   "ours": {
+    "seconds": 1.6461731999879703,
+    "place": 1,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.006213700049556792,
+    "place": 1,
+    "well": true
+   },
+   "basic": {
+    "seconds": 0.019788100034929812,
+    "place": 1,
+    "well": true
+   }
+  },
+  {
+   "id": "65",
+   "type": "One scheme by name",
+   "question": "what does the National Gopal Ratna Award give",
+   "ours": {
+    "seconds": 1.7225707999896258,
+    "place": 0,
+    "well": false
+   },
+   "ranked": {
+    "seconds": 0.007343100034631789,
+    "place": 2,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.022037100046873093,
+    "place": 1,
+    "well": true
+   }
+  },
+  {
+   "id": "66",
+   "type": "One scheme by name",
+   "question": "tell me about Pravasi Bharatiya Bima Yojana",
+   "ours": {
+    "seconds": 0.03615749999880791,
+    "place": 1,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.0076654000440612435,
+    "place": 1,
+    "well": true
+   },
+   "basic": {
+    "seconds": 0.020161199965514243,
+    "place": 1,
+    "well": true
+   }
+  },
+  {
+   "id": "67",
+   "type": "Everyday wording",
+   "question": "my husband died and I have no income",
+   "ours": {
+    "seconds": 1.577981499955058,
+    "shown": 10,
+    "right10": 2,
+    "p5": 0.4,
+    "p10": 0.2,
+    "first": true,
+    "empty": false,
+    "found": 0.4,
+    "well": false
+   },
+   "ranked": {
+    "seconds": 0.007574799936264753,
+    "shown": 10,
+    "right10": 2,
+    "p5": 0.4,
+    "p10": 0.2,
+    "first": true,
+    "empty": false,
+    "found": 0.4,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.015877699945122004,
+    "shown": 7,
+    "right10": 3,
+    "p5": 0.4,
+    "p10": 0.42857142857142855,
+    "first": true,
+    "empty": false,
+    "found": 0.6,
+    "well": false
+   }
+  },
+  {
+   "id": "68",
+   "type": "Everyday wording",
+   "question": "I lost my job and need work",
+   "ours": {
+    "seconds": 1.569895900087431,
+    "shown": 2,
+    "right10": 2,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.3333333333333333,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.00832520006224513,
+    "shown": 10,
+    "right10": 4,
+    "p5": 0.4,
+    "p10": 0.4,
+    "first": true,
+    "empty": false,
+    "found": 0.6666666666666666,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.025396499899215996,
+    "shown": 1,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "69",
+   "type": "Everyday wording",
+   "question": "my crops were destroyed by rain",
+   "ours": {
+    "seconds": 1.814214100013487,
+    "shown": 1,
+    "right10": 1,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.5,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.006101900013163686,
+    "shown": 10,
+    "right10": 2,
+    "p5": 0.4,
+    "p10": 0.2,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.017231800011359155,
+    "shown": 1,
+    "right10": 1,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.5,
+    "well": true
+   }
+  },
+  {
+   "id": "70",
+   "type": "Everyday wording",
+   "question": "I want to study but my parents can't afford college",
+   "ours": {
+    "seconds": 1.739894300000742,
+    "shown": 10,
+    "right10": 7,
+    "p5": 0.6,
+    "p10": 0.7,
+    "first": true,
+    "empty": false,
+    "found": 0.7,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.01230309996753931,
+    "shown": 10,
+    "right10": 7,
+    "p5": 0.4,
+    "p10": 0.7,
+    "first": false,
+    "empty": false,
+    "found": 0.7,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.023977300035767257,
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "71",
+   "type": "Everyday wording",
+   "question": "my father is 70 and has no pension",
+   "ours": {
+    "seconds": 1.6894474000437185,
+    "shown": 10,
+    "right10": 7,
+    "p5": 0.4,
+    "p10": 0.7,
+    "first": true,
+    "empty": false,
+    "found": 0.7,
+    "well": false
+   },
+   "ranked": {
+    "seconds": 0.007576900068670511,
+    "shown": 10,
+    "right10": 4,
+    "p5": 0.2,
+    "p10": 0.4,
+    "first": false,
+    "empty": false,
+    "found": 0.4,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.03859419992659241,
+    "shown": 2,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "72",
+   "type": "Everyday wording",
+   "question": "I can't walk and need a wheelchair",
+   "ours": {
+    "seconds": 1.5917496999027207,
+    "shown": 2,
+    "right10": 1,
+    "p5": 0.5,
+    "p10": 0.5,
+    "first": true,
+    "empty": false,
+    "found": 0.3333333333333333,
+    "well": false
+   },
+   "ranked": {
+    "seconds": 0.006263500079512596,
+    "shown": 10,
+    "right10": 3,
+    "p5": 0.2,
+    "p10": 0.3,
+    "first": false,
+    "empty": false,
+    "found": 1.0,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.06679040007293224,
+    "shown": 1,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "73",
+   "type": "Everyday wording",
+   "question": "I want to open a small shop but have no money",
+   "ours": {
+    "seconds": 1.8499379000859335,
+    "shown": 4,
+    "right10": 3,
+    "p5": 0.75,
+    "p10": 0.75,
+    "first": false,
+    "empty": false,
+    "found": 0.6,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.009216200094670057,
+    "shown": 10,
+    "right10": 3,
+    "p5": 0.4,
+    "p10": 0.3,
+    "first": true,
+    "empty": false,
+    "found": 0.6,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.030837199999950826,
+    "shown": 2,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "74",
+   "type": "Everyday wording",
+   "question": "shcemes for farmrs in Gujrat",
+   "ours": {
+    "seconds": 1.7490211999975145,
+    "shown": 10,
+    "right10": 4,
+    "p5": 0.0,
+    "p10": 0.4,
+    "first": false,
+    "empty": false,
+    "found": 1.0,
+    "well": false
+   },
+   "ranked": {
+    "seconds": 0.007201700005680323,
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.014215099974535406,
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "75",
+   "type": "Everyday wording",
+   "question": "money for my daughter's wedding in Telangana",
+   "ours": {
+    "seconds": 1.6834482999984175,
+    "shown": 3,
+    "right10": 3,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.009136600070632994,
+    "shown": 10,
+    "right10": 3,
+    "p5": 0.6,
+    "p10": 0.3,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "basic": {
+    "seconds": 0.016097899992018938,
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "76",
+   "type": "Everyday wording",
+   "question": "we don't have a proper house, we live in Jharkhand",
+   "ours": {
+    "seconds": 1.7960644999984652,
+    "shown": 4,
+    "right10": 1,
+    "p5": 0.25,
+    "p10": 0.25,
+    "first": false,
+    "empty": false,
+    "found": 0.25,
+    "well": false
+   },
+   "ranked": {
+    "seconds": 0.00916840007994324,
+    "shown": 10,
+    "right10": 4,
+    "p5": 0.6,
+    "p10": 0.4,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "basic": {
+    "seconds": 0.021555399987846613,
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "77",
+   "type": "Follow-up question",
+   "question": "what about Kerala?",
+   "ours": {
+    "seconds": 1.659297400037758,
+    "shown": 3,
+    "right10": 3,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.75,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.004579299944452941,
+    "shown": 10,
+    "right10": 1,
+    "p5": 0.0,
+    "p10": 0.1,
+    "first": false,
+    "empty": false,
+    "found": 0.25,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.016852700035087764,
+    "shown": 10,
+    "right10": 1,
+    "p5": 0.2,
+    "p10": 0.1,
+    "first": true,
+    "empty": false,
+    "found": 0.25,
+    "well": false
+   }
+  },
+  {
+   "id": "78",
+   "type": "Follow-up question",
+   "question": "only for girls",
+   "ours": {
+    "seconds": 1.5889860999304801,
+    "shown": 3,
+    "right10": 3,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.005385299911722541,
+    "shown": 10,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": 0.0,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.01665729994419962,
+    "shown": 10,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "79",
+   "type": "Follow-up question",
+   "question": "what documents do I need for the first one",
+   "ours": {
+    "seconds": 0.031250600004568696,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.007235099910758436,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.027365899994038045,
+    "well": false
+   }
+  },
+  {
+   "id": "80",
+   "type": "Follow-up question",
+   "question": "how many are there",
+   "ours": {
+    "seconds": 1.7783717999700457,
+    "true": [
+     10
+    ],
+    "given": [
+     6
+    ],
+    "well": false
+   },
+   "ranked": {
+    "seconds": 4.700035788118839e-06,
+    "true": [
+     10
+    ],
+    "given": [
+     0
+    ],
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.00031720008701086044,
+    "true": [
+     10
+    ],
+    "given": [
+     0
+    ],
+    "well": false
+   }
+  },
+  {
+   "id": "81",
+   "type": "Follow-up question",
+   "question": "and for disabled people?",
+   "ours": {
+    "seconds": 1.5628229000139982,
+    "shown": 6,
+    "right10": 6,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.006737499963492155,
+    "shown": 10,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": 0.0,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.017649499932304025,
+    "shown": 10,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "82",
+   "type": "Follow-up question",
+   "question": "tell me about the second one",
+   "ours": {
+    "seconds": 0.0310318999690935,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.003224500105716288,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.017670299974270165,
+    "well": false
+   }
+  },
+  {
+   "id": "83",
+   "type": "Specific word",
+   "question": "help to buy a solar pump",
+   "ours": {
+    "seconds": 1.7523146000457928,
+    "shown": 10,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": 0.0,
+    "well": false
+   },
+   "ranked": {
+    "seconds": 0.0066874000476673245,
+    "shown": 10,
+    "right10": 4,
+    "p5": 0.8,
+    "p10": 0.4,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "basic": {
+    "seconds": 0.010255199973471463,
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "84",
+   "type": "Specific word",
+   "question": "beekeeping schemes",
+   "ours": {
+    "seconds": 1.7046786999562755,
+    "shown": 1,
+    "right10": 1,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.0032142000272870064,
+    "shown": 5,
+    "right10": 1,
+    "p5": 0.2,
+    "p10": 0.2,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.011665099998936057,
+    "shown": 5,
+    "right10": 1,
+    "p5": 0.2,
+    "p10": 0.2,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": false
+   }
+  },
+  {
+   "id": "85",
+   "type": "Specific word",
+   "question": "hearing aid assistance",
+   "ours": {
+    "seconds": 1.7039127999451011,
+    "shown": 1,
+    "right10": 1,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.1,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.008115599979646504,
+    "shown": 10,
+    "right10": 9,
+    "p5": 1.0,
+    "p10": 0.9,
+    "first": true,
+    "empty": false,
+    "found": 0.9,
+    "well": true
+   },
+   "basic": {
+    "seconds": 0.02006120001897216,
+    "shown": 10,
+    "right10": 6,
+    "p5": 0.6,
+    "p10": 0.6,
+    "first": false,
+    "empty": false,
+    "found": 0.6,
+    "well": true
+   }
+  },
+  {
+   "id": "86",
+   "type": "Specific word",
+   "question": "schemes for mushroom farming",
+   "ours": {
+    "seconds": 1.856332999886945,
+    "shown": 10,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": 0.0,
+    "well": false
+   },
+   "ranked": {
+    "seconds": 0.005897699971683323,
+    "shown": 10,
+    "right10": 6,
+    "p5": 0.8,
+    "p10": 0.6,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "basic": {
+    "seconds": 0.012087999959476292,
+    "shown": 4,
+    "right10": 2,
+    "p5": 0.5,
+    "p10": 0.5,
+    "first": true,
+    "empty": false,
+    "found": 0.3333333333333333,
+    "well": false
+   }
+  },
+  {
+   "id": "87",
+   "type": "Specific word",
+   "question": "help with cancer treatment",
+   "ours": {
+    "seconds": 1.6499656999949366,
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.0058666999684646726,
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "basic": {
+    "seconds": 0.018387699965387583,
+    "shown": 10,
+    "right10": 9,
+    "p5": 0.8,
+    "p10": 0.9,
+    "first": true,
+    "empty": false,
+    "found": 0.9,
+    "well": true
+   }
+  },
+  {
+   "id": "88",
+   "type": "Specific word",
+   "question": "sewing machine schemes",
+   "ours": {
+    "seconds": 1.7246460999595001,
+    "shown": 10,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": 0.0,
+    "well": false
+   },
+   "ranked": {
+    "seconds": 0.005319299991242588,
+    "shown": 10,
+    "right10": 8,
+    "p5": 1.0,
+    "p10": 0.8,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "basic": {
+    "seconds": 0.015950600034557283,
+    "shown": 10,
+    "right10": 8,
+    "p5": 1.0,
+    "p10": 0.8,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "89",
+   "type": "Specific word",
+   "question": "schemes for journalists",
+   "ours": {
+    "seconds": 1.7569997999817133,
+    "shown": 10,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": 0.0,
+    "well": false
+   },
+   "ranked": {
+    "seconds": 0.003996899933554232,
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "basic": {
+    "seconds": 0.023303500027395785,
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "90",
+   "type": "Specific word",
+   "question": "coaching for competitive exams",
+   "ours": {
+    "seconds": 1.7125260999891907,
+    "shown": 7,
+    "right10": 7,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.7,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.0073979999870061874,
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "basic": {
+    "seconds": 0.01611239998601377,
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "91",
+   "type": "No right answer",
+   "question": "schemes for farmers in Wakanda",
+   "ours": {
+    "seconds": 1.8051734999753535,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.005795200006105006,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.022180599975399673,
+    "well": true
+   }
+  },
+  {
+   "id": "92",
+   "type": "No right answer",
+   "question": "what documents do I need for Pradhan Mantri Chandrayaan Yojana",
+   "ours": {
+    "seconds": 2.1610576999373734,
+    "well": false
+   },
+   "ranked": {
+    "seconds": 0.010642700013704598,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.044815100030973554,
+    "well": true
+   }
+  },
+  {
+   "id": "93",
+   "type": "No right answer",
+   "question": "who won the last election",
+   "ours": {
+    "seconds": 1.460888299974613,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.005650400067679584,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.020852999994531274,
+    "well": false
+   }
+  },
+  {
+   "id": "94",
+   "type": "No right answer",
+   "question": "schemes for astronauts in Bihar",
+   "ours": {
+    "seconds": 1.7179238999960944,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.005753700039349496,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.0502615999430418,
+    "well": true
+   }
+  },
+  {
+   "id": "95",
+   "type": "No right answer",
+   "question": "what is the weather in Mumbai",
+   "ours": {
+    "seconds": 1.8582307000178844,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.005201500025577843,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.023904399946331978,
+    "well": true
+   }
+  },
+  {
+   "id": "96",
+   "type": "Am I eligible",
+   "question": "I am a 67 year old man in Rajasthan, OBC, family income 80000 a year, below poverty line. Which schemes am I eligible for?",
+   "ours": {
+    "seconds": 0.05061430006753653,
+    "shown": 10,
+    "right10": 7,
+    "p5": 1.0,
+    "p10": 0.7,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.024138000095263124,
+    "shown": 10,
+    "right10": 1,
+    "p5": 0.0,
+    "p10": 0.1,
+    "first": false,
+    "empty": false,
+    "found": 0.14285714285714285,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.02552850008942187,
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "97",
+   "type": "Am I eligible",
+   "question": "I am a 20 year old SC woman in Tamil Nadu, student, family income 150000 a year. Which schemes am I eligible for?",
+   "ours": {
+    "seconds": 0.12487699999473989,
+    "shown": 10,
+    "right10": 5,
+    "p5": 0.6,
+    "p10": 0.5,
+    "first": false,
+    "empty": false,
+    "found": 0.625,
+    "well": true
+   },
+   "ranked": {
+    "seconds": 0.02225819998420775,
+    "shown": 10,
+    "right10": 3,
+    "p5": 0.2,
+    "p10": 0.3,
+    "first": false,
+    "empty": false,
+    "found": 0.375,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.0712303000036627,
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "98",
+   "type": "Am I eligible",
+   "question": "I am a 45 year old farmer in Madhya Pradesh, male, General category, family income 200000 a year. Which schemes am I eligible for?",
+   "ours": {
+    "seconds": 0.0846135999308899,
+    "shown": 10,
+    "right10": 5,
+    "p5": 0.4,
+    "p10": 0.5,
+    "first": false,
+    "empty": false,
+    "found": 0.8333333333333334,
+    "well": false
+   },
+   "ranked": {
+    "seconds": 0.0237411999842152,
+    "shown": 10,
+    "right10": 1,
+    "p5": 0.2,
+    "p10": 0.1,
+    "first": false,
+    "empty": false,
+    "found": 0.16666666666666666,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.04592239996418357,
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "99",
+   "type": "Am I eligible",
+   "question": "I am a 35 year old widow in Karnataka, ST, family income 60000 a year. Which schemes am I eligible for?",
+   "ours": {
+    "seconds": 0.052860000054351985,
+    "shown": 10,
+    "right10": 1,
+    "p5": 0.2,
+    "p10": 0.1,
+    "first": false,
+    "empty": false,
+    "found": 1.0,
+    "well": false
+   },
+   "ranked": {
+    "seconds": 0.029041799949482083,
+    "shown": 10,
+    "right10": 1,
+    "p5": 0.2,
+    "p10": 0.1,
+    "first": false,
+    "empty": false,
+    "found": 1.0,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.018457100028172135,
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "100",
+   "type": "Am I eligible",
+   "question": "I am a 30 year old disabled man in West Bengal, General category, unemployed, family income 100000 a year. Which schemes am I eligible for?",
+   "ours": {
+    "seconds": 0.08578560000751168,
+    "shown": 10,
+    "right10": 4,
+    "p5": 0.4,
+    "p10": 0.4,
+    "first": true,
+    "empty": false,
+    "found": 0.6666666666666666,
+    "well": false
+   },
+   "ranked": {
+    "seconds": 0.061112500028684735,
+    "shown": 10,
+    "right10": 3,
+    "p5": 0.4,
+    "p10": 0.3,
+    "first": true,
+    "empty": false,
+    "found": 0.5,
+    "well": false
+   },
+   "basic": {
+    "seconds": 0.018412300036288798,
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   }
+  }
+ ],
+ "sizes": {
+  "students|Gujarat": {
+   "true": 115,
+   "ours": 122,
+   "ours_right": 110
+  },
+  "students|Kerala": {
+   "true": 31,
+   "ours": 37,
+   "ours_right": 31
+  },
+  "students|Tamil Nadu": {
+   "true": 40,
+   "ours": 43,
+   "ours_right": 37
+  },
+  "widows|Haryana": {
+   "true": 15,
+   "ours": 16,
+   "ours_right": 15
+  },
+  "women|Goa": {
+   "true": 12,
+   "ours": 13,
+   "ours_right": 11
+  },
+  "women|Punjab": {
+   "true": 11,
+   "ours": 10,
+   "ours_right": 10
+  },
+  "women|Haryana": {
+   "true": 42,
+   "ours": 43,
+   "ours_right": 38
+  },
+  "farmers|National": {
+   "true": 56,
+   "ours": 18,
+   "ours_right": 16
+  },
+  "farmers|Odisha": {
+   "true": 10,
+   "ours": 6,
+   "ours_right": 6
+  },
+  "pension|Rajasthan": {
+   "true": 11,
+   "ours": 10,
+   "ours_right": 10
+  },
+  "housing|Goa": {
+   "true": 7,
+   "ours": 5,
+   "ours_right": 5
+  },
+  "housing|Gujarat": {
+   "true": 15,
+   "ours": 16,
+   "ours_right": 14
+  },
+  "disabled people|India": {
+   "true": 396,
+   "ours": 395,
+   "ours_right": 370
+  }
+ },
+ "agreement": {
+  "same": 116,
+  "of": 120,
+  "kappa": 0.93
+ }
+}

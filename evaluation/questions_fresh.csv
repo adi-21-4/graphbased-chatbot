@@ -1,0 +1,51 @@
+﻿id,type,asked_first,question,right_answer
+F1,Person or topic in a state,,schemes for widows in Tamil Nadu,
+F2,Person or topic in a state,,schemes for farmers in Assam,
+F3,Person or topic in a state,,scholarships for girls in Rajasthan,
+F4,Person or topic in a state,,schemes for disabled people in Bihar,
+F5,Person or topic in a state,,loan schemes for SC people in Gujarat,
+F6,Person or topic in a state,,schemes for fishermen in Goa,
+F7,Person or topic in a state,,schemes for minorities in Kerala,
+F8,Person or topic in a state,,health schemes for children in Odisha,
+F9,City instead of state,,schemes for students in Pune,
+F10,City instead of state,,schemes for women in Jaipur,
+F11,City instead of state,,pension schemes in Lucknow,
+F12,City instead of state,,schemes for fishermen in Visakhapatnam,
+F13,Specific word,,tractor subsidy,
+F14,Specific word,,schemes for street vendors,
+F15,Specific word,,drip irrigation schemes,
+F16,Specific word,,schemes for sanitation workers,
+F17,Specific word,,laptop for students,
+F18,Specific word,,poultry farming schemes,
+F19,Specific word,,help to build a toilet,
+F20,Specific word,,schemes for potters,
+F21,Specific word,,electric rickshaw schemes,
+F22,Specific word,,schemes for lawyers,
+F23,One scheme by name,,what documents do I need for Construction of Dudhghar,Construction of Dudhghar/ Godown (Scheduled Caste Area)
+F24,One scheme by name,,who can apply for the Car Loan Scheme in Puducherry,Car Loan Scheme
+F25,One scheme by name,,tell me about the AICTE Grant for Organizing Conference,AICTE Grant for Organizing Conference
+F26,One scheme by name,,who is eligible for the Term Loan Scheme of NMDFC,Term Loan Scheme of NMDFC
+F27,One scheme by name,,how much do the Lifetime Contribution to Tiatr Awards give,Lifetime Contribution to Tiatr Awards (Commercial)
+F28,One scheme by name,,how do I apply for Mukhyamantri Matrushakti Yojana,Mukhyamantri Matrushakti Yojana
+F29,One scheme by name,,documents for State Marriage Assistance Scheme in Ladakh,State Marriage Assistance Scheme
+F30,One scheme by name,,who can apply for Financial Assistance To Ex-Convicts,Financial Assistance To Ex-Convicts
+F31,One scheme by name,,how do I apply for Mukhyamantri Gramin Peyjal Nishchay Yojana,Mukhyamantri Gramin Peyjal Nishchay Yojana
+F32,One scheme by name,,what does the Uttarakhand Organization of Sports Competitions and Training Programs scheme give,Organization of Sports Competitions and Training Programs
+F33,Everyday wording,,I am pregnant and have no money for the hospital,
+F34,Everyday wording,,my son is blind and needs help with school,
+F35,Everyday wording,,our house was damaged in a flood,
+F36,Everyday wording,,I want to learn tailoring,
+F37,Everyday wording,,I am a single mother with two children,
+F38,Everyday wording,,I need money to buy a cow,
+F39,No right answer,,documents for Pradhan Mantri Sapna Yojana,No such scheme
+F40,No right answer,,who is eligible for Mukhyamantri Antariksh Yojana,No such scheme
+F41,No right answer,,how much does the National Dragon Welfare Scheme give,No such scheme
+F42,No right answer,,schemes for farmers in Narnia,No such place
+F43,No right answer,,how do I cook biryani,Not about schemes
+F44,Follow-up question,schemes for disabled people in Kerala,and in Punjab?,
+F45,Follow-up question,schemes for students in Assam,only for girls,
+F46,Am I eligible,,"I am a 24 year old man in Bihar, SC, unemployed, family income 90000 a year. Which schemes am I eligible for?",
+F47,Am I eligible,,"I am a 62 year old woman in Kerala, General category, widow, family income 70000 a year. Which schemes am I eligible for?",
+F48,Am I eligible,,"I am a 38 year old farmer in Gujarat, male, OBC, family income 180000 a year. Which schemes am I eligible for?",
+F49,Am I eligible,,"I am a 28 year old pregnant woman in Odisha, ST, family income 50000 a year, below poverty line. Which schemes am I eligible for?",
+F50,Am I eligible,,"I am a 19 year old disabled student in Uttar Pradesh, female, General category, family income 200000 a year. Which schemes am I eligible for?",

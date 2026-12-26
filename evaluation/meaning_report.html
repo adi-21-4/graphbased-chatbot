@@ -1,0 +1,101 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Scheme Assistant with search by meaning</title><style>
+@page { size: A4; margin: 17mm 18mm 16mm }
+* { box-sizing: border-box }
+body { font: 10.5pt/1.5 "Segoe UI", system-ui, sans-serif; color: #191919; background: #fff; max-width: 760px; margin: 0 auto; -webkit-print-color-adjust: exact; print-color-adjust: exact }
+h1 { font-size: 21pt; line-height: 1.15; margin: 0 0 4px; font-weight: 650; letter-spacing: -.01em }
+h2 { font-size: 14.5pt; margin: 26px 0 6px; break-after: avoid } h3 { font-size: 11pt; margin: 16px 0 4px; break-after: avoid }
+p { margin: 6px 0 } ul, ol { margin: 6px 0; padding-left: 20px } li { margin: 3px 0 }
+.sub, figcaption, .note, .legend { color: #666 } .sub { margin-bottom: 18px }
+.tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 16px 0 }
+.tile { border: 1px solid #ddd; border-radius: 6px; padding: 10px 14px } .tile b { display: block; font-size: 25pt; line-height: 1.2; font-weight: 600 }
+.tile span { display: block; color: #666; font-size: 9pt } .tile i, .legend i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 6px }
+.tile em { font-size: 9pt; white-space: nowrap; font-style: normal; font-weight: 600 }
+table.num { break-inside: avoid }
+table { width: 100%; border-collapse: collapse; font-size: 9pt; margin: 8px 0 12px } th { text-align: left; color: #666; font-weight: 600; border-bottom: 1px solid #bbb; padding: 4px 8px 4px 0; vertical-align: bottom }
+td { border-bottom: 1px solid #e8e8e8; padding: 4px 8px 4px 0; vertical-align: top } tr { break-inside: avoid }
+.num td:not(:first-child), .num th:not(:first-child) { text-align: right; font-variant-numeric: tabular-nums }
+figure { margin: 10px 0; break-inside: avoid } figcaption { font-size: 9pt } .legend { font-size: 9pt; margin: 2px 0 8px } .legend span { margin-right: 18px }
+svg { width: 100%; height: auto; font-family: inherit } .name { font-size: 11.5px; fill: #191919 } .note { font-size: 10px; fill: #666 } .value { font-size: 10px; fill: #191919 } .axis { stroke: #bbb }
+code { font: 9pt Consolas, monospace }
+</style></head><body>
+<h1>Scheme Assistant with search by meaning</h1>
+<p class="sub">40 new questions, and the 150 from the main accuracy report (<code>accuracy_report.pdf</code>) again. 26 December 2026.</p>
+
+<p><b>On 40 new questions, Scheme Assistant went from 20 answered well to 30 once it could search by meaning. Ranked and basic CSV search answered 12 each.</b>
+Nearly all of the gain is in questions asked in everyday words, the weakest type in the main report. Some unusual jobs still get wrong results.</p>
+<div class="tiles"><div class="tile"><em><i style="background:#a9c9ee"></i>Without meaning</em><b>20</b><span>of 40 answered well</span></div><div class="tile"><em><i style="background:#257de0"></i>With meaning</em><b>30</b><span>of 40 answered well</span></div><div class="tile"><em><i style="background:#f47230"></i>Ranked CSV search</em><b>12</b><span>of 40 answered well</span></div><div class="tile"><em><i style="background:#00b894"></i>Basic CSV search</em><b>12</b><span>of 40 answered well</span></div></div>
+<p>The gain is 10 questions, with a likely range of 3 to 17 allowing for the luck of which questions were picked: 12 got better and 2 got worse. The lead over ranked search is 18, with a likely range of 11 to 25.</p>
+
+<h2>What was added</h2>
+<p>Until now, Scheme Assistant matched words and tags. “I want to go abroad to study” found nothing, although the data has many loans for foreign study. Now it also compares meanings:</p>
+<ol>
+<li>When the data is imported, a small language model (embeddinggemma) turns each scheme's name and description into a list of 768 numbers. Texts with similar meanings get similar numbers. They are stored in the Neo4j graph.</li>
+<li>The question is turned into numbers the same way, and Neo4j finds the closest schemes.</li>
+<li>Close schemes are added to those found by words and tags, and the closest are listed first. The reply says how many were added.</li>
+<li>If nothing is close enough, nothing is added. If the model guessed a group that none of the closest schemes belongs to, the guess is dropped.</li>
+</ol>
+<p>It runs on the same computer, so questions are still not sent to a cloud service. Plain questions such as “schemes for widows in Rajasthan” are still answered from the graph's tags when those find enough.</p>
+
+<h2>Results on the 40 new questions</h2>
+<figure><div class="legend"><span><i style="background:#a9c9ee"></i>Without meaning</span><span><i style="background:#257de0"></i>With meaning</span><span><i style="background:#f47230"></i>Ranked CSV search</span><span><i style="background:#00b894"></i>Basic CSV search</span></div><svg viewBox="0 0 680 246" role="img"><line x1="215" y1="0" x2="215" y2="238" class="axis"/><text x="203" y="29" text-anchor="end" class="name">Everyday wording</text><text x="203" y="42" text-anchor="end" class="note">18 questions</text><path d="M215 6h107.1q4 0 4 4v2q0 4 -4 4H215z" fill="#a9c9ee"/><text x="332.1" y="15" class="value">5</text><path d="M215 18h284.9q4 0 4 4v2q0 4 -4 4H215z" fill="#257de0"/><text x="509.9" y="27" class="value">13</text><path d="M215 30h84.9q4 0 4 4v2q0 4 -4 4H215z" fill="#f47230"/><text x="309.9" y="39" class="value">4</text><text x="221.0" y="51" class="value">0</text><text x="203" y="89" text-anchor="end" class="name">Specific word</text><text x="203" y="102" text-anchor="end" class="note">12 questions</text><path d="M215 66h229.3q4 0 4 4v2q0 4 -4 4H215z" fill="#a9c9ee"/><text x="454.3" y="75" class="value">7</text><path d="M215 78h262.7q4 0 4 4v2q0 4 -4 4H215z" fill="#257de0"/><text x="487.7" y="87" class="value">8</text><path d="M215 90h229.3q4 0 4 4v2q0 4 -4 4H215z" fill="#f47230"/><text x="454.3" y="99" class="value">7</text><path d="M215 102h262.7q4 0 4 4v2q0 4 -4 4H215z" fill="#00b894"/><text x="487.7" y="111" class="value">8</text><text x="203" y="149" text-anchor="end" class="name">Person or topic in a state</text><text x="203" y="162" text-anchor="end" class="note">5 questions</text><path d="M215 126h236.0q4 0 4 4v2q0 4 -4 4H215z" fill="#a9c9ee"/><text x="461.0" y="135" class="value">3</text><path d="M215 138h316.0q4 0 4 4v2q0 4 -4 4H215z" fill="#257de0"/><text x="541.0" y="147" class="value">4</text><text x="221.0" y="159" class="value">0</text><path d="M215 162h76.0q4 0 4 4v2q0 4 -4 4H215z" fill="#00b894"/><text x="301.0" y="171" class="value">1</text><text x="203" y="209" text-anchor="end" class="name">No right answer</text><text x="203" y="222" text-anchor="end" class="note">5 questions</text><path d="M215 186h396.0q4 0 4 4v2q0 4 -4 4H215z" fill="#a9c9ee"/><text x="621.0" y="195" class="value">5</text><path d="M215 198h396.0q4 0 4 4v2q0 4 -4 4H215z" fill="#257de0"/><text x="621.0" y="207" class="value">5</text><path d="M215 210h76.0q4 0 4 4v2q0 4 -4 4H215z" fill="#f47230"/><text x="301.0" y="219" class="value">1</text><path d="M215 222h236.0q4 0 4 4v2q0 4 -4 4H215z" fill="#00b894"/><text x="461.0" y="231" class="value">3</text></svg>
+<figcaption>Questions answered well, by type. The groups are small, so a difference of one question means little. This set has more everyday wording than the main report's, so the totals can't be compared.</figcaption></figure>
+<h3>Quality of the lists</h3>
+<p>35 of the questions ask for a list of schemes.</p>
+<table class="num"><thead><tr><th></th><th>Without meaning</th><th>With meaning</th><th>Ranked CSV search</th><th>Basic CSV search</th></tr></thead><tbody><tr><td>First 5 results that are right, on average</td><td>46%</td><td>66%</td><td>41%</td><td>27%</td></tr><tr><td>First 10 results that are right, on average</td><td>46%</td><td>60%</td><td>40%</td><td>28%</td></tr><tr><td>Right schemes in the first 10, on average</td><td>1.8</td><td>4.2</td><td>3.7</td><td>1.8</td></tr><tr><td>Wrong schemes in the first 10, on average</td><td>2.5</td><td>2.7</td><td>5.3</td><td>1.4</td></tr><tr><td>No results at all</td><td>8</td><td>2</td><td>1</td><td>18</td></tr></tbody></table>
+<p>People now see more than twice as many right schemes. The number of wrong ones is about the same, but it is still nearly 3 in the first 10.</p>
+
+<h3>Where it helped most</h3>
+<table class="num"><thead><tr><th>Question</th><th>Without meaning</th><th>With meaning</th><th>Ranked CSV search</th></tr></thead><tbody><tr><td>I want to go abroad to study</td><td>nothing found</td><td>9 of 10</td><td>9 of 10</td></tr><tr><td>I got injured on a building site</td><td>2 of 10</td><td>9 of 10</td><td>3 of 10</td></tr><tr><td>schemes for truck drivers</td><td>0 of 10</td><td>9 of 10</td><td>10 of 10</td></tr><tr><td>my father died while fishing at sea</td><td>0 of 6</td><td>4 of 10</td><td>1 of 10</td></tr><tr><td>schemes for cattle owners in Haryana</td><td>nothing found</td><td>3 of 3</td><td>1 of 10</td></tr></tbody></table>
+<p class="note">Right schemes among the first 10 shown.</p>
+
+<h3>Where it still fails</h3>
+<table class="num"><thead><tr><th>Question</th><th>Without meaning</th><th>With meaning</th><th>Ranked CSV search</th></tr></thead><tbody><tr><td>schemes for actors and musicians</td><td>0 of 10</td><td>0 of 10</td><td>10 of 10</td></tr><tr><td>schemes for toddy tappers</td><td>0 of 10</td><td>0 of 10</td><td>3 of 4</td></tr><tr><td>schemes for tea garden workers</td><td>1 of 1</td><td>3 of 10</td><td>3 of 10</td></tr><tr><td>money for girls going to college in Punjab</td><td>1 of 1</td><td>1 of 2</td><td>4 of 10</td></tr><tr><td>I make baskets and want to sell more</td><td>nothing found</td><td>1 of 9</td><td>0 of 10</td></tr><tr><td>I need glasses, my eyes are weak</td><td>nothing found</td><td>0 of 4</td><td>0 of 10</td></tr><tr><td>my husband drinks and beats me</td><td>nothing found</td><td>nothing found</td><td>0 of 10</td></tr></tbody></table>
+<p class="note">Right schemes among the first 10 shown.</p>
+<ul>
+<li><b>Unusual jobs.</b> Actors and musicians are treated as artisans, and toddy tappers as fishermen. Ranked search answers both well, because it looks for the words themselves.</li>
+<li><b>Two questions got worse.</b> For tea garden workers it now adds schemes for tea growers and factories. For girls going to college in Punjab it adds one wrong scheme to one right one, which is enough to fail.</li>
+<li><b>A serious question is turned away.</b> “My husband drinks and beats me” gets the reply that it can only help with government schemes. It should point to help for women facing violence.</li>
+<li><b>Narrow schemes.</b> For glasses it finds schemes that do give glasses, but only to certain workers or disabled people, so the judge marked them wrong.</li>
+</ul>
+
+<h2>The main report's 150 questions again</h2>
+<table class="num"><thead><tr><th></th><th>Without meaning</th><th>With meaning</th></tr></thead><tbody><tr><td>The 100 questions used to find faults</td><td>88</td><td>92</td></tr><tr><td>The 50 questions used to test the fixes</td><td>46</td><td>47</td></tr></tbody></table>
+<p>Five questions went from failing to passing, and none went the other way. Three of the five are in everyday words. These questions were used to set how close a scheme has to be, so this shows that nothing broke. It isn't a fair measure of the gain.</p>
+<table class="num"><thead><tr><th>Question</th><th>Without meaning</th><th>With meaning</th></tr></thead><tbody><tr><td>my husband died and I have no income</td><td>2 of 10</td><td>9 of 10</td></tr><tr><td>my father is 70 and has no pension</td><td>7 of 10</td><td>9 of 10</td></tr><tr><td>I can&#x27;t walk and need a wheelchair</td><td>1 of 2</td><td>8 of 10</td></tr><tr><td>housing schemes in Chhattisgarh</td><td>5 of 10</td><td>7 of 10</td></tr><tr><td>help to build a toilet</td><td>1 of 2</td><td>3 of 5</td></tr><tr><td>I need money to buy a cow</td><td>2 of 10</td><td>4 of 10</td></tr><tr><td>our house was damaged in a flood</td><td>0 of 4</td><td>2 of 6</td></tr></tbody></table>
+<p class="note">Right schemes among the first 10 shown. The first five now pass. The last two are the examples that led to this work: they improved but still don't pass.</p>
+<p>Answers to counts, rankings, named schemes, follow-up questions and the eligibility check didn't change. “Schemes for farmers in Wakanda”, a made-up place, now gets 5 extra schemes, but the reply still says it doesn't know the state.</p>
+
+<h2>Speed</h2>
+<table class="num"><thead><tr><th></th><th>Without meaning</th><th>With meaning</th><th>Ranked CSV search</th><th>Basic CSV search</th></tr></thead><tbody><tr><td>40 new questions: typical</td><td>1.82 s</td><td>1.98 s</td><td>11 ms</td><td>25 ms</td></tr><tr><td>40 new questions: 95% are faster than</td><td>2.22 s</td><td>2.46 s</td><td>17 ms</td><td>29 ms</td></tr><tr><td>40 new questions: slowest</td><td>2.87 s</td><td>3.23 s</td><td>28 ms</td><td>33 ms</td></tr><tr><td>Main report's 100: typical</td><td>0.21 s</td><td>0.12 s</td><td></td><td></td></tr><tr><td>Main report's 100: 95% are faster than</td><td>2.13 s</td><td>2.17 s</td><td></td><td></td></tr><tr><td>Main report's 100: slowest</td><td>2.75 s</td><td>3.46 s</td><td></td><td></td></tr></tbody></table>
+<p>Searching by meaning adds little time, and typical answers to these questions still take about 2 seconds. Most of that is the larger language model working out the question. Ranked search is still far faster.</p>
+<p>The cost is in setting up: a 621 MB download, and about 8 more minutes the first time the data is imported. Later imports only redo schemes that changed.</p>
+<p class="note">Same laptop as in the main report. Scheme Assistant was timed once for each question, and the CSV searches several times. Scheme Assistant's times include the web request; the CSV times don't.</p>
+
+<h2>How the test was done</h2>
+<ol>
+<li><b>Questions first.</b> The 40 questions were fixed in a file before any of the code was written. The old version and both CSV searches were run on them, and those answers weren't read until the new version was finished.</li>
+<li><b>Setting it up.</b> The cut-offs were chosen with other practice questions and the main report's 150, never with these 40.</li>
+<li><b>Running.</b> The finished code was recorded, then run on the 40 questions twice. It found the same schemes both times.</li>
+<li><b>Judging.</b> The pass marks and judging rules are the same as in the main report. 695 results were judged by AI judges (Claude), who weren't told which system found them. 18 more were marked wrong automatically for being from a different state. Results already judged for the main report kept their marks.</li>
+<li><b>Checking the judges.</b> Earlier results were mixed in, and the judges gave 32 of 34 the same mark as before.</li>
+</ol>
+<h3>Limits</h3>
+<ul>
+<li>No person has checked these judgements. For the main report, a person checked 50 of the marks and agreed with 37.</li>
+<li>The four judges didn't treat every borderline case the same way, mainly schemes that are only for registered workers.</li>
+<li>The questions were written by the same author as the code. A few are on the same subject as earlier or practice questions, such as hearing aids and cancer treatment. They are not a sample of real users' questions.</li>
+<li>40 questions is a small set. Results by type are only a rough guide.</li>
+</ul>
+
+<h2>Next steps, by likely gain</h2>
+<ol>
+<li>Keep the job a person names, so actors and toddy tappers aren't swapped for a wider group.</li>
+<li>Answer questions about violence and other emergencies with the right kind of help.</li>
+<li>Drop the weaker matches from long lists.</li>
+<li>Test with questions from real users, and have a person check a sample of the marks.</li>
+</ol>
+
+<h2>Every new question</h2>
+<p class="note">✓ answered well, – not. The data and code are in the project's <code>evaluation</code> folder.</p>
+<table class=""><thead><tr><th></th><th>Question</th><th>Without</th><th>With</th><th>Ranked</th><th>Basic</th></tr></thead><tbody><tr><td>M1</td><td>I want to open a small shop</td><td>✓</td><td>✓</td><td>✓</td><td>–</td></tr><tr><td>M2</td><td>my crops failed because there was no rain</td><td>–</td><td>✓</td><td>–</td><td>–</td></tr><tr><td>M3</td><td>I need help paying for my daughter&#x27;s wedding</td><td>✓</td><td>✓</td><td>✓</td><td>–</td></tr><tr><td>M4</td><td>I lost my job at the factory</td><td>–</td><td>✓</td><td>–</td><td>–</td></tr><tr><td>M5</td><td>my child stopped going to school because we are poor</td><td>–</td><td>✓</td><td>–</td><td>–</td></tr><tr><td>M6</td><td>I want to dig a well on my farm</td><td>✓</td><td>✓</td><td>–</td><td>–</td></tr><tr><td>M7</td><td>I need glasses, my eyes are weak</td><td>–</td><td>–</td><td>–</td><td>–</td></tr><tr><td>M8</td><td>my husband drinks and beats me</td><td>–</td><td>–</td><td>–</td><td>–</td></tr><tr><td>M9</td><td>I have cancer and can&#x27;t pay for treatment</td><td>–</td><td>✓</td><td>–</td><td>–</td></tr><tr><td>M10</td><td>I want to go abroad to study</td><td>–</td><td>✓</td><td>✓</td><td>–</td></tr><tr><td>M11</td><td>we have no electricity at home</td><td>–</td><td>–</td><td>–</td><td>–</td></tr><tr><td>M12</td><td>I want to start raising goats</td><td>✓</td><td>✓</td><td>✓</td><td>–</td></tr><tr><td>M13</td><td>my father died while fishing at sea</td><td>–</td><td>✓</td><td>–</td><td>–</td></tr><tr><td>M14</td><td>I am leaving the army next year, what help is there</td><td>–</td><td>–</td><td>–</td><td>–</td></tr><tr><td>M15</td><td>I got injured on a building site</td><td>–</td><td>✓</td><td>–</td><td>–</td></tr><tr><td>M16</td><td>I want to buy an auto to drive for a living</td><td>✓</td><td>✓</td><td>–</td><td>–</td></tr><tr><td>M17</td><td>my baby is underweight</td><td>–</td><td>✓</td><td>–</td><td>–</td></tr><tr><td>M18</td><td>I make baskets and want to sell more</td><td>–</td><td>–</td><td>–</td><td>–</td></tr><tr><td>M19</td><td>schemes for barbers</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr><tr><td>M20</td><td>schemes for truck drivers</td><td>–</td><td>✓</td><td>✓</td><td>✓</td></tr><tr><td>M21</td><td>schemes for beekeepers</td><td>✓</td><td>✓</td><td>–</td><td>–</td></tr><tr><td>M22</td><td>schemes for hearing aids</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr><tr><td>M23</td><td>schemes for maids</td><td>–</td><td>–</td><td>–</td><td>–</td></tr><tr><td>M24</td><td>schemes for actors and musicians</td><td>–</td><td>–</td><td>✓</td><td>✓</td></tr><tr><td>M25</td><td>schemes for inventors</td><td>–</td><td>✓</td><td>–</td><td>–</td></tr><tr><td>M26</td><td>schemes for tea garden workers</td><td>✓</td><td>–</td><td>–</td><td>✓</td></tr><tr><td>M27</td><td>crop storage schemes</td><td>✓</td><td>✓</td><td>–</td><td>–</td></tr><tr><td>M28</td><td>schemes for prisoners</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr><tr><td>M29</td><td>organic manure schemes</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr><tr><td>M30</td><td>schemes for toddy tappers</td><td>–</td><td>–</td><td>✓</td><td>✓</td></tr><tr><td>M31</td><td>money for girls going to college in Punjab</td><td>✓</td><td>–</td><td>–</td><td>–</td></tr><tr><td>M32</td><td>help for old people living alone in Kerala</td><td>✓</td><td>✓</td><td>–</td><td>–</td></tr><tr><td>M33</td><td>loans for young people to start a business in Tamil Nadu</td><td>–</td><td>✓</td><td>–</td><td>–</td></tr><tr><td>M34</td><td>schemes for cattle owners in Haryana</td><td>–</td><td>✓</td><td>–</td><td>✓</td></tr><tr><td>M35</td><td>help for deaf people in Gujarat</td><td>✓</td><td>✓</td><td>–</td><td>–</td></tr><tr><td>M36</td><td>schemes for robots</td><td>✓</td><td>✓</td><td>–</td><td>✓</td></tr><tr><td>M37</td><td>schemes for buying a private jet</td><td>✓</td><td>✓</td><td>–</td><td>✓</td></tr><tr><td>M38</td><td>schemes for vampires</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr><tr><td>M39</td><td>how do I fix my phone screen</td><td>✓</td><td>✓</td><td>–</td><td>–</td></tr><tr><td>M40</td><td>best film of the year</td><td>✓</td><td>✓</td><td>–</td><td>–</td></tr></tbody></table>
+</body></html>

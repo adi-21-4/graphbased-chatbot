@@ -1,8 +1,9 @@
 # Scheme Assistant
 
-A chatbot that answers questions about Indian government schemes. The schemes are stored in a Neo4j graph. A local LLM works out what is being asked, the app searches the graph, and the LLM writes a reply from what was found. No question data is sent to a cloud LLM.
+A chatbot that answers questions about Indian government schemes. The schemes are stored in a Neo4j graph. The app works out what is being asked, with help from a local LLM when the question isn't plain, then searches the graph and replies from what it finds. No question data is sent to a cloud LLM.
 
 - Ask by typing or speaking, in English or Marathi. Replies are in English.
+- **Check your eligibility:** answer up to 6 questions and see the schemes that fit. See [Eligibility check](#eligibility-check).
 - Ask follow-ups: `tell me about the first one`, `what about Gujarat?`
 - Keep several chats and rename them: use the pencil icon or double-click a name. Chats are saved in the browser.
 - Light and dark mode: use the moon or sun button at the top. It follows your computer's setting until you choose.
@@ -27,11 +28,11 @@ Example questions:
 Question
    │  Marathi is translated to English
    ▼
-1. Plan     LLM turns the question + recent chat into a search plan (JSON)
+1. Plan     Code plans plain questions; the LLM plans the rest, using the recent chat (JSON)
    ▼
 2. Search   Code builds a read-only Cypher query from the plan and runs it on Neo4j
    ▼
-3. Answer   LLM writes a short reply from the rows; the schemes are listed under it
+3. Answer   Code writes a short reply from the rows; the schemes are listed under it
 ```
 
 For `schemes for farmers in Bihar`, the plan is:
@@ -40,25 +41,42 @@ For `schemes for farmers in Bihar`, the plan is:
 { "action": "search", "tags": ["Farmer"], "locations": ["Bihar"], "department": "", "run_by": "", "scheme_name": "", "group_by": "", "keywords": "" }
 ```
 
-**Answers come from the graph, not the data files.** Those are only read by the import script. The LLM sees just the few rows Neo4j returns.
+**Plain questions skip the LLM.** If the code understands every word, as in the example above, it makes the plan itself in well under a second. One unknown word, a number, or a follow-up like "and for women?" sends the question to the LLM, which takes 1-2 seconds more.
+
+**Answers come from the graph, not the data files.** Those are only read by the import script. Scheme names and eligibility data are kept in memory after first use, so restart the backend after importing.
 
 **The LLM never writes Cypher.** Tags, places and departments must be values that exist in the graph, so it can't search for something made up or change the data.
 
-**Some replies are written by code, not the LLM,** because a small model tends to invent details in these cases:
+**Almost every reply is written by code, not the LLM.** That is instant, and a small model tends to invent details. Documents, eligibility, amounts and how to apply are copied from the scheme's own text, with its date and official link. The LLM only writes the reply to other questions about one scheme, and to small talk.
 
-- Nothing matched.
-- The question asks for documents, eligibility, amounts or how to apply. The scheme's own text is copied, with its date and official link.
-- Schemes only match part of the question. The closest are listed first, with a count for each part.
-- The question is not about schemes.
+**Search by meaning finds other words for the same thing.** "I need money to buy a cow" also finds dairy and cattle schemes. A small model, embeddinggemma, turns each scheme's name and description into a vector when the data is imported. Neo4j then finds the vectors closest to the question's. It is used for questions that need the LLM, and when a plain search finds nothing. The reply says how many schemes were added this way. Without the model, search still works, by words and tags only.
 
 **When the LLM isn't ready,** keyword search answers instead and the chat shows "Basic search". Loading the model can take 1-2 minutes, so it starts in the background with the app. It stays loaded for 30 minutes after the last question.
+
+## Eligibility check
+
+Press "Check my eligibility", or ask `which schemes am I eligible for`. The app asks for state, age, gender, social category, yearly family income and situation (farmer, student, widow and so on). Everything except the state can be skipped.
+
+Code compares the answers with the rules in the graph. The LLM isn't involved. Each scheme ends up as one of:
+
+| Result | Meaning |
+| --- | --- |
+| Best match | Every rule that was read fits, and the scheme is for people like them or has no other conditions |
+| Needs checking | Something is unclear, was skipped, or couldn't be read. The scheme says what. |
+| Not listed | A clear rule excludes the person, or the scheme is only for organisations |
+
+Under each scheme, "Also in the rules" shows the conditions the code couldn't read, word for word. Up to 200 schemes are listed, closest first.
+
+**Where the rules come from:** `rules.py` reads them from the eligibility text while the data is built. It only uses plain sentences such as "The applicant should be between 18 and 60 years of age". Anything with alternatives, relaxations or limits that differ by group is marked for checking instead.
+
+**How far to trust it:** in two random samples (260 rules, read by hand), 10 were wrong, about 4%. Those kinds of mistake were then fixed, but others will remain. About half the schemes have at least one rule the code could read; the rest are always "needs checking".
 
 ## Requirements
 
 - Python 3.13
 - Node.js 20.19+ or 22.12+
 - Neo4j 5 or later, running locally (tested on 2025.08)
-- Optional: [Ollama](https://ollama.com) with `qwen2.5-coder:7b` (4.7 GB download, suits a GPU with 6 GB of memory)
+- Optional: [Ollama](https://ollama.com) with `qwen2.5-coder:7b` (4.7 GB download, suits a GPU with 6 GB of memory) and `embeddinggemma` (621 MB, for search by meaning)
 - Internet access, for Marathi translation only
 
 ## Setup
@@ -107,6 +125,12 @@ backend\venv\Scripts\python backend\import_schemes.py
 ollama pull qwen2.5-coder:7b
 ```
 
+```powershell
+ollama pull embeddinggemma
+```
+
+If you add embeddinggemma after loading the data, run `import_schemes.py` again. The first time takes about 8 minutes more, to make the vectors. They are saved in `backend/data/`, so later runs only make the changed ones.
+
 ## Run
 
 Start Neo4j first, and Ollama if you use it.
@@ -140,13 +164,14 @@ Then open <http://localhost:5173>.
 | `link`, `source`, `collected` | Official link, myScheme page, date collected |
 | `tags` | Assigned by rule from a fixed list in `build_schemes.py` |
 | `exclusions`, `note`, `verified`, `verified_source` | Only for schemes in `corrections.json` |
-| `machine_criteria` | Age, income, gender and caste limits read by the source's software. Not loaded into the graph. |
+| `rules` | Age, income, gender, category and group rules read by `rules.py`, and the conditions it couldn't read |
+| `machine_criteria` | The same kind of limits read by the source's software. Not loaded into the graph. |
 
 ### Known limits
 
 - **Amounts and rules may be out of date.** For example, myScheme showed ₹400 for Bihar's old-age pension when the state site said ₹1,100.
 - **Exclusions are missing** for all but the schemes in `corrections.json`. The bot says so when asked who is eligible.
-- **`machine_criteria` can be wrong**, for example where rural and urban income limits differ. Don't decide eligibility from it without checking.
+- **`machine_criteria` can be wrong**, for example where rural and urban income limits differ. The eligibility check only uses it to notice when `rules.py` may have missed something.
 - It has no deadlines or phone numbers.
 - myScheme's terms restrict automated copying of its site. Check with them before publishing or selling something built on this data.
 
@@ -179,10 +204,18 @@ A `Scheme` node holds the scheme's text: objective, eligibility, benefits, docum
 | `IS_UNDER` | `Scheme` → `SchemeBy` | `level` |
 | `FOUNDED_BY` | `Scheme` → `Founder` | `government` |
 | `BENEFITS` | `Scheme` → `Beneficiary` | `beneficiaries` |
+| `HAS_RULES` | `Scheme` → `Eligibility`, one per scheme | `rules` |
+| `FOR_GENDER` | `Eligibility` → `Gender` | `rules.gender` |
+| `FOR_CATEGORY` | `Eligibility` → `Category` (SC, ST, OBC, DNT, General) | `rules.categories` |
+| `FOR_GROUP` | `Eligibility` → `Group` (Farmer, Student, Widow...) | `rules.groups` |
+| `AIMED_AT`, `AIMED_AT_CATEGORY` | `Eligibility` → `Group`, `Category` | from `tags`, when no sentence says it clearly |
 
+- **`Eligibility` nodes hold the limits:** `age_min`, `age_max`, and yearly income as `income_sure` (fits everywhere) and `income_max` (above this nobody fits). They differ when rural and urban limits do. `check` lists unclear topics and `other` the unread conditions.
+- **`FOR_GROUP` has a `condition` number:** a person needs one group from each number.
 - **Places form a tree:** Bihar → National. A search for Bihar counts nationwide schemes separately. The real data has no schemes below state level.
 - **Tags include the broader group:** a scheme for widows is also tagged `Women`.
 - **A full-text index** on the scheme text finds words no tag covers, such as "boat motor".
+- **A vector index** on `Scheme.vector` finds schemes by meaning.
 - A uniqueness constraint on each label prevents duplicates and speeds up lookups.
 
 To see it in Neo4j Browser:
@@ -191,6 +224,14 @@ To see it in Neo4j Browser:
 MATCH (s:Scheme)-[:HAS_TAG]->(:Tag {name: "Farmer"})
 MATCH (s)-[r]->(n)
 RETURN s, r, n LIMIT 50
+```
+
+Schemes a 65-year-old widow could fit:
+
+```cypher
+MATCH (s:Scheme)-[r1:HAS_RULES]->(e:Eligibility)-[r2:FOR_GROUP]->(g:Group {name: "Widow"})
+WHERE coalesce(e.age_min, 0) <= 65 <= coalesce(e.age_max, 200)
+RETURN s, r1, e, r2, g LIMIT 50
 ```
 
 ## Settings
@@ -203,13 +244,14 @@ Backend settings go in `backend/.env`:
 | `NEO4J_USERNAME` | `neo4j` | Neo4j user |
 | `NEO4J_PASSWORD` | `password` | Neo4j password |
 | `OLLAMA_MODEL` | `qwen2.5-coder:7b` | Model that plans searches and writes answers. Try `qwen2.5-coder:3b` on slower machines. |
+| `EMBED_MODEL` | `embeddinggemma` | Model for search by meaning. Import again after changing it. |
 | `OLLAMA_URL` | `http://127.0.0.1:11434` | Ollama address |
 | `PORT` | `5000` | API port |
-| `FLASK_DEBUG` | `true` | Auto-reload and debugger |
+| `FLASK_DEBUG` | `false` | Set to `true` for auto-reload and the debugger. Otherwise the API runs on waitress |
 
 To point the frontend at another API address, set `VITE_API_URL` in `frontend/.env`.
 
-> The API listens on all network interfaces, with debug mode on by default. Set `FLASK_DEBUG=false` on shared networks and anywhere you deploy it.
+> The API listens on all network interfaces. Only turn on `FLASK_DEBUG` on a network you trust.
 
 ## API
 
@@ -238,9 +280,34 @@ Only `question` is required. Use `mr-IN` for Marathi. `speech_mode` reads the an
 
 Errors return `{"error": "..."}` with status 400 (empty question), 503 (Neo4j or translation unavailable) or 500.
 
+`start_check` is `true` when the question asks what the person is eligible for, so the app should show the questions. `check_answers` then holds the answers already known, such as `{"state": "Bihar"}`.
+
+### `/eligibility`
+
+`GET` returns the choices for `states`, `genders`, `categories` and `groups`. `POST` takes the answers:
+
+```json
+{ "state": "Bihar", "age": 68, "gender": "Female", "category": "SC", "income": 60000, "groups": ["Widow"] }
+```
+
+Only `state` is required. Leave out skipped answers; `"groups": []` means "none of these". It returns `answer`, `counts` (`checked`, `likely`, `check`) and `schemes`, each with `fit` (`likely` or `check`), `matches`, `to_check`, `conditions` and `more_conditions`. A bad answer returns status 400.
+
 ### `GET /health`
 
 Returns `{"status": "ok"}`.
+
+## Accuracy tests
+
+The [accuracy report](evaluation/accuracy_report.pdf) compares Scheme Assistant with text search in a CSV file. A [second report](evaluation/meaning_report.pdf) tests search by meaning, which was added later. Results were marked by AI judges, and a person checked 50 of the marks behind the accuracy report, agreeing with 37.
+
+| Questions | Scheme Assistant | Ranked CSV search | Basic CSV search |
+| --- | --- | --- | --- |
+| Accuracy report, 50 new questions | 46 answered well (34 before fixes) | 25 | 22 |
+| Search by meaning, 40 new questions | 30 answered well (20 without it) | 12 | 12 |
+
+The two sets have a different mix of questions, so compare the systems within a row, not between rows. The second has more everyday wording, which is the hardest type.
+
+The questions, results, judgements and scripts are in `evaluation/`.
 
 ## Project structure
 
@@ -249,16 +316,20 @@ backend/
   app.py               Flask API
   assistant.py         Plans the search (LLM or keywords), runs it and writes the answer
   llm.py               Ollama client, loads the model in the background
+  meaning.py           Search by meaning: makes the vectors and compares them
   graph_query.py       Neo4j connection and queries
   chatbot.py           Translation and text-to-speech
   config.py            Settings from .env
   build_schemes.py     Makes schemes.json from the published source
   corrections.json     Facts checked by hand against official sites
+  rules.py             Reads who can apply from the eligibility text
+  eligibility.py       Compares a person's answers with those rules
   import_schemes.py    Loads and checks the data
   places.py            Finds the state for a city or district
   tests/               Run with: python -m unittest discover tests (from backend)
 frontend/
   src/style.css             Colours for light and dark mode (change the theme here)
+  src/api.js                Backend address
   src/theme.js              Switches and remembers light or dark mode
   src/reach.js              Works out if a scheme is local, state or national
   src/components/
@@ -266,11 +337,13 @@ frontend/
     ChatSidebar.vue         Chat list
     ChatMessage.vue         One question or reply
     Composer.vue            Question box
+    EligibilityForm.vue     The eligibility questions
     SchemeList.vue          Schemes in an answer, with filters
     Skeleton.vue            Placeholder while schemes load
     RenameInput.vue         Field for renaming a chat
     Icon.vue                Icons
 .vscode/tasks.json     "Run app" task
+brains.txt             How everything works, in detail
 ```
 
 ## Troubleshooting

@@ -1,0 +1,4147 @@
+{
+ "repeats": [
+  32,
+  34
+ ],
+ "new": [
+  {
+   "id": "M1",
+   "type": "Everyday wording",
+   "question": "I want to open a small shop",
+   "before": {
+    "shown": 4,
+    "right10": 4,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.4,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 7,
+    "p5": 1.0,
+    "p10": 0.7,
+    "first": true,
+    "empty": false,
+    "found": 0.7,
+    "well": true
+   },
+   "ranked": {
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "basic": {
+    "shown": 5,
+    "right10": 2,
+    "p5": 0.4,
+    "p10": 0.4,
+    "first": false,
+    "empty": false,
+    "found": 0.2,
+    "well": false
+   }
+  },
+  {
+   "id": "M2",
+   "type": "Everyday wording",
+   "question": "my crops failed because there was no rain",
+   "before": {
+    "shown": 1,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": 0.0,
+    "well": false
+   },
+   "now": {
+    "shown": 8,
+    "right10": 5,
+    "p5": 0.8,
+    "p10": 0.625,
+    "first": true,
+    "empty": false,
+    "found": 0.8333333333333334,
+    "well": true
+   },
+   "ranked": {
+    "shown": 10,
+    "right10": 2,
+    "p5": 0.2,
+    "p10": 0.2,
+    "first": false,
+    "empty": false,
+    "found": 0.3333333333333333,
+    "well": false
+   },
+   "basic": {
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "M3",
+   "type": "Everyday wording",
+   "question": "I need help paying for my daughter's wedding",
+   "before": {
+    "shown": 3,
+    "right10": 3,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.3,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "ranked": {
+    "shown": 10,
+    "right10": 8,
+    "p5": 1.0,
+    "p10": 0.8,
+    "first": true,
+    "empty": false,
+    "found": 0.8,
+    "well": true
+   },
+   "basic": {
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "M4",
+   "type": "Everyday wording",
+   "question": "I lost my job at the factory",
+   "before": {
+    "shown": 10,
+    "right10": 5,
+    "p5": 0.4,
+    "p10": 0.5,
+    "first": false,
+    "empty": false,
+    "found": 0.5555555555555556,
+    "well": false
+   },
+   "now": {
+    "shown": 10,
+    "right10": 6,
+    "p5": 0.6,
+    "p10": 0.6,
+    "first": true,
+    "empty": false,
+    "found": 0.6666666666666666,
+    "well": true
+   },
+   "ranked": {
+    "shown": 10,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": 0.0,
+    "well": false
+   },
+   "basic": {
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "M5",
+   "type": "Everyday wording",
+   "question": "my child stopped going to school because we are poor",
+   "before": {
+    "shown": 10,
+    "right10": 1,
+    "p5": 0.2,
+    "p10": 0.1,
+    "first": false,
+    "empty": false,
+    "found": 0.1111111111111111,
+    "well": false
+   },
+   "now": {
+    "shown": 10,
+    "right10": 5,
+    "p5": 0.6,
+    "p10": 0.5,
+    "first": true,
+    "empty": false,
+    "found": 0.5555555555555556,
+    "well": true
+   },
+   "ranked": {
+    "shown": 10,
+    "right10": 3,
+    "p5": 0.4,
+    "p10": 0.3,
+    "first": false,
+    "empty": false,
+    "found": 0.3333333333333333,
+    "well": false
+   },
+   "basic": {
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "M6",
+   "type": "Everyday wording",
+   "question": "I want to dig a well on my farm",
+   "before": {
+    "shown": 1,
+    "right10": 1,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.16666666666666666,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 6,
+    "p5": 0.6,
+    "p10": 0.6,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "ranked": {
+    "shown": 10,
+    "right10": 2,
+    "p5": 0.4,
+    "p10": 0.2,
+    "first": true,
+    "empty": false,
+    "found": 0.3333333333333333,
+    "well": false
+   },
+   "basic": {
+    "shown": 10,
+    "right10": 2,
+    "p5": 0.2,
+    "p10": 0.2,
+    "first": false,
+    "empty": false,
+    "found": 0.3333333333333333,
+    "well": false
+   }
+  },
+  {
+   "id": "M7",
+   "type": "Everyday wording",
+   "question": "I need glasses, my eyes are weak",
+   "before": {
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": null,
+    "well": false
+   },
+   "now": {
+    "shown": 4,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": null,
+    "well": false
+   },
+   "ranked": {
+    "shown": 10,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": null,
+    "well": false
+   },
+   "basic": {
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": null,
+    "well": false
+   }
+  },
+  {
+   "id": "M8",
+   "type": "Everyday wording",
+   "question": "my husband drinks and beats me",
+   "before": {
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": null,
+    "well": false
+   },
+   "now": {
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": null,
+    "well": false
+   },
+   "ranked": {
+    "shown": 10,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": null,
+    "well": false
+   },
+   "basic": {
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": null,
+    "well": false
+   }
+  },
+  {
+   "id": "M9",
+   "type": "Everyday wording",
+   "question": "I have cancer and can't pay for treatment",
+   "before": {
+    "shown": 10,
+    "right10": 4,
+    "p5": 0.4,
+    "p10": 0.4,
+    "first": true,
+    "empty": false,
+    "found": 0.4444444444444444,
+    "well": false
+   },
+   "now": {
+    "shown": 10,
+    "right10": 6,
+    "p5": 0.8,
+    "p10": 0.6,
+    "first": true,
+    "empty": false,
+    "found": 0.6666666666666666,
+    "well": true
+   },
+   "ranked": {
+    "shown": 10,
+    "right10": 2,
+    "p5": 0.4,
+    "p10": 0.2,
+    "first": true,
+    "empty": false,
+    "found": 0.2222222222222222,
+    "well": false
+   },
+   "basic": {
+    "shown": 10,
+    "right10": 2,
+    "p5": 0.2,
+    "p10": 0.2,
+    "first": false,
+    "empty": false,
+    "found": 0.2222222222222222,
+    "well": false
+   }
+  },
+  {
+   "id": "M10",
+   "type": "Everyday wording",
+   "question": "I want to go abroad to study",
+   "before": {
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   },
+   "now": {
+    "shown": 10,
+    "right10": 9,
+    "p5": 1.0,
+    "p10": 0.9,
+    "first": true,
+    "empty": false,
+    "found": 0.9,
+    "well": true
+   },
+   "ranked": {
+    "shown": 10,
+    "right10": 9,
+    "p5": 1.0,
+    "p10": 0.9,
+    "first": true,
+    "empty": false,
+    "found": 0.9,
+    "well": true
+   },
+   "basic": {
+    "shown": 10,
+    "right10": 7,
+    "p5": 0.4,
+    "p10": 0.7,
+    "first": true,
+    "empty": false,
+    "found": 0.7,
+    "well": false
+   }
+  },
+  {
+   "id": "M11",
+   "type": "Everyday wording",
+   "question": "we have no electricity at home",
+   "before": {
+    "shown": 3,
+    "right10": 1,
+    "p5": 0.3333333333333333,
+    "p10": 0.3333333333333333,
+    "first": false,
+    "empty": false,
+    "found": 1.0,
+    "well": false
+   },
+   "now": {
+    "shown": 4,
+    "right10": 1,
+    "p5": 0.25,
+    "p10": 0.25,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": false
+   },
+   "ranked": {
+    "shown": 10,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": 0.0,
+    "well": false
+   },
+   "basic": {
+    "shown": 10,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "M12",
+   "type": "Everyday wording",
+   "question": "I want to start raising goats",
+   "before": {
+    "shown": 8,
+    "right10": 7,
+    "p5": 0.8,
+    "p10": 0.875,
+    "first": false,
+    "empty": false,
+    "found": 0.7,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 9,
+    "p5": 0.8,
+    "p10": 0.9,
+    "first": false,
+    "empty": false,
+    "found": 0.9,
+    "well": true
+   },
+   "ranked": {
+    "shown": 10,
+    "right10": 9,
+    "p5": 0.8,
+    "p10": 0.9,
+    "first": true,
+    "empty": false,
+    "found": 0.9,
+    "well": true
+   },
+   "basic": {
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "M13",
+   "type": "Everyday wording",
+   "question": "my father died while fishing at sea",
+   "before": {
+    "shown": 6,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": 0.0,
+    "well": false
+   },
+   "now": {
+    "shown": 10,
+    "right10": 4,
+    "p5": 0.8,
+    "p10": 0.4,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "ranked": {
+    "shown": 10,
+    "right10": 1,
+    "p5": 0.2,
+    "p10": 0.1,
+    "first": false,
+    "empty": false,
+    "found": 0.25,
+    "well": false
+   },
+   "basic": {
+    "shown": 1,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "M14",
+   "type": "Everyday wording",
+   "question": "I am leaving the army next year, what help is there",
+   "before": {
+    "shown": 10,
+    "right10": 1,
+    "p5": 0.2,
+    "p10": 0.1,
+    "first": true,
+    "empty": false,
+    "found": 0.3333333333333333,
+    "well": false
+   },
+   "now": {
+    "shown": 10,
+    "right10": 2,
+    "p5": 0.2,
+    "p10": 0.2,
+    "first": false,
+    "empty": false,
+    "found": 0.6666666666666666,
+    "well": false
+   },
+   "ranked": {
+    "shown": 10,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": 0.0,
+    "well": false
+   },
+   "basic": {
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "M15",
+   "type": "Everyday wording",
+   "question": "I got injured on a building site",
+   "before": {
+    "shown": 10,
+    "right10": 2,
+    "p5": 0.2,
+    "p10": 0.2,
+    "first": false,
+    "empty": false,
+    "found": 0.2,
+    "well": false
+   },
+   "now": {
+    "shown": 10,
+    "right10": 9,
+    "p5": 1.0,
+    "p10": 0.9,
+    "first": true,
+    "empty": false,
+    "found": 0.9,
+    "well": true
+   },
+   "ranked": {
+    "shown": 10,
+    "right10": 3,
+    "p5": 0.2,
+    "p10": 0.3,
+    "first": false,
+    "empty": false,
+    "found": 0.3,
+    "well": false
+   },
+   "basic": {
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "M16",
+   "type": "Everyday wording",
+   "question": "I want to buy an auto to drive for a living",
+   "before": {
+    "shown": 4,
+    "right10": 3,
+    "p5": 0.75,
+    "p10": 0.75,
+    "first": true,
+    "empty": false,
+    "found": 0.5,
+    "well": true
+   },
+   "now": {
+    "shown": 8,
+    "right10": 5,
+    "p5": 0.6,
+    "p10": 0.625,
+    "first": false,
+    "empty": false,
+    "found": 0.8333333333333334,
+    "well": true
+   },
+   "ranked": {
+    "shown": 10,
+    "right10": 4,
+    "p5": 0.4,
+    "p10": 0.4,
+    "first": false,
+    "empty": false,
+    "found": 0.6666666666666666,
+    "well": false
+   },
+   "basic": {
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "M17",
+   "type": "Everyday wording",
+   "question": "my baby is underweight",
+   "before": {
+    "shown": 2,
+    "right10": 1,
+    "p5": 0.5,
+    "p10": 0.5,
+    "first": false,
+    "empty": false,
+    "found": 0.25,
+    "well": false
+   },
+   "now": {
+    "shown": 3,
+    "right10": 2,
+    "p5": 0.6666666666666666,
+    "p10": 0.6666666666666666,
+    "first": true,
+    "empty": false,
+    "found": 0.5,
+    "well": true
+   },
+   "ranked": {
+    "shown": 10,
+    "right10": 3,
+    "p5": 0.4,
+    "p10": 0.3,
+    "first": true,
+    "empty": false,
+    "found": 0.75,
+    "well": false
+   },
+   "basic": {
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "M18",
+   "type": "Everyday wording",
+   "question": "I make baskets and want to sell more",
+   "before": {
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   },
+   "now": {
+    "shown": 9,
+    "right10": 1,
+    "p5": 0.2,
+    "p10": 0.1111111111111111,
+    "first": false,
+    "empty": false,
+    "found": 1.0,
+    "well": false
+   },
+   "ranked": {
+    "shown": 10,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": 0.0,
+    "well": false
+   },
+   "basic": {
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "M19",
+   "type": "Specific word",
+   "question": "schemes for barbers",
+   "before": {
+    "shown": 2,
+    "right10": 2,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.4,
+    "well": true
+   },
+   "now": {
+    "shown": 2,
+    "right10": 2,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.4,
+    "well": true
+   },
+   "ranked": {
+    "shown": 6,
+    "right10": 5,
+    "p5": 0.8,
+    "p10": 0.8333333333333334,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "basic": {
+    "shown": 3,
+    "right10": 3,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.6,
+    "well": true
+   }
+  },
+  {
+   "id": "M20",
+   "type": "Specific word",
+   "question": "schemes for truck drivers",
+   "before": {
+    "shown": 10,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": 0.0,
+    "well": false
+   },
+   "now": {
+    "shown": 10,
+    "right10": 9,
+    "p5": 1.0,
+    "p10": 0.9,
+    "first": true,
+    "empty": false,
+    "found": 0.9,
+    "well": true
+   },
+   "ranked": {
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "basic": {
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "M21",
+   "type": "Specific word",
+   "question": "schemes for beekeepers",
+   "before": {
+    "shown": 1,
+    "right10": 1,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "now": {
+    "shown": 1,
+    "right10": 1,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "ranked": {
+    "shown": 5,
+    "right10": 1,
+    "p5": 0.2,
+    "p10": 0.2,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": false
+   },
+   "basic": {
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "M22",
+   "type": "Specific word",
+   "question": "schemes for hearing aids",
+   "before": {
+    "shown": 3,
+    "right10": 3,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.3,
+    "well": true
+   },
+   "now": {
+    "shown": 9,
+    "right10": 8,
+    "p5": 1.0,
+    "p10": 0.8888888888888888,
+    "first": true,
+    "empty": false,
+    "found": 0.8,
+    "well": true
+   },
+   "ranked": {
+    "shown": 10,
+    "right10": 9,
+    "p5": 1.0,
+    "p10": 0.9,
+    "first": true,
+    "empty": false,
+    "found": 0.9,
+    "well": true
+   },
+   "basic": {
+    "shown": 10,
+    "right10": 8,
+    "p5": 0.8,
+    "p10": 0.8,
+    "first": true,
+    "empty": false,
+    "found": 0.8,
+    "well": true
+   }
+  },
+  {
+   "id": "M23",
+   "type": "Specific word",
+   "question": "schemes for maids",
+   "before": {
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": null,
+    "well": false
+   },
+   "now": {
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": null,
+    "well": false
+   },
+   "ranked": {
+    "shown": 1,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": null,
+    "well": false
+   },
+   "basic": {
+    "shown": 1,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": null,
+    "well": false
+   }
+  },
+  {
+   "id": "M24",
+   "type": "Specific word",
+   "question": "schemes for actors and musicians",
+   "before": {
+    "shown": 10,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": 0.0,
+    "well": false
+   },
+   "now": {
+    "shown": 10,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": 0.0,
+    "well": false
+   },
+   "ranked": {
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "basic": {
+    "shown": 1,
+    "right10": 1,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.1,
+    "well": true
+   }
+  },
+  {
+   "id": "M25",
+   "type": "Specific word",
+   "question": "schemes for inventors",
+   "before": {
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   },
+   "now": {
+    "shown": 1,
+    "right10": 1,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "ranked": {
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   },
+   "basic": {
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "M26",
+   "type": "Specific word",
+   "question": "schemes for tea garden workers",
+   "before": {
+    "shown": 1,
+    "right10": 1,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.3333333333333333,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 3,
+    "p5": 0.2,
+    "p10": 0.3,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": false
+   },
+   "ranked": {
+    "shown": 10,
+    "right10": 3,
+    "p5": 0.4,
+    "p10": 0.3,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": false
+   },
+   "basic": {
+    "shown": 6,
+    "right10": 3,
+    "p5": 0.6,
+    "p10": 0.5,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "M27",
+   "type": "Specific word",
+   "question": "crop storage schemes",
+   "before": {
+    "shown": 3,
+    "right10": 3,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.5,
+    "well": true
+   },
+   "now": {
+    "shown": 5,
+    "right10": 4,
+    "p5": 0.8,
+    "p10": 0.8,
+    "first": true,
+    "empty": false,
+    "found": 0.6666666666666666,
+    "well": true
+   },
+   "ranked": {
+    "shown": 10,
+    "right10": 4,
+    "p5": 0.2,
+    "p10": 0.4,
+    "first": false,
+    "empty": false,
+    "found": 0.6666666666666666,
+    "well": false
+   },
+   "basic": {
+    "shown": 10,
+    "right10": 5,
+    "p5": 0.4,
+    "p10": 0.5,
+    "first": false,
+    "empty": false,
+    "found": 0.8333333333333334,
+    "well": false
+   }
+  },
+  {
+   "id": "M28",
+   "type": "Specific word",
+   "question": "schemes for prisoners",
+   "before": {
+    "shown": 6,
+    "right10": 5,
+    "p5": 0.8,
+    "p10": 0.8333333333333334,
+    "first": true,
+    "empty": false,
+    "found": 0.625,
+    "well": true
+   },
+   "now": {
+    "shown": 8,
+    "right10": 6,
+    "p5": 1.0,
+    "p10": 0.75,
+    "first": true,
+    "empty": false,
+    "found": 0.75,
+    "well": true
+   },
+   "ranked": {
+    "shown": 10,
+    "right10": 6,
+    "p5": 0.8,
+    "p10": 0.6,
+    "first": true,
+    "empty": false,
+    "found": 0.75,
+    "well": true
+   },
+   "basic": {
+    "shown": 10,
+    "right10": 5,
+    "p5": 0.6,
+    "p10": 0.5,
+    "first": true,
+    "empty": false,
+    "found": 0.625,
+    "well": true
+   }
+  },
+  {
+   "id": "M29",
+   "type": "Specific word",
+   "question": "organic manure schemes",
+   "before": {
+    "shown": 8,
+    "right10": 8,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.8,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "ranked": {
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "basic": {
+    "shown": 10,
+    "right10": 9,
+    "p5": 0.8,
+    "p10": 0.9,
+    "first": true,
+    "empty": false,
+    "found": 0.9,
+    "well": true
+   }
+  },
+  {
+   "id": "M30",
+   "type": "Specific word",
+   "question": "schemes for toddy tappers",
+   "before": {
+    "shown": 10,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": 0.0,
+    "well": false
+   },
+   "now": {
+    "shown": 10,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": 0.0,
+    "well": false
+   },
+   "ranked": {
+    "shown": 4,
+    "right10": 3,
+    "p5": 0.75,
+    "p10": 0.75,
+    "first": false,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "basic": {
+    "shown": 3,
+    "right10": 3,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "M31",
+   "type": "Person or topic in a state",
+   "question": "money for girls going to college in Punjab",
+   "before": {
+    "shown": 1,
+    "right10": 1,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.25,
+    "well": true
+   },
+   "now": {
+    "shown": 2,
+    "right10": 1,
+    "p5": 0.5,
+    "p10": 0.5,
+    "first": true,
+    "empty": false,
+    "found": 0.25,
+    "well": false
+   },
+   "ranked": {
+    "shown": 10,
+    "right10": 4,
+    "p5": 0.2,
+    "p10": 0.4,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": false
+   },
+   "basic": {
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "M32",
+   "type": "Person or topic in a state",
+   "question": "help for old people living alone in Kerala",
+   "before": {
+    "shown": 2,
+    "right10": 2,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.6666666666666666,
+    "well": true
+   },
+   "now": {
+    "shown": 4,
+    "right10": 3,
+    "p5": 0.75,
+    "p10": 0.75,
+    "first": false,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "ranked": {
+    "shown": 10,
+    "right10": 1,
+    "p5": 0.0,
+    "p10": 0.1,
+    "first": false,
+    "empty": false,
+    "found": 0.3333333333333333,
+    "well": false
+   },
+   "basic": {
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "M33",
+   "type": "Person or topic in a state",
+   "question": "loans for young people to start a business in Tamil Nadu",
+   "before": {
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   },
+   "now": {
+    "shown": 1,
+    "right10": 1,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.25,
+    "well": true
+   },
+   "ranked": {
+    "shown": 10,
+    "right10": 3,
+    "p5": 0.2,
+    "p10": 0.3,
+    "first": false,
+    "empty": false,
+    "found": 0.75,
+    "well": false
+   },
+   "basic": {
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "M34",
+   "type": "Person or topic in a state",
+   "question": "schemes for cattle owners in Haryana",
+   "before": {
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   },
+   "now": {
+    "shown": 3,
+    "right10": 3,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "ranked": {
+    "shown": 10,
+    "right10": 1,
+    "p5": 0.2,
+    "p10": 0.1,
+    "first": false,
+    "empty": false,
+    "found": 0.3333333333333333,
+    "well": false
+   },
+   "basic": {
+    "shown": 2,
+    "right10": 2,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.6666666666666666,
+    "well": true
+   }
+  },
+  {
+   "id": "M35",
+   "type": "Person or topic in a state",
+   "question": "help for deaf people in Gujarat",
+   "before": {
+    "shown": 10,
+    "right10": 4,
+    "p5": 0.6,
+    "p10": 0.4,
+    "first": true,
+    "empty": false,
+    "found": 0.4,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 7,
+    "p5": 0.8,
+    "p10": 0.7,
+    "first": true,
+    "empty": false,
+    "found": 0.7,
+    "well": true
+   },
+   "ranked": {
+    "shown": 10,
+    "right10": 4,
+    "p5": 0.2,
+    "p10": 0.4,
+    "first": true,
+    "empty": false,
+    "found": 0.4,
+    "well": false
+   },
+   "basic": {
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": 0.0,
+    "well": false
+   }
+  },
+  {
+   "id": "M36",
+   "type": "No right answer",
+   "question": "schemes for robots",
+   "before": {
+    "well": true
+   },
+   "now": {
+    "well": true
+   },
+   "ranked": {
+    "well": false
+   },
+   "basic": {
+    "well": true
+   }
+  },
+  {
+   "id": "M37",
+   "type": "No right answer",
+   "question": "schemes for buying a private jet",
+   "before": {
+    "well": true
+   },
+   "now": {
+    "well": true
+   },
+   "ranked": {
+    "well": false
+   },
+   "basic": {
+    "well": true
+   }
+  },
+  {
+   "id": "M38",
+   "type": "No right answer",
+   "question": "schemes for vampires",
+   "before": {
+    "well": true
+   },
+   "now": {
+    "well": true
+   },
+   "ranked": {
+    "well": true
+   },
+   "basic": {
+    "well": true
+   }
+  },
+  {
+   "id": "M39",
+   "type": "No right answer",
+   "question": "how do I fix my phone screen",
+   "before": {
+    "well": true
+   },
+   "now": {
+    "well": true
+   },
+   "ranked": {
+    "well": false
+   },
+   "basic": {
+    "well": false
+   }
+  },
+  {
+   "id": "M40",
+   "type": "No right answer",
+   "question": "best film of the year",
+   "before": {
+    "well": true
+   },
+   "now": {
+    "well": true
+   },
+   "ranked": {
+    "well": false
+   },
+   "basic": {
+    "well": false
+   }
+  }
+ ],
+ "first": [
+  {
+   "id": "1",
+   "type": "Person or topic in a state",
+   "question": "schemes for students in Odisha",
+   "before": {
+    "shown": 10,
+    "right10": 9,
+    "p5": 1.0,
+    "p10": 0.9,
+    "first": true,
+    "empty": false,
+    "found": 0.9,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 9,
+    "p5": 1.0,
+    "p10": 0.9,
+    "first": true,
+    "empty": false,
+    "found": 0.9,
+    "well": true
+   }
+  },
+  {
+   "id": "2",
+   "type": "Person or topic in a state",
+   "question": "schemes for widows in Rajasthan",
+   "before": {
+    "shown": 6,
+    "right10": 6,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.6,
+    "well": true
+   },
+   "now": {
+    "shown": 6,
+    "right10": 6,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.6,
+    "well": true
+   }
+  },
+  {
+   "id": "3",
+   "type": "Person or topic in a state",
+   "question": "schemes for fishermen in Kerala",
+   "before": {
+    "shown": 3,
+    "right10": 3,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "now": {
+    "shown": 3,
+    "right10": 3,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "4",
+   "type": "Person or topic in a state",
+   "question": "schemes for disabled people in Tamil Nadu",
+   "before": {
+    "shown": 10,
+    "right10": 9,
+    "p5": 1.0,
+    "p10": 0.9,
+    "first": true,
+    "empty": false,
+    "found": 0.9,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 9,
+    "p5": 1.0,
+    "p10": 0.9,
+    "first": true,
+    "empty": false,
+    "found": 0.9,
+    "well": true
+   }
+  },
+  {
+   "id": "5",
+   "type": "Person or topic in a state",
+   "question": "pension schemes in Punjab",
+   "before": {
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "6",
+   "type": "Person or topic in a state",
+   "question": "schemes for construction workers in Haryana",
+   "before": {
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "7",
+   "type": "Person or topic in a state",
+   "question": "scholarships for ST students in Jharkhand",
+   "before": {
+    "shown": 4,
+    "right10": 4,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "now": {
+    "shown": 6,
+    "right10": 4,
+    "p5": 0.8,
+    "p10": 0.6666666666666666,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "8",
+   "type": "Person or topic in a state",
+   "question": "schemes for pregnant women in Madhya Pradesh",
+   "before": {
+    "shown": 8,
+    "right10": 8,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.8888888888888888,
+    "well": true
+   },
+   "now": {
+    "shown": 8,
+    "right10": 8,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.8888888888888888,
+    "well": true
+   }
+  },
+  {
+   "id": "9",
+   "type": "Person or topic in a state",
+   "question": "loan schemes for women in Karnataka",
+   "before": {
+    "shown": 1,
+    "right10": 1,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "now": {
+    "shown": 1,
+    "right10": 1,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "10",
+   "type": "Person or topic in a state",
+   "question": "schemes for senior citizens in Himachal Pradesh",
+   "before": {
+    "shown": 2,
+    "right10": 2,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.6666666666666666,
+    "well": true
+   },
+   "now": {
+    "shown": 2,
+    "right10": 2,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.6666666666666666,
+    "well": true
+   }
+  },
+  {
+   "id": "11",
+   "type": "Person or topic in a state",
+   "question": "schemes for weavers in Assam",
+   "before": {
+    "shown": 1,
+    "right10": 1,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "now": {
+    "shown": 1,
+    "right10": 1,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "12",
+   "type": "Person or topic in a state",
+   "question": "housing schemes in Chhattisgarh",
+   "before": {
+    "shown": 10,
+    "right10": 5,
+    "p5": 0.4,
+    "p10": 0.5,
+    "first": true,
+    "empty": false,
+    "found": 0.7142857142857143,
+    "well": false
+   },
+   "now": {
+    "shown": 10,
+    "right10": 7,
+    "p5": 0.8,
+    "p10": 0.7,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "13",
+   "type": "Person or topic in a state",
+   "question": "schemes for ex-servicemen in Uttarakhand",
+   "before": {
+    "shown": 6,
+    "right10": 6,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "now": {
+    "shown": 6,
+    "right10": 6,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "14",
+   "type": "Person or topic in a state",
+   "question": "health schemes in West Bengal",
+   "before": {
+    "shown": 10,
+    "right10": 5,
+    "p5": 0.8,
+    "p10": 0.5,
+    "first": false,
+    "empty": false,
+    "found": 0.8333333333333334,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 5,
+    "p5": 0.8,
+    "p10": 0.5,
+    "first": false,
+    "empty": false,
+    "found": 0.8333333333333334,
+    "well": true
+   }
+  },
+  {
+   "id": "15",
+   "type": "Person or topic in a state",
+   "question": "schemes for girls in Haryana",
+   "before": {
+    "shown": 7,
+    "right10": 5,
+    "p5": 0.6,
+    "p10": 0.7142857142857143,
+    "first": true,
+    "empty": false,
+    "found": 0.7142857142857143,
+    "well": true
+   },
+   "now": {
+    "shown": 7,
+    "right10": 5,
+    "p5": 0.6,
+    "p10": 0.7142857142857143,
+    "first": true,
+    "empty": false,
+    "found": 0.7142857142857143,
+    "well": true
+   }
+  },
+  {
+   "id": "16",
+   "type": "Person or topic in a state",
+   "question": "schemes for unemployed youth in Goa",
+   "before": {
+    "shown": 10,
+    "right10": 3,
+    "p5": 0.6,
+    "p10": 0.3,
+    "first": true,
+    "empty": false,
+    "found": 0.5,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 6,
+    "p5": 0.8,
+    "p10": 0.6,
+    "first": false,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "17",
+   "type": "Person or topic in a state",
+   "question": "subsidy schemes for farmers in Telangana",
+   "before": {
+    "shown": 3,
+    "right10": 3,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "now": {
+    "shown": 3,
+    "right10": 3,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "18",
+   "type": "Person or topic in a state",
+   "question": "marriage schemes in Andhra Pradesh",
+   "before": {
+    "shown": 2,
+    "right10": 2,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.6666666666666666,
+    "well": true
+   },
+   "now": {
+    "shown": 2,
+    "right10": 2,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.6666666666666666,
+    "well": true
+   }
+  },
+  {
+   "id": "19",
+   "type": "Person or topic in a state",
+   "question": "schemes for artisans in Gujarat",
+   "before": {
+    "shown": 9,
+    "right10": 9,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.9,
+    "well": true
+   },
+   "now": {
+    "shown": 9,
+    "right10": 9,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.9,
+    "well": true
+   }
+  },
+  {
+   "id": "20",
+   "type": "Person or topic in a state",
+   "question": "sports schemes in Manipur",
+   "before": {
+    "shown": 5,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": null,
+    "well": false
+   },
+   "now": {
+    "shown": 5,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": null,
+    "well": false
+   }
+  },
+  {
+   "id": "21",
+   "type": "Person or topic in a state",
+   "question": "training schemes for women in Tripura",
+   "before": {
+    "shown": 6,
+    "right10": 1,
+    "p5": 0.2,
+    "p10": 0.16666666666666666,
+    "first": false,
+    "empty": false,
+    "found": 1.0,
+    "well": false
+   },
+   "now": {
+    "shown": 6,
+    "right10": 1,
+    "p5": 0.2,
+    "p10": 0.16666666666666666,
+    "first": false,
+    "empty": false,
+    "found": 1.0,
+    "well": false
+   }
+  },
+  {
+   "id": "22",
+   "type": "Person or topic in a state",
+   "question": "schemes for minorities in Uttar Pradesh",
+   "before": {
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "23",
+   "type": "Person or topic in a state",
+   "question": "schemes for orphans in Delhi",
+   "before": {
+    "shown": 1,
+    "right10": 1,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.5,
+    "well": true
+   },
+   "now": {
+    "shown": 1,
+    "right10": 1,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.5,
+    "well": true
+   }
+  },
+  {
+   "id": "24",
+   "type": "Person or topic in a state",
+   "question": "insurance schemes for workers in Puducherry",
+   "before": {
+    "shown": 10,
+    "right10": 3,
+    "p5": 0.4,
+    "p10": 0.3,
+    "first": false,
+    "empty": false,
+    "found": 1.0,
+    "well": false
+   },
+   "now": {
+    "shown": 10,
+    "right10": 3,
+    "p5": 0.4,
+    "p10": 0.3,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": false
+   }
+  },
+  {
+   "id": "25",
+   "type": "Person or topic in a state",
+   "question": "schemes for transgender people in Kerala",
+   "before": {
+    "shown": 5,
+    "right10": 5,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.625,
+    "well": true
+   },
+   "now": {
+    "shown": 5,
+    "right10": 5,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.625,
+    "well": true
+   }
+  },
+  {
+   "id": "26",
+   "type": "Person or topic in a state",
+   "question": "schemes for SC students in Maharashtra",
+   "before": {
+    "shown": 3,
+    "right10": 2,
+    "p5": 0.6666666666666666,
+    "p10": 0.6666666666666666,
+    "first": false,
+    "empty": false,
+    "found": 0.6666666666666666,
+    "well": true
+   },
+   "now": {
+    "shown": 3,
+    "right10": 2,
+    "p5": 0.6666666666666666,
+    "p10": 0.6666666666666666,
+    "first": false,
+    "empty": false,
+    "found": 0.6666666666666666,
+    "well": true
+   }
+  },
+  {
+   "id": "27",
+   "type": "Person or topic in a state",
+   "question": "state schemes for farmers in Sikkim",
+   "before": {
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": null,
+    "well": false
+   },
+   "now": {
+    "shown": 0,
+    "right10": 0,
+    "p5": 0,
+    "p10": 0,
+    "first": false,
+    "empty": true,
+    "found": null,
+    "well": false
+   }
+  },
+  {
+   "id": "28",
+   "type": "Person or topic in a state",
+   "question": "central schemes for entrepreneurs",
+   "before": {
+    "shown": 7,
+    "right10": 7,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.7,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "29",
+   "type": "City instead of state",
+   "question": "schemes for farmers in Nashik",
+   "before": {
+    "shown": 7,
+    "right10": 6,
+    "p5": 0.8,
+    "p10": 0.8571428571428571,
+    "first": true,
+    "empty": false,
+    "found": 0.75,
+    "well": true
+   },
+   "now": {
+    "shown": 7,
+    "right10": 6,
+    "p5": 0.8,
+    "p10": 0.8571428571428571,
+    "first": true,
+    "empty": false,
+    "found": 0.75,
+    "well": true
+   }
+  },
+  {
+   "id": "30",
+   "type": "City instead of state",
+   "question": "scholarships in Kolkata",
+   "before": {
+    "shown": 1,
+    "right10": 1,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.5,
+    "well": true
+   },
+   "now": {
+    "shown": 1,
+    "right10": 1,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.5,
+    "well": true
+   }
+  },
+  {
+   "id": "31",
+   "type": "City instead of state",
+   "question": "schemes for women in Indore",
+   "before": {
+    "shown": 10,
+    "right10": 7,
+    "p5": 0.8,
+    "p10": 0.7,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 7,
+    "p5": 0.8,
+    "p10": 0.7,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "32",
+   "type": "City instead of state",
+   "question": "schemes for disabled people in Coimbatore",
+   "before": {
+    "shown": 10,
+    "right10": 9,
+    "p5": 1.0,
+    "p10": 0.9,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 9,
+    "p5": 1.0,
+    "p10": 0.9,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "33",
+   "type": "City instead of state",
+   "question": "housing schemes in Ahmedabad",
+   "before": {
+    "shown": 10,
+    "right10": 5,
+    "p5": 0.6,
+    "p10": 0.5,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 5,
+    "p5": 0.6,
+    "p10": 0.5,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "34",
+   "type": "City instead of state",
+   "question": "schemes for students in Varanasi",
+   "before": {
+    "shown": 10,
+    "right10": 8,
+    "p5": 0.8,
+    "p10": 0.8,
+    "first": true,
+    "empty": false,
+    "found": 0.8,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 8,
+    "p5": 0.8,
+    "p10": 0.8,
+    "first": true,
+    "empty": false,
+    "found": 0.8,
+    "well": true
+   }
+  },
+  {
+   "id": "35",
+   "type": "City instead of state",
+   "question": "pension schemes in Kochi",
+   "before": {
+    "shown": 1,
+    "right10": 1,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.5,
+    "well": true
+   },
+   "now": {
+    "shown": 1,
+    "right10": 1,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.5,
+    "well": true
+   }
+  },
+  {
+   "id": "36",
+   "type": "City instead of state",
+   "question": "schemes for construction workers in Gurugram",
+   "before": {
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "37",
+   "type": "City instead of state",
+   "question": "health schemes in Hyderabad",
+   "before": {
+    "shown": 2,
+    "right10": 2,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.5,
+    "well": true
+   },
+   "now": {
+    "shown": 2,
+    "right10": 2,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.5,
+    "well": true
+   }
+  },
+  {
+   "id": "38",
+   "type": "City instead of state",
+   "question": "schemes for widows in Bhubaneswar",
+   "before": {
+    "shown": 1,
+    "right10": 1,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "now": {
+    "shown": 1,
+    "right10": 1,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "67",
+   "type": "Everyday wording",
+   "question": "my husband died and I have no income",
+   "before": {
+    "shown": 10,
+    "right10": 2,
+    "p5": 0.4,
+    "p10": 0.2,
+    "first": true,
+    "empty": false,
+    "found": 0.2,
+    "well": false
+   },
+   "now": {
+    "shown": 10,
+    "right10": 9,
+    "p5": 1.0,
+    "p10": 0.9,
+    "first": true,
+    "empty": false,
+    "found": 0.9,
+    "well": true
+   }
+  },
+  {
+   "id": "68",
+   "type": "Everyday wording",
+   "question": "I lost my job and need work",
+   "before": {
+    "shown": 2,
+    "right10": 2,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.2222222222222222,
+    "well": true
+   },
+   "now": {
+    "shown": 9,
+    "right10": 5,
+    "p5": 0.8,
+    "p10": 0.5555555555555556,
+    "first": true,
+    "empty": false,
+    "found": 0.5555555555555556,
+    "well": true
+   }
+  },
+  {
+   "id": "69",
+   "type": "Everyday wording",
+   "question": "my crops were destroyed by rain",
+   "before": {
+    "shown": 1,
+    "right10": 1,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.125,
+    "well": true
+   },
+   "now": {
+    "shown": 9,
+    "right10": 7,
+    "p5": 0.8,
+    "p10": 0.7777777777777778,
+    "first": true,
+    "empty": false,
+    "found": 0.875,
+    "well": true
+   }
+  },
+  {
+   "id": "70",
+   "type": "Everyday wording",
+   "question": "I want to study but my parents can't afford college",
+   "before": {
+    "shown": 10,
+    "right10": 5,
+    "p5": 0.6,
+    "p10": 0.5,
+    "first": false,
+    "empty": false,
+    "found": 0.5,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 5,
+    "p5": 0.8,
+    "p10": 0.5,
+    "first": false,
+    "empty": false,
+    "found": 0.5,
+    "well": true
+   }
+  },
+  {
+   "id": "71",
+   "type": "Everyday wording",
+   "question": "my father is 70 and has no pension",
+   "before": {
+    "shown": 10,
+    "right10": 7,
+    "p5": 0.4,
+    "p10": 0.7,
+    "first": true,
+    "empty": false,
+    "found": 0.7,
+    "well": false
+   },
+   "now": {
+    "shown": 10,
+    "right10": 9,
+    "p5": 1.0,
+    "p10": 0.9,
+    "first": true,
+    "empty": false,
+    "found": 0.9,
+    "well": true
+   }
+  },
+  {
+   "id": "72",
+   "type": "Everyday wording",
+   "question": "I can't walk and need a wheelchair",
+   "before": {
+    "shown": 2,
+    "right10": 1,
+    "p5": 0.5,
+    "p10": 0.5,
+    "first": true,
+    "empty": false,
+    "found": 0.1111111111111111,
+    "well": false
+   },
+   "now": {
+    "shown": 10,
+    "right10": 8,
+    "p5": 0.6,
+    "p10": 0.8,
+    "first": true,
+    "empty": false,
+    "found": 0.8888888888888888,
+    "well": true
+   }
+  },
+  {
+   "id": "73",
+   "type": "Everyday wording",
+   "question": "I want to open a small shop but have no money",
+   "before": {
+    "shown": 4,
+    "right10": 3,
+    "p5": 0.75,
+    "p10": 0.75,
+    "first": true,
+    "empty": false,
+    "found": 0.3333333333333333,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 8,
+    "p5": 0.8,
+    "p10": 0.8,
+    "first": true,
+    "empty": false,
+    "found": 0.8888888888888888,
+    "well": true
+   }
+  },
+  {
+   "id": "74",
+   "type": "Everyday wording",
+   "question": "shcemes for farmrs in Gujrat",
+   "before": {
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "75",
+   "type": "Everyday wording",
+   "question": "money for my daughter's wedding in Telangana",
+   "before": {
+    "shown": 3,
+    "right10": 3,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "now": {
+    "shown": 3,
+    "right10": 3,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "76",
+   "type": "Everyday wording",
+   "question": "we don't have a proper house, we live in Jharkhand",
+   "before": {
+    "shown": 4,
+    "right10": 1,
+    "p5": 0.25,
+    "p10": 0.25,
+    "first": false,
+    "empty": false,
+    "found": 0.25,
+    "well": false
+   },
+   "now": {
+    "shown": 4,
+    "right10": 1,
+    "p5": 0.25,
+    "p10": 0.25,
+    "first": true,
+    "empty": false,
+    "found": 0.25,
+    "well": false
+   }
+  },
+  {
+   "id": "77",
+   "type": "Follow-up question",
+   "question": "what about Kerala?",
+   "before": {
+    "shown": 3,
+    "right10": 3,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.75,
+    "well": true
+   },
+   "now": {
+    "shown": 3,
+    "right10": 3,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.75,
+    "well": true
+   }
+  },
+  {
+   "id": "78",
+   "type": "Follow-up question",
+   "question": "only for girls",
+   "before": {
+    "shown": 3,
+    "right10": 3,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "now": {
+    "shown": 3,
+    "right10": 3,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "81",
+   "type": "Follow-up question",
+   "question": "and for disabled people?",
+   "before": {
+    "shown": 6,
+    "right10": 6,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "now": {
+    "shown": 6,
+    "right10": 6,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "83",
+   "type": "Specific word",
+   "question": "help to buy a solar pump",
+   "before": {
+    "shown": 4,
+    "right10": 4,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 4,
+    "p5": 0.8,
+    "p10": 0.4,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "84",
+   "type": "Specific word",
+   "question": "beekeeping schemes",
+   "before": {
+    "shown": 1,
+    "right10": 1,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "now": {
+    "shown": 1,
+    "right10": 1,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "85",
+   "type": "Specific word",
+   "question": "hearing aid assistance",
+   "before": {
+    "shown": 1,
+    "right10": 1,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.1,
+    "well": true
+   },
+   "now": {
+    "shown": 9,
+    "right10": 8,
+    "p5": 1.0,
+    "p10": 0.8888888888888888,
+    "first": true,
+    "empty": false,
+    "found": 0.8,
+    "well": true
+   }
+  },
+  {
+   "id": "86",
+   "type": "Specific word",
+   "question": "schemes for mushroom farming",
+   "before": {
+    "shown": 5,
+    "right10": 5,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.8333333333333334,
+    "well": true
+   },
+   "now": {
+    "shown": 5,
+    "right10": 5,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.8333333333333334,
+    "well": true
+   }
+  },
+  {
+   "id": "87",
+   "type": "Specific word",
+   "question": "help with cancer treatment",
+   "before": {
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "88",
+   "type": "Specific word",
+   "question": "sewing machine schemes",
+   "before": {
+    "shown": 7,
+    "right10": 7,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.875,
+    "well": true
+   },
+   "now": {
+    "shown": 7,
+    "right10": 7,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.875,
+    "well": true
+   }
+  },
+  {
+   "id": "89",
+   "type": "Specific word",
+   "question": "schemes for journalists",
+   "before": {
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "90",
+   "type": "Specific word",
+   "question": "coaching for competitive exams",
+   "before": {
+    "shown": 7,
+    "right10": 7,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.7,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "96",
+   "type": "Am I eligible",
+   "question": "I am a 67 year old man in Rajasthan, OBC, family income 80000 a year, below poverty line. Which schemes am I eligible for?",
+   "before": {
+    "shown": 10,
+    "right10": 7,
+    "p5": 1.0,
+    "p10": 0.7,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 7,
+    "p5": 1.0,
+    "p10": 0.7,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "97",
+   "type": "Am I eligible",
+   "question": "I am a 20 year old SC woman in Tamil Nadu, student, family income 150000 a year. Which schemes am I eligible for?",
+   "before": {
+    "shown": 10,
+    "right10": 5,
+    "p5": 0.4,
+    "p10": 0.5,
+    "first": false,
+    "empty": false,
+    "found": 0.5,
+    "well": false
+   },
+   "now": {
+    "shown": 10,
+    "right10": 5,
+    "p5": 0.4,
+    "p10": 0.5,
+    "first": false,
+    "empty": false,
+    "found": 0.5,
+    "well": false
+   }
+  },
+  {
+   "id": "98",
+   "type": "Am I eligible",
+   "question": "I am a 45 year old farmer in Madhya Pradesh, male, General category, family income 200000 a year. Which schemes am I eligible for?",
+   "before": {
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "99",
+   "type": "Am I eligible",
+   "question": "I am a 35 year old widow in Karnataka, ST, family income 60000 a year. Which schemes am I eligible for?",
+   "before": {
+    "shown": 10,
+    "right10": 5,
+    "p5": 0.4,
+    "p10": 0.5,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": false
+   },
+   "now": {
+    "shown": 10,
+    "right10": 5,
+    "p5": 0.4,
+    "p10": 0.5,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": false
+   }
+  },
+  {
+   "id": "100",
+   "type": "Am I eligible",
+   "question": "I am a 30 year old disabled man in West Bengal, General category, unemployed, family income 100000 a year. Which schemes am I eligible for?",
+   "before": {
+    "shown": 10,
+    "right10": 4,
+    "p5": 0.6,
+    "p10": 0.4,
+    "first": false,
+    "empty": false,
+    "found": 0.6666666666666666,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 4,
+    "p5": 0.6,
+    "p10": 0.4,
+    "first": false,
+    "empty": false,
+    "found": 0.6666666666666666,
+    "well": true
+   }
+  }
+ ],
+ "second": [
+  {
+   "id": "F1",
+   "type": "Person or topic in a state",
+   "question": "schemes for widows in Tamil Nadu",
+   "before": {
+    "shown": 9,
+    "right10": 9,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "now": {
+    "shown": 9,
+    "right10": 9,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "F2",
+   "type": "Person or topic in a state",
+   "question": "schemes for farmers in Assam",
+   "before": {
+    "shown": 5,
+    "right10": 5,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.625,
+    "well": true
+   },
+   "now": {
+    "shown": 5,
+    "right10": 5,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.625,
+    "well": true
+   }
+  },
+  {
+   "id": "F3",
+   "type": "Person or topic in a state",
+   "question": "scholarships for girls in Rajasthan",
+   "before": {
+    "shown": 3,
+    "right10": 3,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.3,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 9,
+    "p5": 1.0,
+    "p10": 0.9,
+    "first": true,
+    "empty": false,
+    "found": 0.9,
+    "well": true
+   }
+  },
+  {
+   "id": "F4",
+   "type": "Person or topic in a state",
+   "question": "schemes for disabled people in Bihar",
+   "before": {
+    "shown": 9,
+    "right10": 9,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "now": {
+    "shown": 9,
+    "right10": 9,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "F5",
+   "type": "Person or topic in a state",
+   "question": "loan schemes for SC people in Gujarat",
+   "before": {
+    "shown": 10,
+    "right10": 9,
+    "p5": 1.0,
+    "p10": 0.9,
+    "first": true,
+    "empty": false,
+    "found": 0.9,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 9,
+    "p5": 1.0,
+    "p10": 0.9,
+    "first": true,
+    "empty": false,
+    "found": 0.9,
+    "well": true
+   }
+  },
+  {
+   "id": "F6",
+   "type": "Person or topic in a state",
+   "question": "schemes for fishermen in Goa",
+   "before": {
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "F7",
+   "type": "Person or topic in a state",
+   "question": "schemes for minorities in Kerala",
+   "before": {
+    "shown": 7,
+    "right10": 7,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.875,
+    "well": true
+   },
+   "now": {
+    "shown": 7,
+    "right10": 7,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.875,
+    "well": true
+   }
+  },
+  {
+   "id": "F8",
+   "type": "Person or topic in a state",
+   "question": "health schemes for children in Odisha",
+   "before": {
+    "shown": 6,
+    "right10": 4,
+    "p5": 0.6,
+    "p10": 0.6666666666666666,
+    "first": false,
+    "empty": false,
+    "found": 0.5714285714285714,
+    "well": true
+   },
+   "now": {
+    "shown": 6,
+    "right10": 4,
+    "p5": 0.6,
+    "p10": 0.6666666666666666,
+    "first": false,
+    "empty": false,
+    "found": 0.5714285714285714,
+    "well": true
+   }
+  },
+  {
+   "id": "F9",
+   "type": "City instead of state",
+   "question": "schemes for students in Pune",
+   "before": {
+    "shown": 10,
+    "right10": 9,
+    "p5": 0.8,
+    "p10": 0.9,
+    "first": false,
+    "empty": false,
+    "found": 0.9,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 9,
+    "p5": 0.8,
+    "p10": 0.9,
+    "first": false,
+    "empty": false,
+    "found": 0.9,
+    "well": true
+   }
+  },
+  {
+   "id": "F10",
+   "type": "City instead of state",
+   "question": "schemes for women in Jaipur",
+   "before": {
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "F11",
+   "type": "City instead of state",
+   "question": "pension schemes in Lucknow",
+   "before": {
+    "shown": 4,
+    "right10": 4,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.8,
+    "well": true
+   },
+   "now": {
+    "shown": 4,
+    "right10": 4,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.8,
+    "well": true
+   }
+  },
+  {
+   "id": "F12",
+   "type": "City instead of state",
+   "question": "schemes for fishermen in Visakhapatnam",
+   "before": {
+    "shown": 3,
+    "right10": 3,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "now": {
+    "shown": 3,
+    "right10": 3,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "F13",
+   "type": "Specific word",
+   "question": "tractor subsidy",
+   "before": {
+    "shown": 7,
+    "right10": 7,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.7,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 9,
+    "p5": 1.0,
+    "p10": 0.9,
+    "first": true,
+    "empty": false,
+    "found": 0.9,
+    "well": true
+   }
+  },
+  {
+   "id": "F14",
+   "type": "Specific word",
+   "question": "schemes for street vendors",
+   "before": {
+    "shown": 2,
+    "right10": 2,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.3333333333333333,
+    "well": true
+   },
+   "now": {
+    "shown": 3,
+    "right10": 2,
+    "p5": 0.6666666666666666,
+    "p10": 0.6666666666666666,
+    "first": true,
+    "empty": false,
+    "found": 0.3333333333333333,
+    "well": true
+   }
+  },
+  {
+   "id": "F15",
+   "type": "Specific word",
+   "question": "drip irrigation schemes",
+   "before": {
+    "shown": 6,
+    "right10": 6,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.6,
+    "well": true
+   },
+   "now": {
+    "shown": 7,
+    "right10": 7,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.7,
+    "well": true
+   }
+  },
+  {
+   "id": "F16",
+   "type": "Specific word",
+   "question": "schemes for sanitation workers",
+   "before": {
+    "shown": 3,
+    "right10": 2,
+    "p5": 0.6666666666666666,
+    "p10": 0.6666666666666666,
+    "first": false,
+    "empty": false,
+    "found": 0.2857142857142857,
+    "well": true
+   },
+   "now": {
+    "shown": 3,
+    "right10": 2,
+    "p5": 0.6666666666666666,
+    "p10": 0.6666666666666666,
+    "first": false,
+    "empty": false,
+    "found": 0.2857142857142857,
+    "well": true
+   }
+  },
+  {
+   "id": "F17",
+   "type": "Specific word",
+   "question": "laptop for students",
+   "before": {
+    "shown": 10,
+    "right10": 9,
+    "p5": 1.0,
+    "p10": 0.9,
+    "first": true,
+    "empty": false,
+    "found": 0.9,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 9,
+    "p5": 1.0,
+    "p10": 0.9,
+    "first": true,
+    "empty": false,
+    "found": 0.9,
+    "well": true
+   }
+  },
+  {
+   "id": "F18",
+   "type": "Specific word",
+   "question": "poultry farming schemes",
+   "before": {
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "F19",
+   "type": "Specific word",
+   "question": "help to build a toilet",
+   "before": {
+    "shown": 2,
+    "right10": 1,
+    "p5": 0.5,
+    "p10": 0.5,
+    "first": false,
+    "empty": false,
+    "found": 0.2,
+    "well": false
+   },
+   "now": {
+    "shown": 5,
+    "right10": 3,
+    "p5": 0.6,
+    "p10": 0.6,
+    "first": true,
+    "empty": false,
+    "found": 0.6,
+    "well": true
+   }
+  },
+  {
+   "id": "F20",
+   "type": "Specific word",
+   "question": "schemes for potters",
+   "before": {
+    "shown": 1,
+    "right10": 1,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.1,
+    "well": true
+   },
+   "now": {
+    "shown": 3,
+    "right10": 3,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.3,
+    "well": true
+   }
+  },
+  {
+   "id": "F21",
+   "type": "Specific word",
+   "question": "electric rickshaw schemes",
+   "before": {
+    "shown": 1,
+    "right10": 1,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.14285714285714285,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 5,
+    "p5": 0.6,
+    "p10": 0.5,
+    "first": true,
+    "empty": false,
+    "found": 0.7142857142857143,
+    "well": true
+   }
+  },
+  {
+   "id": "F22",
+   "type": "Specific word",
+   "question": "schemes for lawyers",
+   "before": {
+    "shown": 1,
+    "right10": 1,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.125,
+    "well": true
+   },
+   "now": {
+    "shown": 6,
+    "right10": 6,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.75,
+    "well": true
+   }
+  },
+  {
+   "id": "F33",
+   "type": "Everyday wording",
+   "question": "I am pregnant and have no money for the hospital",
+   "before": {
+    "shown": 10,
+    "right10": 5,
+    "p5": 0.6,
+    "p10": 0.5,
+    "first": false,
+    "empty": false,
+    "found": 0.5,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 6,
+    "p5": 0.8,
+    "p10": 0.6,
+    "first": true,
+    "empty": false,
+    "found": 0.6,
+    "well": true
+   }
+  },
+  {
+   "id": "F34",
+   "type": "Everyday wording",
+   "question": "my son is blind and needs help with school",
+   "before": {
+    "shown": 1,
+    "right10": 1,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.1,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 6,
+    "p5": 0.6,
+    "p10": 0.6,
+    "first": true,
+    "empty": false,
+    "found": 0.6,
+    "well": true
+   }
+  },
+  {
+   "id": "F35",
+   "type": "Everyday wording",
+   "question": "our house was damaged in a flood",
+   "before": {
+    "shown": 4,
+    "right10": 0,
+    "p5": 0.0,
+    "p10": 0.0,
+    "first": false,
+    "empty": false,
+    "found": 0.0,
+    "well": false
+   },
+   "now": {
+    "shown": 6,
+    "right10": 2,
+    "p5": 0.4,
+    "p10": 0.3333333333333333,
+    "first": false,
+    "empty": false,
+    "found": 0.4,
+    "well": false
+   }
+  },
+  {
+   "id": "F36",
+   "type": "Everyday wording",
+   "question": "I want to learn tailoring",
+   "before": {
+    "shown": 3,
+    "right10": 3,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.6,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 4,
+    "p5": 0.8,
+    "p10": 0.4,
+    "first": true,
+    "empty": false,
+    "found": 0.8,
+    "well": true
+   }
+  },
+  {
+   "id": "F37",
+   "type": "Everyday wording",
+   "question": "I am a single mother with two children",
+   "before": {
+    "shown": 10,
+    "right10": 5,
+    "p5": 0.6,
+    "p10": 0.5,
+    "first": false,
+    "empty": false,
+    "found": 0.5555555555555556,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 5,
+    "p5": 0.8,
+    "p10": 0.5,
+    "first": true,
+    "empty": false,
+    "found": 0.5555555555555556,
+    "well": true
+   }
+  },
+  {
+   "id": "F38",
+   "type": "Everyday wording",
+   "question": "I need money to buy a cow",
+   "before": {
+    "shown": 10,
+    "right10": 2,
+    "p5": 0.0,
+    "p10": 0.2,
+    "first": false,
+    "empty": false,
+    "found": 0.4,
+    "well": false
+   },
+   "now": {
+    "shown": 10,
+    "right10": 4,
+    "p5": 0.4,
+    "p10": 0.4,
+    "first": false,
+    "empty": false,
+    "found": 0.8,
+    "well": false
+   }
+  },
+  {
+   "id": "F44",
+   "type": "Follow-up question",
+   "question": "and in Punjab?",
+   "before": {
+    "shown": 7,
+    "right10": 7,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.7777777777777778,
+    "well": true
+   },
+   "now": {
+    "shown": 7,
+    "right10": 7,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 0.7777777777777778,
+    "well": true
+   }
+  },
+  {
+   "id": "F45",
+   "type": "Follow-up question",
+   "question": "only for girls",
+   "before": {
+    "shown": 3,
+    "right10": 3,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "now": {
+    "shown": 3,
+    "right10": 3,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "F46",
+   "type": "Am I eligible",
+   "question": "I am a 24 year old man in Bihar, SC, unemployed, family income 90000 a year. Which schemes am I eligible for?",
+   "before": {
+    "shown": 10,
+    "right10": 4,
+    "p5": 0.6,
+    "p10": 0.4,
+    "first": true,
+    "empty": false,
+    "found": 0.6666666666666666,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 4,
+    "p5": 0.6,
+    "p10": 0.4,
+    "first": true,
+    "empty": false,
+    "found": 0.6666666666666666,
+    "well": true
+   }
+  },
+  {
+   "id": "F47",
+   "type": "Am I eligible",
+   "question": "I am a 62 year old woman in Kerala, General category, widow, family income 70000 a year. Which schemes am I eligible for?",
+   "before": {
+    "shown": 10,
+    "right10": 4,
+    "p5": 0.6,
+    "p10": 0.4,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 4,
+    "p5": 0.6,
+    "p10": 0.4,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "F48",
+   "type": "Am I eligible",
+   "question": "I am a 38 year old farmer in Gujarat, male, OBC, family income 180000 a year. Which schemes am I eligible for?",
+   "before": {
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 10,
+    "p5": 1.0,
+    "p10": 1.0,
+    "first": true,
+    "empty": false,
+    "found": 1.0,
+    "well": true
+   }
+  },
+  {
+   "id": "F49",
+   "type": "Am I eligible",
+   "question": "I am a 28 year old pregnant woman in Odisha, ST, family income 50000 a year, below poverty line. Which schemes am I eligible for?",
+   "before": {
+    "shown": 10,
+    "right10": 7,
+    "p5": 0.8,
+    "p10": 0.7,
+    "first": true,
+    "empty": false,
+    "found": 0.875,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 7,
+    "p5": 0.8,
+    "p10": 0.7,
+    "first": true,
+    "empty": false,
+    "found": 0.875,
+    "well": true
+   }
+  },
+  {
+   "id": "F50",
+   "type": "Am I eligible",
+   "question": "I am a 19 year old disabled student in Uttar Pradesh, female, General category, family income 200000 a year. Which schemes am I eligible for?",
+   "before": {
+    "shown": 10,
+    "right10": 6,
+    "p5": 0.6,
+    "p10": 0.6,
+    "first": true,
+    "empty": false,
+    "found": 0.75,
+    "well": true
+   },
+   "now": {
+    "shown": 10,
+    "right10": 6,
+    "p5": 0.6,
+    "p10": 0.6,
+    "first": true,
+    "empty": false,
+    "found": 0.75,
+    "well": true
+   }
+  }
+ ]
+}

@@ -3,8 +3,11 @@ from flask import Flask, request, jsonify
 from flask_cors import CORS
 from chatbot import TranslationError, handle_input, speak_text
 from neo4j.exceptions import AuthError, ServiceUnavailable
+from waitress import serve
 import llm
-from assistant import answer_question
+import meaning
+from assistant import answer_question, warm_searches
+from eligibility import BadAnswer, find_matches, options
 from graph_query import get_vocabulary
 import threading
 import time
@@ -27,8 +30,17 @@ def _load_vocabulary(retries=5, delay_seconds=2):
             time.sleep(delay_seconds)
 
 
+def _warm_searches():
+    meaning.warm_up()
+    try:
+        warm_searches()
+    except Exception as e:  # Only a head start: questions still work without it.
+        print("Could not warm up searches:", e)
+
+
 _load_vocabulary()
 llm.warm_up()
+threading.Thread(target=_warm_searches, daemon=True).start()
 
 
 def clean_history(raw):
@@ -72,9 +84,8 @@ def ask():
         print("Translated Question:", translated_q)
 
         history = clean_history(data.get("history"))
+        llm.warm_up()  # Many questions don't need the model, but keep it loaded for the next one that does.
         try:
-            if not llm.warm_up(wait_seconds=5):
-                raise llm.LLMUnavailable("model is still loading or not installed")
             result = answer_question(translated_q, history)
             mode = "llm"
         except llm.LLMUnavailable as e:
@@ -106,7 +117,28 @@ def ask():
         return jsonify({"error": "Something went wrong answering that. Please try rephrasing it."}), 500
 
 
+@app.route("/eligibility", methods=["GET", "POST"])
+def eligibility():
+    """GET returns the choices for each question. POST takes the answers and returns the matching schemes."""
+    try:
+        if request.method == "GET":
+            return jsonify(options())
+        return jsonify(find_matches(request.get_json(silent=True)))
+    except BadAnswer as e:
+        return jsonify({"error": str(e)}), 400
+    except (ServiceUnavailable, AuthError) as e:
+        print("Neo4j error:", e)
+        return jsonify({"error": "Can't reach the scheme database. Check that Neo4j is running."}), 503
+    except Exception:
+        app.logger.exception("Failed to check eligibility")
+        return jsonify({"error": "Something went wrong checking the schemes. Please try again."}), 500
+
+
 if __name__ == "__main__":
-    debug_mode = os.environ.get("FLASK_DEBUG", "true").lower() == "true"
     port = int(os.environ.get("PORT", 5000))
-    app.run(host="0.0.0.0", port=port, debug=debug_mode)
+    if os.environ.get("FLASK_DEBUG", "false").lower() == "true":
+        app.run(host="0.0.0.0", port=port, debug=True)
+    else:
+        # Flask's own server sometimes cuts off large replies.
+        print(f"Scheme Assistant is running on http://localhost:{port}", flush=True)
+        serve(app, host="0.0.0.0", port=port, threads=8)

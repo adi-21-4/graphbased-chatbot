@@ -7,7 +7,7 @@ CC BY 4.0, collected from myscheme.gov.in in July 2026. It is downloaded on firs
 https://huggingface.co/datasets/smartduketech/indian-government-schemes-2025
 
 Scheme text is copied, not rewritten. corrections.json holds facts checked by hand against official
-sites, and replaces the source's text. Schemes missing something essential are left out and listed.
+sites, and replaces the source's text. rules.py reads who can apply from the eligibility text. Schemes missing something essential are left out and listed.
 """
 import html
 import json
@@ -19,6 +19,8 @@ from pathlib import Path
 import pandas as pd
 import requests
 import truststore
+
+from rules import read_rules
 
 HERE = Path(__file__).parent
 SOURCE_FILE = HERE / "data" / "smartduke" / "Schemes.csv"
@@ -88,6 +90,11 @@ CATEGORY_TAGS = {
 }
 
 
+# Many crop and livestock schemes only name farmers in the eligibility text. A producer company isn't a farmer.
+NAMES_FARMERS = re.compile(r"(?<!fish )\b(?:farmers?(?!['’]? (?:producer|club|interest|organi))|cultivators?|growers?|agriculturists?|"
+                           r"livestock (?:rearers?|owners?|breeders?)|cattle (?:rearers?|owners?|breeders?))\b", re.I)
+
+
 # ---------- Text ----------
 
 def clean(text):
@@ -147,7 +154,7 @@ def organisation(name):
     return " ".join(name.split()).strip(" ,.")
 
 
-def assign_tags(name, brief, categories, criteria):
+def assign_tags(name, brief, categories, criteria, eligibility=""):
     text = f"{name} ; {OFFICE.sub(' ', brief)}"
     tags = [tag for tag, pattern in TAG_PATTERNS.items() if pattern.search(text)]
     if criteria.get("gender") == "female":
@@ -160,6 +167,8 @@ def assign_tags(name, brief, categories, criteria):
         tags.append("Poor")
     for category in categories:
         tags += [tag for word, tag in CATEGORY_TAGS.items() if word in category.lower()]
+    if "Agriculture" in tags and "Fisherman" not in tags and NAMES_FARMERS.search(eligibility):
+        tags.append("Farmer")
     return list(dict.fromkeys(tags))
 
 
@@ -213,7 +222,7 @@ def convert(row):
         "department": department or government,
         "beneficiaries": [clean(b) for b in value(row, "beneficiary_type").split(", ") if b] or ["Unknown"],
         "categories": categories,
-        "tags": assign_tags(name, brief, categories, criteria),
+        "tags": assign_tags(name, brief, categories, criteria, value(row, "eligibility_text")),
         "objective": brief,
         "benefits": to_text(value(row, "benefits")),
         "eligibility": to_text(value(row, "eligibility_text")),
@@ -261,6 +270,7 @@ def build(rows, corrections):
             continue
         seen[same_content(scheme)] = scheme["id"]
         scheme.update(corrections.get(scheme["id"], {}))
+        scheme["rules"] = read_rules(scheme)
         schemes.append(scheme)
     if unknown := corrections.keys() - {s["id"] for s in schemes}:
         sys.exit(f"corrections.json names schemes that don't exist: {sorted(unknown)}")

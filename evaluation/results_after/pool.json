@@ -1,0 +1,4568 @@
+{
+ "items": [
+  {
+   "question_id": "F44",
+   "ask": "schemes for disabled people in Punjab",
+   "name": "Cycle Scheme for the Children of Construction Workers (P.B.O.C.W.W.B)",
+   "n": 0
+  },
+  {
+   "question_id": "F47",
+   "ask": "I am a 62 year old woman in Kerala, General category, widow, family income 70000 a year. Which schemes am I eligible for?",
+   "name": "ICAR Emeritus Scientist Scheme",
+   "n": 1
+  },
+  {
+   "question_id": "F36",
+   "ask": "I want to learn tailoring",
+   "name": "Short Term Professional Training Courses",
+   "n": 2
+  },
+  {
+   "question_id": "F50",
+   "ask": "I am a 19 year old disabled student in Uttar Pradesh, female, General category, family income 200000 a year. Which schemes am I eligible for?",
+   "name": "Pragati Scholarship Scheme For Girl Students (Technical Degree)",
+   "n": 3
+  },
+  {
+   "question_id": "F45",
+   "ask": "schemes for girl students in Assam",
+   "name": "Mukhya Mantrir Nijut Moina Aasoni",
+   "n": 4
+  },
+  {
+   "question_id": "99",
+   "ask": "I am a 35 year old widow in Karnataka, ST, family income 60000 a year. Which schemes am I eligible for?",
+   "name": "Incentive For The Intra Caste Marriage within Scheduled Tribe Community",
+   "repeat": 356,
+   "n": 5
+  },
+  {
+   "question_id": "70",
+   "ask": "I want to study but my parents can't afford college",
+   "name": "Scholarship for Self Finance Colleges Students of NT/DNT",
+   "n": 6
+  },
+  {
+   "question_id": "85",
+   "ask": "hearing aid assistance",
+   "name": "Scheme Of Assistance To Persons With Disabilities For Purchase/Fitting Of Aids And Appliances",
+   "repeat": 628,
+   "n": 7
+  },
+  {
+   "question_id": "F4",
+   "ask": "schemes for disabled people in Bihar",
+   "name": "Old Age Home (Sahara)",
+   "n": 8
+  },
+  {
+   "question_id": "F10",
+   "ask": "schemes for women in Jaipur",
+   "name": "Scholarship for Children of Ex-Servicemen for Vocational and Technical Education",
+   "n": 9
+  },
+  {
+   "question_id": "F5",
+   "ask": "loan schemes for SC people in Gujarat",
+   "name": "Bankable Scheme",
+   "n": 10
+  },
+  {
+   "question_id": "F8",
+   "ask": "health schemes for children in Odisha",
+   "name": "Biju Swasthya Kalyan Yojana",
+   "n": 11
+  },
+  {
+   "question_id": "F16",
+   "ask": "schemes for sanitation workers",
+   "name": "Pashu Palan Yojana (GSKVN)",
+   "n": 12
+  },
+  {
+   "question_id": "8",
+   "ask": "schemes for pregnant women in Madhya Pradesh",
+   "name": "Janani Shishu Suraksha Karyakram Madhya Pradesh",
+   "repeat": 28,
+   "n": 13
+  },
+  {
+   "question_id": "F36",
+   "ask": "I want to learn tailoring",
+   "name": "Mahila Kamgar Kaushal Unnayan Evan Theka Shramik, Hamaal Tatha Ghareloo Mahila Kamgaar Parivar Sashaktikaran Yojana",
+   "n": 14
+  },
+  {
+   "question_id": "F8",
+   "ask": "health schemes for children in Odisha",
+   "name": "Niramaya Scheme",
+   "n": 15
+  },
+  {
+   "question_id": "F5",
+   "ask": "loan schemes for SC people in Gujarat",
+   "name": "Microcredit Finance Scheme- Self Help Groups (DAADC)",
+   "n": 16
+  },
+  {
+   "question_id": "F47",
+   "ask": "I am a 62 year old woman in Kerala, General category, widow, family income 70000 a year. Which schemes am I eligible for?",
+   "name": "Women Scientist Scheme-B",
+   "n": 17
+  },
+  {
+   "question_id": "F20",
+   "ask": "schemes for potters",
+   "name": "\"Grant To Handicrafts Societies\" Component of the \"Development of Handicrafts\" Scheme",
+   "n": 18
+  },
+  {
+   "question_id": "F22",
+   "ask": "schemes for lawyers",
+   "name": "Legal Aid To Scheduled Castes And Vimukat Jatis Scheme",
+   "n": 19
+  },
+  {
+   "question_id": "18",
+   "ask": "marriage schemes in Andhra Pradesh",
+   "name": "Bharati Scheme for Education - 1st Class to 5th Class",
+   "repeat": 1320,
+   "n": 20
+  },
+  {
+   "question_id": "F17",
+   "ask": "laptop for students",
+   "name": "Laptop-e Scheme",
+   "n": 21
+  },
+  {
+   "question_id": "F19",
+   "ask": "help to build a toilet",
+   "name": "Swachh Bharat Mission – Grameen PHASE I",
+   "n": 22
+  },
+  {
+   "question_id": "12",
+   "ask": "housing schemes in Chhattisgarh",
+   "name": "Deen Dayal Disabled Rehabilitation Scheme",
+   "n": 23
+  },
+  {
+   "question_id": "F18",
+   "ask": "poultry farming schemes",
+   "name": "Animal Husbandry: Assistance to Small and Marginal Farmers",
+   "n": 24
+  },
+  {
+   "question_id": "F37",
+   "ask": "I am a single mother with two children",
+   "name": "Educational Allowances to the Children of Widows",
+   "n": 25
+  },
+  {
+   "question_id": "F46",
+   "ask": "I am a 24 year old man in Bihar, SC, unemployed, family income 90000 a year. Which schemes am I eligible for?",
+   "name": "Credit Enhancement Guarantee Scheme For The Scheduled Castes",
+   "n": 26
+  },
+  {
+   "question_id": "25",
+   "ask": "schemes for transgender people in Kerala",
+   "name": "SMILE - Comprehensive Rehabilitation For Welfare Of Transgender Persons – Skill Development And Training",
+   "repeat": 1048,
+   "n": 27
+  },
+  {
+   "question_id": "F38",
+   "ask": "I need money to buy a cow",
+   "name": "Acharya Vidyasagar Gau Samvardhan Yojana",
+   "n": 28
+  },
+  {
+   "question_id": "F33",
+   "ask": "I am pregnant and have no money for the hospital",
+   "name": "Khushiyon Ki Sawari Sewa - Uttarakhand",
+   "n": 29
+  },
+  {
+   "question_id": "F37",
+   "ask": "I am a single mother with two children",
+   "name": "Tripura Scheme For Incentive To Girl Child",
+   "n": 30
+  },
+  {
+   "question_id": "F36",
+   "ask": "I want to learn tailoring",
+   "name": "Goa (Technical/ Vocational Training To Sex Workers And Sexually Abused Women) Scheme, 2013 (PRABHAT)",
+   "n": 31
+  },
+  {
+   "question_id": "F46",
+   "ask": "I am a 24 year old man in Bihar, SC, unemployed, family income 90000 a year. Which schemes am I eligible for?",
+   "name": "Mukhyamantri Gramin Awas Yojana",
+   "n": 32
+  },
+  {
+   "question_id": "F5",
+   "ask": "loan schemes for SC people in Gujarat",
+   "name": "Assistance for Power Driven Chaff Cutter scheme",
+   "n": 33
+  },
+  {
+   "question_id": "F46",
+   "ask": "I am a 24 year old man in Bihar, SC, unemployed, family income 90000 a year. Which schemes am I eligible for?",
+   "name": "Coir Udyami Yojana",
+   "n": 34
+  },
+  {
+   "question_id": "26",
+   "ask": "schemes for SC students in Maharashtra",
+   "name": "Maintenance Allowance To Backward Class Students Under Training In Sainik Schools",
+   "repeat": 351,
+   "n": 35
+  },
+  {
+   "question_id": "F44",
+   "ask": "schemes for disabled people in Punjab",
+   "name": "Ex-gratia Scheme: Disability Compensation (P.B.O.C.W.W.B)",
+   "n": 36
+  },
+  {
+   "question_id": "F34",
+   "ask": "my son is blind and needs help with school",
+   "name": "Scholarship For Differently Abled Students",
+   "n": 37
+  },
+  {
+   "question_id": "F37",
+   "ask": "I am a single mother with two children",
+   "name": "Additional Pension to Widow of Ex-Serviceman having Children",
+   "n": 38
+  },
+  {
+   "question_id": "F49",
+   "ask": "I am a 28 year old pregnant woman in Odisha, ST, family income 50000 a year, below poverty line. Which schemes am I eligible for?",
+   "name": "Mamata Scheme",
+   "n": 39
+  },
+  {
+   "question_id": "F16",
+   "ask": "schemes for sanitation workers",
+   "name": "Safai Karmakaar Putr/Putri Cycle sahayata yojana",
+   "n": 40
+  },
+  {
+   "question_id": "F48",
+   "ask": "I am a 38 year old farmer in Gujarat, male, OBC, family income 180000 a year. Which schemes am I eligible for?",
+   "name": "National Mission For Sustainable Agriculture-Parmparagat Krishi Vikas Yojana (NMSA-PKVY)",
+   "n": 41
+  },
+  {
+   "question_id": "F33",
+   "ask": "I am pregnant and have no money for the hospital",
+   "name": "Eja-Boi Shagun Yojana",
+   "n": 42
+  },
+  {
+   "question_id": "F18",
+   "ask": "poultry farming schemes",
+   "name": "Subsidy Scheme on Establishment of 25 R.I.R. Bird’s unit 40 R.I.R. Bird’s Unit and Stipend for Poultry Farming Training",
+   "n": 43
+  },
+  {
+   "question_id": "F35",
+   "ask": "our house was damaged in a flood",
+   "name": "Abua Awas Yojana",
+   "n": 44
+  },
+  {
+   "question_id": "70",
+   "ask": "I want to study but my parents can't afford college",
+   "name": "Shahidvir Kinariwaala Student Security Group Insurance Scheme",
+   "n": 45
+  },
+  {
+   "question_id": "F21",
+   "ask": "electric rickshaw schemes",
+   "name": "Passenger Auto Rickshaw Loan Scheme (DAADC)",
+   "n": 46
+  },
+  {
+   "question_id": "F20",
+   "ask": "schemes for potters",
+   "name": "\"Grant to Coir Cluster/Societies/Agency\" Component of the \"Development of Coir\" Scheme",
+   "n": 47
+  },
+  {
+   "question_id": "98",
+   "ask": "I am a 45 year old farmer in Madhya Pradesh, male, General category, family income 200000 a year. Which schemes am I eligible for?",
+   "name": "Scheme for Promotion of Protected Cultivation of Commercial Horticultural Crops",
+   "n": 48
+  },
+  {
+   "question_id": "F20",
+   "ask": "schemes for potters",
+   "name": "\"Advanced Training in Handicrafts\" Component of the \"Development of Handicrafts\" Scheme",
+   "n": 49
+  },
+  {
+   "question_id": "F37",
+   "ask": "I am a single mother with two children",
+   "name": "Mother Teresa Asahay Matri Sambal Yojana",
+   "n": 50
+  },
+  {
+   "question_id": "F14",
+   "ask": "schemes for street vendors",
+   "name": "Chief Minister's COVID-19 Affected Livelihood Support Scheme",
+   "n": 51
+  },
+  {
+   "question_id": "F6",
+   "ask": "schemes for fishermen in Goa",
+   "name": "Financial Assistance to Take up Value Addition to Seafood",
+   "n": 52
+  },
+  {
+   "question_id": "71",
+   "ask": "my father is 70 and has no pension",
+   "name": "Major Dhyan Chand Khel Ratna Award",
+   "repeat": 1557,
+   "n": 53
+  },
+  {
+   "question_id": "F18",
+   "ask": "poultry farming schemes",
+   "name": "Establishment of Entrepreneur for Breed Development in Small Ruminant Sector (Sheep and Goat Farming)",
+   "n": 54
+  },
+  {
+   "question_id": "F36",
+   "ask": "I want to learn tailoring",
+   "name": "One Time Cash Incentive towards Completing ITI, Typewriting, Accountancy, Bookkeeping, Tailoring, Computer Training (Sainik Welfare)",
+   "n": 55
+  },
+  {
+   "question_id": "31",
+   "ask": "schemes for women in Indore",
+   "name": "Education Development Scholarship for Single Girl Child",
+   "repeat": 539,
+   "n": 56
+  },
+  {
+   "question_id": "F13",
+   "ask": "tractor subsidy",
+   "name": "Distribution Of Tractor Unit Under CMSGUY",
+   "n": 57
+  },
+  {
+   "question_id": "F34",
+   "ask": "my son is blind and needs help with school",
+   "name": "Attendance Scholarship Scheme for Girl Students with Disabilities of Rural Areas",
+   "n": 58
+  },
+  {
+   "question_id": "34",
+   "ask": "schemes for students in Varanasi",
+   "name": "Atal Awasiya Vidyala Yojana",
+   "repeat": 788,
+   "n": 59
+  },
+  {
+   "question_id": "F44",
+   "ask": "schemes for disabled people in Punjab",
+   "name": "Attendance Scholarship Scheme for Girl Students with Disabilities of Rural Areas",
+   "n": 60
+  },
+  {
+   "question_id": "F13",
+   "ask": "tractor subsidy",
+   "name": "\"Protected Cultivation\" Component of \"Establishment of New Gardens (Area Expansion)\" Scheme",
+   "n": 61
+  },
+  {
+   "question_id": "F37",
+   "ask": "I am a single mother with two children",
+   "name": "RMEWF-Financial Assistance For Education Of Children & Widows Of Ex-Servicemen",
+   "n": 62
+  },
+  {
+   "question_id": "98",
+   "ask": "I am a 45 year old farmer in Madhya Pradesh, male, General category, family income 200000 a year. Which schemes am I eligible for?",
+   "name": "Kharmore Sonchidia Award Scheme",
+   "repeat": 311,
+   "n": 63
+  },
+  {
+   "question_id": "F21",
+   "ask": "electric rickshaw schemes",
+   "name": "E-Rickshaw Kalyan Yojana",
+   "n": 64
+  },
+  {
+   "question_id": "F7",
+   "ask": "schemes for minorities in Kerala",
+   "name": "Self-Employment loan scheme for Minority Widows, Divorcees / Abandoned Women",
+   "n": 65
+  },
+  {
+   "question_id": "F35",
+   "ask": "our house was damaged in a flood",
+   "name": "Antyodaya Gruha Yojana: Construction of New House",
+   "n": 66
+  },
+  {
+   "question_id": "F48",
+   "ask": "I am a 38 year old farmer in Gujarat, male, OBC, family income 180000 a year. Which schemes am I eligible for?",
+   "name": "Mukhyamantri Gyansetu Merit Scholarship Yojana",
+   "n": 67
+  },
+  {
+   "question_id": "77",
+   "ask": "schemes for widows in Kerala",
+   "name": "Snehasparsham",
+   "repeat": 173,
+   "n": 68
+  },
+  {
+   "question_id": "32",
+   "ask": "schemes for disabled people in Coimbatore",
+   "name": "Book Binder Training by Department for the Welfare of Differently Abled Persons",
+   "repeat": 1582,
+   "n": 69
+  },
+  {
+   "question_id": "70",
+   "ask": "I want to study but my parents can't afford college",
+   "name": "Transgender Utthan Kosh - College/Higher/Technical Educational Fees Refund for Transgender Students",
+   "n": 70
+  },
+  {
+   "question_id": "F3",
+   "ask": "scholarships for girls in Rajasthan",
+   "name": "Mukhyamantri Hunar Vikas Yojana- Higher Education/Technical Education",
+   "n": 71
+  },
+  {
+   "question_id": "F6",
+   "ask": "schemes for fishermen in Goa",
+   "name": "Financial Assistance To Purchase Singel Net / Small Rampon Net & Its Accessories",
+   "n": 72
+  },
+  {
+   "question_id": "F20",
+   "ask": "schemes for potters",
+   "name": "\"Exhibition\" Component of the \"Development Of Handicrafts\" Scheme",
+   "n": 73
+  },
+  {
+   "question_id": "F36",
+   "ask": "I want to learn tailoring",
+   "name": "Training Centre for Specially-Abled Persons",
+   "n": 74
+  },
+  {
+   "question_id": "F15",
+   "ask": "drip irrigation schemes",
+   "name": "Drip Irrigation Sprinkler",
+   "n": 75
+  },
+  {
+   "question_id": "F4",
+   "ask": "schemes for disabled people in Bihar",
+   "name": "Disability Pension (BBOCWWB)",
+   "n": 76
+  },
+  {
+   "question_id": "F21",
+   "ask": "electric rickshaw schemes",
+   "name": "Atal Bhujal Yojana",
+   "n": 77
+  },
+  {
+   "question_id": "F34",
+   "ask": "my son is blind and needs help with school",
+   "name": "Centrally Sponsored Scheme of Upgradation of Merit of Scheduled Caste Students",
+   "n": 78
+  },
+  {
+   "question_id": "F37",
+   "ask": "I am a single mother with two children",
+   "name": "Sathya Ammaiyar Ninaivu Government Children Homes",
+   "n": 79
+  },
+  {
+   "question_id": "F22",
+   "ask": "schemes for lawyers",
+   "name": "Nari Adalat",
+   "n": 80
+  },
+  {
+   "question_id": "F1",
+   "ask": "schemes for widows in Tamil Nadu",
+   "name": "Free Supply of Note Books to the Children of Poor Widows",
+   "n": 81
+  },
+  {
+   "question_id": "F44",
+   "ask": "schemes for disabled people in Punjab",
+   "name": "Mentally Retarded Children Benefit Scheme (P.B.O.C.W.W.B)",
+   "n": 82
+  },
+  {
+   "question_id": "F5",
+   "ask": "loan schemes for SC people in Gujarat",
+   "name": "Dr. P. G. Solanki Scheme for Loan/Assistance to Medical Post Graduate Doctors of Scheduled Caste",
+   "n": 83
+  },
+  {
+   "question_id": "74",
+   "ask": "shcemes for farmrs in Gujrat",
+   "name": "Assistance Program for Planting in Floriculture",
+   "n": 84
+  },
+  {
+   "question_id": "F34",
+   "ask": "my son is blind and needs help with school",
+   "name": "Behind the Ear Hearing Aids by Welfare of Differently Abled Persons",
+   "n": 85
+  },
+  {
+   "question_id": "34",
+   "ask": "schemes for students in Varanasi",
+   "name": "Fee Reimbursement Scheme",
+   "repeat": 605,
+   "n": 86
+  },
+  {
+   "question_id": "F1",
+   "ask": "schemes for widows in Tamil Nadu",
+   "name": "Dr. Dharmambal Ammaiyar Ninaivu Widow Remarriage Assistance Scheme-II",
+   "n": 87
+  },
+  {
+   "question_id": "F46",
+   "ask": "I am a 24 year old man in Bihar, SC, unemployed, family income 90000 a year. Which schemes am I eligible for?",
+   "name": "Khule Jalsroto Mei Pen Aadharit Matsya Paalan ki Yojana",
+   "n": 88
+  },
+  {
+   "question_id": "99",
+   "ask": "I am a 35 year old widow in Karnataka, ST, family income 60000 a year. Which schemes am I eligible for?",
+   "name": "Pradhan Mantri Garib Kalyan Anna Yojana",
+   "n": 89
+  },
+  {
+   "question_id": "37",
+   "ask": "health schemes in Hyderabad",
+   "name": "KCR Nutrition Kit",
+   "repeat": 1574,
+   "n": 90
+  },
+  {
+   "question_id": "F3",
+   "ask": "scholarships for girls in Rajasthan",
+   "name": "Schedule Tribe Pre-Metric Scholarship Class 06 To 08",
+   "n": 91
+  },
+  {
+   "question_id": "F4",
+   "ask": "schemes for disabled people in Bihar",
+   "name": "Mukhyamantri Divyangjan Sashaktikaran Chhatra Yojana",
+   "n": 92
+  },
+  {
+   "question_id": "74",
+   "ask": "shcemes for farmrs in Gujrat",
+   "name": "AGR-61 Agro Service Providers for the Purpose of Making Farming More Profitable With the Help of Farm Mechanization",
+   "n": 93
+  },
+  {
+   "question_id": "F2",
+   "ask": "schemes for farmers in Assam",
+   "name": "Exposure Visits To The Assam Legislative Assembly",
+   "n": 94
+  },
+  {
+   "question_id": "F1",
+   "ask": "schemes for widows in Tamil Nadu",
+   "name": "Destitute Widow Pension Scheme",
+   "n": 95
+  },
+  {
+   "question_id": "F19",
+   "ask": "help to build a toilet",
+   "name": "Swachh Bharat Mission – Urban 2.0",
+   "n": 96
+  },
+  {
+   "question_id": "F22",
+   "ask": "schemes for lawyers",
+   "name": "Unemployment Allowance",
+   "n": 97
+  },
+  {
+   "question_id": "F34",
+   "ask": "my son is blind and needs help with school",
+   "name": "Madhu Babu Pension Yojana",
+   "n": 98
+  },
+  {
+   "question_id": "F34",
+   "ask": "my son is blind and needs help with school",
+   "name": "Residential School For Blinds",
+   "n": 99
+  },
+  {
+   "question_id": "F16",
+   "ask": "schemes for sanitation workers",
+   "name": "Mukhya Mantri Shahri Ajeevika Guarantee Yojna",
+   "n": 100
+  },
+  {
+   "question_id": "F33",
+   "ask": "I am pregnant and have no money for the hospital",
+   "name": "Janani Suraksha Yojana (JSY)",
+   "n": 101
+  },
+  {
+   "question_id": "F46",
+   "ask": "I am a 24 year old man in Bihar, SC, unemployed, family income 90000 a year. Which schemes am I eligible for?",
+   "name": "Aam Aadmi Bima Yojana",
+   "n": 102
+  },
+  {
+   "question_id": "F34",
+   "ask": "my son is blind and needs help with school",
+   "name": "Financial Assistance To Visually Challenged Teachers",
+   "n": 103
+  },
+  {
+   "question_id": "F21",
+   "ask": "electric rickshaw schemes",
+   "name": "Self-Employment Scheme: Vahan Loan Sahay Yojana",
+   "n": 104
+  },
+  {
+   "question_id": "F21",
+   "ask": "electric rickshaw schemes",
+   "name": "Mukhyamantri Asangathit Mazdoor Yojana",
+   "n": 105
+  },
+  {
+   "question_id": "F21",
+   "ask": "electric rickshaw schemes",
+   "name": "Amma Two Wheeler Scheme for Working Women",
+   "n": 106
+  },
+  {
+   "question_id": "F20",
+   "ask": "schemes for potters",
+   "name": "\"Advance/High Skill Training in Coir\" Component of the \"Development of Coir\" Scheme",
+   "n": 107
+  },
+  {
+   "question_id": "29",
+   "ask": "schemes for farmers in Nashik",
+   "name": "Nanaji Deshmukh Krishi Sanjivani Prakalp",
+   "n": 108
+  },
+  {
+   "question_id": "F6",
+   "ask": "schemes for fishermen in Goa",
+   "name": "Financial Assistance for Construction/ Purchase of Wooden/ FRP Fishing Vessel (Canoe) for Fishermen",
+   "n": 109
+  },
+  {
+   "question_id": "F22",
+   "ask": "schemes for lawyers",
+   "name": "Uttarakhand Compensation Scheme for Women Victims/Survivors of Sexual Offences and Other Crimes, 2020",
+   "n": 110
+  },
+  {
+   "question_id": "F15",
+   "ask": "drip irrigation schemes",
+   "name": "Pradhan Mantri Krishi Sinchayee Yojana: Per Drop More Crop",
+   "n": 111
+  },
+  {
+   "question_id": "24",
+   "ask": "insurance schemes for workers in Puducherry",
+   "name": "\"Annual Insurance Premium for Boat Owners\" under \"Financial Assistance for Availing Subsidy Components for the Development of Marine Fisheries\"",
+   "repeat": 735,
+   "n": 112
+  },
+  {
+   "question_id": "F48",
+   "ask": "I am a 38 year old farmer in Gujarat, male, OBC, family income 180000 a year. Which schemes am I eligible for?",
+   "name": "Assistance Program for Planting in Floriculture",
+   "n": 113
+  },
+  {
+   "question_id": "F16",
+   "ask": "schemes for sanitation workers",
+   "name": "Safai Karmakaar Kaushal Unnayan Yojana",
+   "n": 114
+  },
+  {
+   "question_id": "28",
+   "ask": "central schemes for entrepreneurs",
+   "name": "Biotechnology Ignition Grant Scheme",
+   "n": 115
+  },
+  {
+   "question_id": "18",
+   "ask": "marriage schemes in Andhra Pradesh",
+   "name": "Gayathri Scheme for Academic Excellence",
+   "repeat": 583,
+   "n": 116
+  },
+  {
+   "question_id": "89",
+   "ask": "schemes for journalists",
+   "name": "Scheme for Pension Benefits to the Journalists/Photojournalists",
+   "n": 117
+  },
+  {
+   "question_id": "F38",
+   "ask": "I need money to buy a cow",
+   "name": "Establishment Of Small Scale Dairy Unit (SSDU)",
+   "n": 118
+  },
+  {
+   "question_id": "F35",
+   "ask": "our house was damaged in a flood",
+   "name": "Adi Dravidar and Tribal Welfare Department-Hostels: Special Guides",
+   "n": 119
+  },
+  {
+   "question_id": "F34",
+   "ask": "my son is blind and needs help with school",
+   "name": "Assistance to Law Graduates",
+   "n": 120
+  },
+  {
+   "question_id": "F21",
+   "ask": "electric rickshaw schemes",
+   "name": "Vehicle Loan Scheme (GTKVN)",
+   "n": 121
+  },
+  {
+   "question_id": "F34",
+   "ask": "my son is blind and needs help with school",
+   "name": "Shri Vajpayee Bankable Yojana",
+   "n": 122
+  },
+  {
+   "question_id": "F44",
+   "ask": "schemes for disabled people in Punjab",
+   "name": "Bank Tie-Up Scheme",
+   "n": 123
+  },
+  {
+   "question_id": "F49",
+   "ask": "I am a 28 year old pregnant woman in Odisha, ST, family income 50000 a year, below poverty line. Which schemes am I eligible for?",
+   "name": "Janani Shishu Suraksha Karyakram",
+   "n": 124
+  },
+  {
+   "question_id": "F33",
+   "ask": "I am pregnant and have no money for the hospital",
+   "name": "Madhya Pradesh Janani Suraksha Yojana",
+   "n": 125
+  },
+  {
+   "question_id": "F38",
+   "ask": "I need money to buy a cow",
+   "name": "Primary Cooperative Agriculture and Rural Development Bank: For Poultry Development",
+   "n": 126
+  },
+  {
+   "question_id": "F2",
+   "ask": "schemes for farmers in Assam",
+   "name": "National Food Security Mission NFSM",
+   "n": 127
+  },
+  {
+   "question_id": "F48",
+   "ask": "I am a 38 year old farmer in Gujarat, male, OBC, family income 180000 a year. Which schemes am I eligible for?",
+   "name": "Small Business (GBCDC)",
+   "n": 128
+  },
+  {
+   "question_id": "98",
+   "ask": "I am a 45 year old farmer in Madhya Pradesh, male, General category, family income 200000 a year. Which schemes am I eligible for?",
+   "name": "Special Scheme for Increasing the Storage Capacity of Perishable Products",
+   "n": 129
+  },
+  {
+   "question_id": "F13",
+   "ask": "tractor subsidy",
+   "name": "Chief Minister Housing Assistance Programme",
+   "n": 130
+  },
+  {
+   "question_id": "F47",
+   "ask": "I am a 62 year old woman in Kerala, General category, widow, family income 70000 a year. Which schemes am I eligible for?",
+   "name": "Imbichi Bawa Housing Renovation Scheme",
+   "n": 131
+  },
+  {
+   "question_id": "97",
+   "ask": "I am a 20 year old SC woman in Tamil Nadu, student, family income 150000 a year. Which schemes am I eligible for?",
+   "name": "National Scheme Of Incentive To Girls For Secondary Education",
+   "n": 132
+  },
+  {
+   "question_id": "F35",
+   "ask": "our house was damaged in a flood",
+   "name": "Biju Pucca Ghar Yojana",
+   "n": 133
+  },
+  {
+   "question_id": "F9",
+   "ask": "schemes for students in Pune",
+   "name": "Centrally Sponsored Scheme of Upgradation of Merit of Scheduled Caste Students",
+   "n": 134
+  },
+  {
+   "question_id": "F37",
+   "ask": "I am a single mother with two children",
+   "name": "Additional Pension to Widow of Ex-Serviceman having No Child",
+   "n": 135
+  },
+  {
+   "question_id": "7",
+   "ask": "scholarships for ST students in Jharkhand",
+   "name": "Sports Scholarship Jharkhand",
+   "repeat": 1586,
+   "n": 136
+  },
+  {
+   "question_id": "F18",
+   "ask": "poultry farming schemes",
+   "name": "National Livestock Mission: Establishment of Entrepreneurship for Breed Development of Rural Poultry",
+   "n": 137
+  },
+  {
+   "question_id": "F49",
+   "ask": "I am a 28 year old pregnant woman in Odisha, ST, family income 50000 a year, below poverty line. Which schemes am I eligible for?",
+   "name": "NSAP - Indira Gandhi National Old Age Pension Scheme",
+   "n": 138
+  },
+  {
+   "question_id": "F21",
+   "ask": "electric rickshaw schemes",
+   "name": "\"Infrastructure Development Subsidy (For IT/ITES)\" under \"Motivation of Entrepreneurs to Start Industries and Fiscal Assistance to Capital Intensive Industries\"",
+   "n": 139
+  },
+  {
+   "question_id": "F21",
+   "ask": "electric rickshaw schemes",
+   "name": "Pradhan Mantri Matsya Sampada Yojana: Three Wheeler with Ice Box Including E-rickshaws for Fish Vending - Haryana",
+   "n": 140
+  },
+  {
+   "question_id": "F33",
+   "ask": "I am pregnant and have no money for the hospital",
+   "name": "Mamta Taruni Abhiyan",
+   "n": 141
+  },
+  {
+   "question_id": "F9",
+   "ask": "schemes for students in Pune",
+   "name": "Aam Aadmi Bima Yojana (Maharashtra)",
+   "n": 142
+  },
+  {
+   "question_id": "F48",
+   "ask": "I am a 38 year old farmer in Gujarat, male, OBC, family income 180000 a year. Which schemes am I eligible for?",
+   "name": "Full Medical Checkup Assistance Scheme- Gujarat Labour Welfare Board",
+   "n": 143
+  },
+  {
+   "question_id": "38",
+   "ask": "schemes for widows in Bhubaneswar",
+   "name": "Rehabilitation of Cured Leprosy Persons: Marriage Incentives & Support",
+   "repeat": 1656,
+   "n": 144
+  },
+  {
+   "question_id": "F14",
+   "ask": "schemes for street vendors",
+   "name": "\"Employment Incentive\" under \"Motivation of Entrepreneurs to Start Industries and Fiscal Assistance to Industries - Various Incentives\"",
+   "n": 145
+  },
+  {
+   "question_id": "F8",
+   "ask": "health schemes for children in Odisha",
+   "name": "Mukhyamantri Sampoorna Pushti Yojana: Nutrition for Severely Underweight and Moderately Acute Malnourished Children (6 months - 3 years)",
+   "n": 146
+  },
+  {
+   "question_id": "F6",
+   "ask": "schemes for fishermen in Goa",
+   "name": "Financial Assistance for Purchase of Barrier Net and its Accessories",
+   "n": 147
+  },
+  {
+   "question_id": "F17",
+   "ask": "laptop for students",
+   "name": "Mukhya Mantri Shramyogi Prathibhavan Vidyarthi Yojana (HBOCWWB)",
+   "n": 148
+  },
+  {
+   "question_id": "F10",
+   "ask": "schemes for women in Jaipur",
+   "name": "Aapki Beti Yojana",
+   "n": 149
+  },
+  {
+   "question_id": "F10",
+   "ask": "schemes for women in Jaipur",
+   "name": "Assistance for Daughter's Marriage",
+   "n": 150
+  },
+  {
+   "question_id": "F9",
+   "ask": "schemes for students in Pune",
+   "name": "Internship Policy Of Indian Council For Cultural Relations (ICCR)",
+   "n": 151
+  },
+  {
+   "question_id": "F20",
+   "ask": "schemes for potters",
+   "name": "\"Training in Handicrafts\" Component of the \"Development Of Handicrafts\" Scheme",
+   "n": 152
+  },
+  {
+   "question_id": "F16",
+   "ask": "schemes for sanitation workers",
+   "name": "Pradhan Mantri Anusuchit Jaati Abhyuday Yojana (PM-AJAY) - Adarsh Gram",
+   "n": 153
+  },
+  {
+   "question_id": "F4",
+   "ask": "schemes for disabled people in Bihar",
+   "name": "Mukhyamantri Vridhjan Pension Yojna",
+   "n": 154
+  },
+  {
+   "question_id": "67",
+   "ask": "my husband died and I have no income",
+   "name": "Nirmaan Kamgar Mrtyu Va Divyangta Sahayta Yojana",
+   "repeat": 757,
+   "n": 155
+  },
+  {
+   "question_id": "F15",
+   "ask": "drip irrigation schemes",
+   "name": "Drip Sanyantr",
+   "n": 156
+  },
+  {
+   "question_id": "F35",
+   "ask": "our house was damaged in a flood",
+   "name": "Relief During Natural Calamities Such as Cyclone, Flood or Fire (Sainik Welfare)",
+   "n": 157
+  },
+  {
+   "question_id": "F20",
+   "ask": "schemes for potters",
+   "name": "Khadi Gramodyog Vikas Yojana: Gramodyog Vikas Yojana",
+   "n": 158
+  },
+  {
+   "question_id": "F7",
+   "ask": "schemes for minorities in Kerala",
+   "name": "CA/ICWA CMA /CS Scholarship",
+   "n": 159
+  },
+  {
+   "question_id": "F4",
+   "ask": "schemes for disabled people in Bihar",
+   "name": "Mukhyamantri Divyangjan Vivah Protsahan Anudan Yojana",
+   "n": 160
+  },
+  {
+   "question_id": "97",
+   "ask": "I am a 20 year old SC woman in Tamil Nadu, student, family income 150000 a year. Which schemes am I eligible for?",
+   "name": "District Central Cooperative Banks and through its Branches: For Working Women",
+   "n": 161
+  },
+  {
+   "question_id": "F21",
+   "ask": "electric rickshaw schemes",
+   "name": "Agricultural Marketing Infrastructure",
+   "n": 162
+  },
+  {
+   "question_id": "97",
+   "ask": "I am a 20 year old SC woman in Tamil Nadu, student, family income 150000 a year. Which schemes am I eligible for?",
+   "name": "Chief Minister’s Girl Child Protection Scheme-I",
+   "repeat": 621,
+   "n": 163
+  },
+  {
+   "question_id": "F34",
+   "ask": "my son is blind and needs help with school",
+   "name": "Mukhyamantri Samajik Sahayata Prakalpa - Persons with Disabilities",
+   "n": 164
+  },
+  {
+   "question_id": "F22",
+   "ask": "schemes for lawyers",
+   "name": "Advocate Graduate Stipend Gujarat",
+   "n": 165
+  },
+  {
+   "question_id": "F46",
+   "ask": "I am a 24 year old man in Bihar, SC, unemployed, family income 90000 a year. Which schemes am I eligible for?",
+   "name": "Mukhyamantri Nischay Swayam Sahayata Bhatta Yojna",
+   "n": 166
+  },
+  {
+   "question_id": "F34",
+   "ask": "my son is blind and needs help with school",
+   "name": "Financial Assistance for the Treatment of Blind, Disabled, Deaf, Dumb, or Mentally Challenged Ex-Servicemen and their Dependents (Wife and Children)",
+   "n": 167
+  },
+  {
+   "question_id": "F38",
+   "ask": "I need money to buy a cow",
+   "name": "Shop Construction/Shop Operation Scheme For Rehabilitation Of PwDs",
+   "n": 168
+  },
+  {
+   "question_id": "F16",
+   "ask": "schemes for sanitation workers",
+   "name": "Jharkhand Mukhyamantri Shramik Yojana",
+   "n": 169
+  },
+  {
+   "question_id": "99",
+   "ask": "I am a 35 year old widow in Karnataka, ST, family income 60000 a year. Which schemes am I eligible for?",
+   "name": "Griha Lakshmi Scheme",
+   "n": 170
+  },
+  {
+   "question_id": "F9",
+   "ask": "schemes for students in Pune",
+   "name": "LIDCOM Education Loan Scheme",
+   "n": 171
+  },
+  {
+   "question_id": "F20",
+   "ask": "schemes for potters",
+   "name": "Pradhan Mantri Garib Kalyan Anna Yojana",
+   "n": 172
+  },
+  {
+   "question_id": "F8",
+   "ask": "health schemes for children in Odisha",
+   "name": "Khushi Scheme",
+   "n": 173
+  },
+  {
+   "question_id": "F46",
+   "ask": "I am a 24 year old man in Bihar, SC, unemployed, family income 90000 a year. Which schemes am I eligible for?",
+   "name": "Mahatma Gandhi National Rural Employment Guarantee Act",
+   "n": 174
+  },
+  {
+   "question_id": "F5",
+   "ask": "loan schemes for SC people in Gujarat",
+   "name": "Passenger Auto Rickshaw Loan Scheme (DAADC)",
+   "n": 175
+  },
+  {
+   "question_id": "F14",
+   "ask": "schemes for street vendors",
+   "name": "6% Interest Subsidy on Loans taken for Vehicle Purchase through Banks",
+   "n": 176
+  },
+  {
+   "question_id": "F4",
+   "ask": "schemes for disabled people in Bihar",
+   "name": "Indira Gandhi National Disability Pension Scheme- Bihar",
+   "n": 177
+  },
+  {
+   "question_id": "F38",
+   "ask": "I need money to buy a cow",
+   "name": "Gopal Incentive Scheme",
+   "n": 178
+  },
+  {
+   "question_id": "F49",
+   "ask": "I am a 28 year old pregnant woman in Odisha, ST, family income 50000 a year, below poverty line. Which schemes am I eligible for?",
+   "name": "Aam Aadmi Bima Yojana",
+   "n": 179
+  },
+  {
+   "question_id": "F6",
+   "ask": "schemes for fishermen in Goa",
+   "name": "Financial Assistance for the Purchase of Lifejackets and Lifebuoys for Fishermen",
+   "n": 180
+  },
+  {
+   "question_id": "F8",
+   "ask": "health schemes for children in Odisha",
+   "name": "Ashirbad: Scheme for Specially Cared Children",
+   "n": 181
+  },
+  {
+   "question_id": "F37",
+   "ask": "I am a single mother with two children",
+   "name": "Mukhya Mantri Vivah Shagun Yojna",
+   "n": 182
+  },
+  {
+   "question_id": "F47",
+   "ask": "I am a 62 year old woman in Kerala, General category, widow, family income 70000 a year. Which schemes am I eligible for?",
+   "name": "Snehapoorvam Scheme",
+   "n": 183
+  },
+  {
+   "question_id": "28",
+   "ask": "central schemes for entrepreneurs",
+   "name": "New Swarnima Scheme For Women",
+   "n": 184
+  },
+  {
+   "question_id": "F38",
+   "ask": "I need money to buy a cow",
+   "name": "Grant for Sex-Sorted Semen to Livestock Farmers",
+   "n": 185
+  },
+  {
+   "question_id": "F10",
+   "ask": "schemes for women in Jaipur",
+   "name": "Chief Minister Ekal Nari Samman Pension Yojana",
+   "n": 186
+  },
+  {
+   "question_id": "F21",
+   "ask": "electric rickshaw schemes",
+   "name": "Snehayanam Scheme For Mothers Of Persons With Special Needs",
+   "n": 187
+  },
+  {
+   "question_id": "F33",
+   "ask": "I am pregnant and have no money for the hospital",
+   "name": "Janani Express Yojana",
+   "n": 188
+  },
+  {
+   "question_id": "F18",
+   "ask": "poultry farming schemes",
+   "name": "Semi-Commercial Duck Farming",
+   "n": 189
+  },
+  {
+   "question_id": "F1",
+   "ask": "schemes for widows in Tamil Nadu",
+   "name": "Amma Two Wheeler Scheme for Working Women",
+   "n": 190
+  },
+  {
+   "question_id": "F3",
+   "ask": "scholarships for girls in Rajasthan",
+   "name": "Gargi Puruskar Yojana",
+   "n": 191
+  },
+  {
+   "question_id": "F2",
+   "ask": "schemes for farmers in Assam",
+   "name": "Assam Abhinandan Education Loan Subsidy Scheme",
+   "n": 192
+  },
+  {
+   "question_id": "F7",
+   "ask": "schemes for minorities in Kerala",
+   "name": "Margadeepam Scholarship",
+   "n": 193
+  },
+  {
+   "question_id": "F5",
+   "ask": "loan schemes for SC people in Gujarat",
+   "name": "Dr. P. G. Solanki Scheme for Loan/Assistance to Medical Graduate Doctors of Scheduled Caste",
+   "n": 194
+  },
+  {
+   "question_id": "F22",
+   "ask": "schemes for lawyers",
+   "name": "Assistance to Lawyers for Starting their Practice",
+   "n": 195
+  },
+  {
+   "question_id": "F13",
+   "ask": "tractor subsidy",
+   "name": "Breed Multiplication Farm Entrepreneurship",
+   "n": 196
+  },
+  {
+   "question_id": "F48",
+   "ask": "I am a 38 year old farmer in Gujarat, male, OBC, family income 180000 a year. Which schemes am I eligible for?",
+   "name": "Transportation Scheme (Gujarat Gopalak Vikas Nigam)",
+   "n": 197
+  },
+  {
+   "question_id": "F5",
+   "ask": "loan schemes for SC people in Gujarat",
+   "name": "Establishment of 1 to 20 Milch Animal Farm",
+   "n": 198
+  },
+  {
+   "question_id": "F50",
+   "ask": "I am a 19 year old disabled student in Uttar Pradesh, female, General category, family income 200000 a year. Which schemes am I eligible for?",
+   "name": "Artificial Limbs/Assistive Equipments Scheme",
+   "n": 199
+  },
+  {
+   "question_id": "22",
+   "ask": "schemes for minorities in Uttar Pradesh",
+   "name": "Virasat Loan Scheme of NMDFC",
+   "n": 200
+  },
+  {
+   "question_id": "F20",
+   "ask": "schemes for potters",
+   "name": "\"Design Development Training For Master Crafts Persons\" Component of the \"Development of Handicrafts\" Scheme",
+   "n": 201
+  },
+  {
+   "question_id": "12",
+   "ask": "housing schemes in Chhattisgarh",
+   "name": "Industrial R&D Promotion Programme: Recognition Of In-House R&D Units",
+   "n": 202
+  },
+  {
+   "question_id": "F13",
+   "ask": "tractor subsidy",
+   "name": "\"Back Ended Investment Subsidy to Paddy Growers\" component of the \"Crop Production Technology\" scheme",
+   "n": 203
+  },
+  {
+   "question_id": "F5",
+   "ask": "loan schemes for SC people in Gujarat",
+   "name": "Manav Garima Yojana",
+   "n": 204
+  },
+  {
+   "question_id": "F35",
+   "ask": "our house was damaged in a flood",
+   "name": "Compensation for Loss of Life and Property Caused by Wild Animals in and around Forest Areas: Assistance for Damage to Houses Due to Wild Elephant Attacks",
+   "n": 205
+  },
+  {
+   "question_id": "F49",
+   "ask": "I am a 28 year old pregnant woman in Odisha, ST, family income 50000 a year, below poverty line. Which schemes am I eligible for?",
+   "name": "Coffee Development Programme in North Eastern Region: Consolidation of Coffee",
+   "n": 206
+  },
+  {
+   "question_id": "F37",
+   "ask": "I am a single mother with two children",
+   "name": "Uttar Pradesh Mukhyamantri Bal Seva Yojana (Genearal)",
+   "n": 207
+  },
+  {
+   "question_id": "F34",
+   "ask": "my son is blind and needs help with school",
+   "name": "Scheme Of Assistance To Disabled Persons For Purchase/Fitting Of Aids/Appliances",
+   "n": 208
+  },
+  {
+   "question_id": "F18",
+   "ask": "poultry farming schemes",
+   "name": "Deen Dayal Upadhyaya Sahkarita Kisan Kalyan Yojana",
+   "n": 209
+  },
+  {
+   "question_id": "99",
+   "ask": "I am a 35 year old widow in Karnataka, ST, family income 60000 a year. Which schemes am I eligible for?",
+   "name": "Financial Assistance as Interest Subsidy on Home Loan",
+   "n": 210
+  },
+  {
+   "question_id": "F2",
+   "ask": "schemes for farmers in Assam",
+   "name": "Chief Minister Floriculture Mission",
+   "n": 211
+  },
+  {
+   "question_id": "F19",
+   "ask": "help to build a toilet",
+   "name": "Swachh Bharat Mission (Grameen) Phase II",
+   "n": 212
+  },
+  {
+   "question_id": "F49",
+   "ask": "I am a 28 year old pregnant woman in Odisha, ST, family income 50000 a year, below poverty line. Which schemes am I eligible for?",
+   "name": "Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom: Export Oriented Production:Large Cardamom Replanting/New planting (Ha)",
+   "n": 213
+  },
+  {
+   "question_id": "F20",
+   "ask": "schemes for potters",
+   "name": "\"Outstanding Artisan of the Year\" under “Motivation of Entrepreneurs to Start Industries and Fiscal Assistance to Industries - State Awards to Micro, Small and Medium Enterprises”",
+   "n": 214
+  },
+  {
+   "question_id": "F14",
+   "ask": "schemes for street vendors",
+   "name": "\"Training in Handicrafts\" Component of the \"Development Of Handicrafts\" Scheme",
+   "n": 215
+  },
+  {
+   "question_id": "F6",
+   "ask": "schemes for fishermen in Goa",
+   "name": "Financial Assistance to Fresh Water Aquaculture Farms",
+   "n": 216
+  },
+  {
+   "question_id": "F11",
+   "ask": "pension schemes in Lucknow",
+   "name": "Widow Pension - Uttar Pradesh",
+   "n": 217
+  },
+  {
+   "question_id": "F33",
+   "ask": "I am pregnant and have no money for the hospital",
+   "name": "Financial Assistance for Working Women Workers or Wives of Male Workers for Maternity- Haryana Labour Welfare Board",
+   "n": 218
+  },
+  {
+   "question_id": "77",
+   "ask": "schemes for widows in Kerala",
+   "name": "Snehasanthwanam",
+   "repeat": 664,
+   "n": 219
+  },
+  {
+   "question_id": "F33",
+   "ask": "I am pregnant and have no money for the hospital",
+   "name": "Maternity Assistance Scheme- Gujarat Labour Welfare Board",
+   "n": 220
+  },
+  {
+   "question_id": "F5",
+   "ask": "loan schemes for SC people in Gujarat",
+   "name": "Direct Finance Scheme by NSFDC (GSCDC)",
+   "n": 221
+  },
+  {
+   "question_id": "F36",
+   "ask": "I want to learn tailoring",
+   "name": "Children With Special Needs Under Goa Sarva Shiksha Abhivan",
+   "n": 222
+  },
+  {
+   "question_id": "70",
+   "ask": "I want to study but my parents can't afford college",
+   "name": "Scholarship For Cadets Of Rashtriya Indian Military College (RIMC), Dehradun",
+   "n": 223
+  },
+  {
+   "question_id": "F10",
+   "ask": "schemes for women in Jaipur",
+   "name": "Ambedkar Fellowship Scheme",
+   "n": 224
+  },
+  {
+   "question_id": "F36",
+   "ask": "I want to learn tailoring",
+   "name": "Sathiyavanimuthu Ammaiyar Ninaivu Free Supply of Sewing Machine Scheme",
+   "n": 225
+  },
+  {
+   "question_id": "F14",
+   "ask": "schemes for street vendors",
+   "name": "\"Advance / High Skill Training\" Component of the \"Development of Industries\" Scheme",
+   "n": 226
+  },
+  {
+   "question_id": "26",
+   "ask": "schemes for SC students in Maharashtra",
+   "name": "Stipends To Trainees In Industrial Training Institute",
+   "repeat": 556,
+   "n": 227
+  },
+  {
+   "question_id": "F49",
+   "ask": "I am a 28 year old pregnant woman in Odisha, ST, family income 50000 a year, below poverty line. Which schemes am I eligible for?",
+   "name": "Janani Suraksha Yojana (JSY)",
+   "n": 228
+  },
+  {
+   "question_id": "F9",
+   "ask": "schemes for students in Pune",
+   "name": "Long Term-Loan to SC Co-op Spinning Mills under Special Component Plan",
+   "n": 229
+  },
+  {
+   "question_id": "8",
+   "ask": "schemes for pregnant women in Madhya Pradesh",
+   "name": "Janani Express Yojana",
+   "repeat": 895,
+   "n": 230
+  },
+  {
+   "question_id": "F21",
+   "ask": "electric rickshaw schemes",
+   "name": "Asangathit Karmakar Samachar-Patr Hawker Cycle Sahayata Yojana",
+   "n": 231
+  },
+  {
+   "question_id": "4",
+   "ask": "schemes for disabled people in Tamil Nadu",
+   "name": "Pension Scheme for the Journalists",
+   "repeat": 913,
+   "n": 232
+  },
+  {
+   "question_id": "98",
+   "ask": "I am a 45 year old farmer in Madhya Pradesh, male, General category, family income 200000 a year. Which schemes am I eligible for?",
+   "name": "Establishment of Entrepreneur for Breed Development in Small Ruminant Sector (Sheep and Goat Farming)",
+   "n": 233
+  },
+  {
+   "question_id": "F7",
+   "ask": "schemes for minorities in Kerala",
+   "name": "Prof. Joseph Mundassery Scholarship Award",
+   "n": 234
+  },
+  {
+   "question_id": "F18",
+   "ask": "poultry farming schemes",
+   "name": "Establishment of Poultry Valley",
+   "n": 235
+  },
+  {
+   "question_id": "3",
+   "ask": "schemes for fishermen in Kerala",
+   "name": "Pradhan Mantri Matsya Kisan Samridhi Sah-yojana (PM-MKSSY): COMPONENT 1B: One-Time Incentive for the Adoption of Aquaculture Insurance",
+   "n": 236
+  },
+  {
+   "question_id": "F18",
+   "ask": "poultry farming schemes",
+   "name": "Fish Farming Diversification (Scheduled Caste / Scheduled Tribe) Scheme",
+   "n": 237
+  },
+  {
+   "question_id": "99",
+   "ask": "I am a 35 year old widow in Karnataka, ST, family income 60000 a year. Which schemes am I eligible for?",
+   "name": "Pradhan Mantri Shram Yogi Maan-dhan",
+   "n": 238
+  },
+  {
+   "question_id": "F3",
+   "ask": "scholarships for girls in Rajasthan",
+   "name": "Chhatraon Ke Liye Protsahan Rashi",
+   "n": 239
+  },
+  {
+   "question_id": "F45",
+   "ask": "schemes for girl students in Assam",
+   "name": "Special Incentive to OBC Meritorious Students (Boys & Girls)",
+   "n": 240
+  },
+  {
+   "question_id": "70",
+   "ask": "I want to study but my parents can't afford college",
+   "name": "Travel Grant Scheme for College Teachers/Vice Chancellors/Commission Members",
+   "n": 241
+  },
+  {
+   "question_id": "F35",
+   "ask": "our house was damaged in a flood",
+   "name": "AVYAY - National Action Plan for Senior Citizens: Health and Shelter for Senior Citizens",
+   "n": 242
+  },
+  {
+   "question_id": "F1",
+   "ask": "schemes for widows in Tamil Nadu",
+   "name": "Indira Gandhi National Widow Pension Scheme - Tamil Nadu",
+   "n": 243
+  },
+  {
+   "question_id": "F38",
+   "ask": "I need money to buy a cow",
+   "name": "Godhan Nyay Yojana",
+   "n": 244
+  },
+  {
+   "question_id": "F33",
+   "ask": "I am pregnant and have no money for the hospital",
+   "name": "Maternity Assistance for the Construction Worker",
+   "n": 245
+  },
+  {
+   "question_id": "97",
+   "ask": "I am a 20 year old SC woman in Tamil Nadu, student, family income 150000 a year. Which schemes am I eligible for?",
+   "name": "Burial Ground-Provision of Burial Grounds and Pathway to Burial Grounds",
+   "n": 246
+  },
+  {
+   "question_id": "F34",
+   "ask": "my son is blind and needs help with school",
+   "name": "Marriage Assistance",
+   "n": 247
+  },
+  {
+   "question_id": "F15",
+   "ask": "drip irrigation schemes",
+   "name": "Fal Podharopan Yojana",
+   "n": 248
+  },
+  {
+   "question_id": "F22",
+   "ask": "schemes for lawyers",
+   "name": "Gaura Shakti Yojana",
+   "n": 249
+  },
+  {
+   "question_id": "F5",
+   "ask": "loan schemes for SC people in Gujarat",
+   "name": "Assistance to Scheduled Castes for Fisheries: Training of Scheduled Caste trainees Gujarat",
+   "n": 250
+  },
+  {
+   "question_id": "F14",
+   "ask": "schemes for street vendors",
+   "name": "Phase-II Of The Grid Connected Rooftop Solar Programme",
+   "n": 251
+  },
+  {
+   "question_id": "F14",
+   "ask": "schemes for street vendors",
+   "name": "\"Employment Incentive\" under \"Motivation of Entrepreneurs to Start Industries and Fiscal Assistance to Industries\"",
+   "n": 252
+  },
+  {
+   "question_id": "F50",
+   "ask": "I am a 19 year old disabled student in Uttar Pradesh, female, General category, family income 200000 a year. Which schemes am I eligible for?",
+   "name": "OBC Pre Matric Scholarship-Uttar Pradesh",
+   "n": 253
+  },
+  {
+   "question_id": "F35",
+   "ask": "our house was damaged in a flood",
+   "name": "100% Penalty Mafi Yojana",
+   "n": 254
+  },
+  {
+   "question_id": "F34",
+   "ask": "my son is blind and needs help with school",
+   "name": "Chief Minister Specially Abled Samman Pension Scheme",
+   "n": 255
+  },
+  {
+   "question_id": "F37",
+   "ask": "I am a single mother with two children",
+   "name": "Financial Assistance To Dependent Children Of Widows And Destitute Women",
+   "n": 256
+  },
+  {
+   "question_id": "F22",
+   "ask": "schemes for lawyers",
+   "name": "Vidhyadeep Yojana",
+   "n": 257
+  },
+  {
+   "question_id": "F38",
+   "ask": "I need money to buy a cow",
+   "name": "Mukhyamantri Svadeshi Gau Samvardhan Yojana",
+   "n": 258
+  },
+  {
+   "question_id": "F9",
+   "ask": "schemes for students in Pune",
+   "name": "Educational Assistance for Medical and Engineering Courses",
+   "n": 259
+  },
+  {
+   "question_id": "F13",
+   "ask": "tractor subsidy",
+   "name": "A Program to Provide 90 Percent Assistance in Planting Material of Horticultural Fruit Crops",
+   "n": 260
+  },
+  {
+   "question_id": "F18",
+   "ask": "poultry farming schemes",
+   "name": "Establishment of Broiler Farms",
+   "n": 261
+  },
+  {
+   "question_id": "F50",
+   "ask": "I am a 19 year old disabled student in Uttar Pradesh, female, General category, family income 200000 a year. Which schemes am I eligible for?",
+   "name": "Pre Matric Scholarship For Students With Disabilities",
+   "n": 262
+  },
+  {
+   "question_id": "F8",
+   "ask": "health schemes for children in Odisha",
+   "name": "Mukhyamantri Sampoorna Pushti Yojana: Nutrition for Severely Underweight and Moderately Acute Malnourished Children (3 years - 6 years)",
+   "n": 263
+  },
+  {
+   "question_id": "F15",
+   "ask": "drip irrigation schemes",
+   "name": "Development of Strawberry Cultivation",
+   "n": 264
+  },
+  {
+   "question_id": "F18",
+   "ask": "poultry farming schemes",
+   "name": "Poultry Farming Scheme (HSFDC)",
+   "n": 265
+  },
+  {
+   "question_id": "F22",
+   "ask": "schemes for lawyers",
+   "name": "Foster Care Scheme (Vatsalaya)",
+   "n": 266
+  },
+  {
+   "question_id": "F19",
+   "ask": "help to build a toilet",
+   "name": "Financial Assistance For Development Of Buddhist/Tibetan Arts And Culture",
+   "n": 267
+  },
+  {
+   "question_id": "F34",
+   "ask": "my son is blind and needs help with school",
+   "name": "Cash Award to the Meritorious Visually Impaired Students Obtaining First Three Ranks at the State Level in the SSLC and HSC Examination",
+   "n": 268
+  },
+  {
+   "question_id": "F48",
+   "ask": "I am a 38 year old farmer in Gujarat, male, OBC, family income 180000 a year. Which schemes am I eligible for?",
+   "name": "Micro Finance (GBCDC)",
+   "n": 269
+  },
+  {
+   "question_id": "F48",
+   "ask": "I am a 38 year old farmer in Gujarat, male, OBC, family income 180000 a year. Which schemes am I eligible for?",
+   "name": "Kisan Suryoday Yojana (KSY)",
+   "n": 270
+  },
+  {
+   "question_id": "F44",
+   "ask": "schemes for disabled people in Punjab",
+   "name": "Indira Gandhi National Disability Pension Scheme (Punjab)",
+   "n": 271
+  },
+  {
+   "question_id": "F8",
+   "ask": "health schemes for children in Odisha",
+   "name": "Pada Pushti Karyakram",
+   "n": 272
+  },
+  {
+   "question_id": "F37",
+   "ask": "I am a single mother with two children",
+   "name": "Dikri Development Scheme-DNH&DD",
+   "n": 273
+  },
+  {
+   "question_id": "F19",
+   "ask": "help to build a toilet",
+   "name": "Deen Dayal Disabled Rehabilitation Scheme",
+   "n": 274
+  },
+  {
+   "question_id": "F10",
+   "ask": "schemes for women in Jaipur",
+   "name": "Devnarayan Scooty Distribution And Incentive Scheme",
+   "n": 275
+  },
+  {
+   "question_id": "F5",
+   "ask": "loan schemes for SC people in Gujarat",
+   "name": "Dr. Baba Saheb Ambedkar Loan for Higher Study in Foreign Countries",
+   "n": 276
+  },
+  {
+   "question_id": "74",
+   "ask": "shcemes for farmrs in Gujrat",
+   "name": "Assistance Program for Expansion of Fruit Crop Cultivation",
+   "n": 277
+  },
+  {
+   "question_id": "F7",
+   "ask": "schemes for minorities in Kerala",
+   "name": "C H Muhammedkoya Scholarship",
+   "n": 278
+  },
+  {
+   "question_id": "F37",
+   "ask": "I am a single mother with two children",
+   "name": "Ladli Social Security Allowance Scheme",
+   "n": 279
+  },
+  {
+   "question_id": "F38",
+   "ask": "I need money to buy a cow",
+   "name": "Breed Multiplication Farm Entrepreneurship",
+   "n": 280
+  },
+  {
+   "question_id": "F16",
+   "ask": "schemes for sanitation workers",
+   "name": "Bal Sakha Yojana",
+   "n": 281
+  },
+  {
+   "question_id": "F50",
+   "ask": "I am a 19 year old disabled student in Uttar Pradesh, female, General category, family income 200000 a year. Which schemes am I eligible for?",
+   "name": "Gharaunda-Group Home for Adults Scheme",
+   "n": 282
+  },
+  {
+   "question_id": "F2",
+   "ask": "schemes for farmers in Assam",
+   "name": "Assam Arogya Nidhi Scheme",
+   "n": 283
+  },
+  {
+   "question_id": "F9",
+   "ask": "schemes for students in Pune",
+   "name": "Award Of Stipend To VJNT And SBC Students Studying In ITI",
+   "n": 284
+  },
+  {
+   "question_id": "31",
+   "ask": "schemes for women in Indore",
+   "name": "Chief Minister Ladli Behna Yojana",
+   "repeat": 1375,
+   "n": 285
+  },
+  {
+   "question_id": "F17",
+   "ask": "laptop for students",
+   "name": "Computer Training Scheme for Visually Impaired Persons",
+   "n": 286
+  },
+  {
+   "question_id": "F7",
+   "ask": "schemes for minorities in Kerala",
+   "name": "APJ Abdul Kalam Scholarship",
+   "n": 287
+  },
+  {
+   "question_id": "98",
+   "ask": "I am a 45 year old farmer in Madhya Pradesh, male, General category, family income 200000 a year. Which schemes am I eligible for?",
+   "name": "Scheme to Promote Mechanization for the Development of Horticulture",
+   "n": 288
+  },
+  {
+   "question_id": "F33",
+   "ask": "I am pregnant and have no money for the hospital",
+   "name": "Janani Shishu Suraksha Karyakram Madhya Pradesh",
+   "n": 289
+  },
+  {
+   "question_id": "F49",
+   "ask": "I am a 28 year old pregnant woman in Odisha, ST, family income 50000 a year, below poverty line. Which schemes am I eligible for?",
+   "name": "Pradhan Mantri Matru Vandana Yojana",
+   "n": 290
+  },
+  {
+   "question_id": "F18",
+   "ask": "poultry farming schemes",
+   "name": "Primary Cooperative Agriculture and Rural Development Bank: For Poultry Development",
+   "n": 291
+  },
+  {
+   "question_id": "12",
+   "ask": "housing schemes in Chhattisgarh",
+   "name": "AVYAY - National Action Plan for Senior Citizens: Health and Shelter for Senior Citizens",
+   "n": 292
+  },
+  {
+   "question_id": "F15",
+   "ask": "drip irrigation schemes",
+   "name": "Assistance for Installation of Sprinkler / Drip Micro Irrigation Systems",
+   "n": 293
+  },
+  {
+   "question_id": "F18",
+   "ask": "poultry farming schemes",
+   "name": "Subsidy Scheme on Establishment of 25 R.I.R. Bird’s Unit, 100 Broiler Bird’s Unit and Stipend for Poultry Farming Training for Scheduled Caste People",
+   "n": 294
+  },
+  {
+   "question_id": "F19",
+   "ask": "help to build a toilet",
+   "name": "Akanksha Housing Scheme",
+   "n": 295
+  },
+  {
+   "question_id": "F4",
+   "ask": "schemes for disabled people in Bihar",
+   "name": "Bihar Shatabdi Asangathit Karyakshetra Kamagaar Evan Shilpakar Samajik Suraksha Yojana: Permanent Partial Disability",
+   "n": 296
+  },
+  {
+   "question_id": "F20",
+   "ask": "schemes for potters",
+   "name": "\"Grant to Silk Societies/Agency\" Component of the \"Development of Silk\" Scheme",
+   "n": 297
+  },
+  {
+   "question_id": "12",
+   "ask": "housing schemes in Chhattisgarh",
+   "name": "Financial Assistance as Interest Subsidy on Home Loan",
+   "n": 298
+  },
+  {
+   "question_id": "F16",
+   "ask": "schemes for sanitation workers",
+   "name": "Self Employment Scheme For Rehabilitation Of Manual Scavengers",
+   "n": 299
+  },
+  {
+   "question_id": "F38",
+   "ask": "I need money to buy a cow",
+   "name": "Incentive To Owners Of Artificial Insemination Born Female Calf Through Pure Breeding In Indigenous Cow",
+   "n": 300
+  },
+  {
+   "question_id": "98",
+   "ask": "I am a 45 year old farmer in Madhya Pradesh, male, General category, family income 200000 a year. Which schemes am I eligible for?",
+   "name": "Mukhyamantri Krishak Mitra Yojana",
+   "n": 301
+  },
+  {
+   "question_id": "1",
+   "ask": "schemes for students in Odisha",
+   "name": "Biju Yuva Sashaktikaran Yojana",
+   "repeat": 675,
+   "n": 302
+  },
+  {
+   "question_id": "F14",
+   "ask": "schemes for street vendors",
+   "name": "Chief Minister Rural Path Vendor Loan Scheme",
+   "n": 303
+  },
+  {
+   "question_id": "F36",
+   "ask": "I want to learn tailoring",
+   "name": "Scheme for Granting Assistance to Processing Units in APMC (General Area)",
+   "n": 304
+  },
+  {
+   "question_id": "F14",
+   "ask": "schemes for street vendors",
+   "name": "\"Training in Silk\" Component of the \"Development of Silk\" Scheme",
+   "n": 305
+  },
+  {
+   "question_id": "F17",
+   "ask": "laptop for students",
+   "name": "Internship Scheme By The Unique Identification Authority Of India (UIDAI)",
+   "n": 306
+  },
+  {
+   "question_id": "F11",
+   "ask": "pension schemes in Lucknow",
+   "name": "Leprosy Pension Scheme",
+   "n": 307
+  },
+  {
+   "question_id": "F49",
+   "ask": "I am a 28 year old pregnant woman in Odisha, ST, family income 50000 a year, below poverty line. Which schemes am I eligible for?",
+   "name": "Rastriya Arogya Nidhi - Health Minister’s Cancer Patient Fund",
+   "n": 308
+  },
+  {
+   "question_id": "F5",
+   "ask": "loan schemes for SC people in Gujarat",
+   "name": "Loan Assistance to Scheduled Castes Students for Commercial Pilot Training",
+   "n": 309
+  },
+  {
+   "question_id": "F4",
+   "ask": "schemes for disabled people in Bihar",
+   "name": "Indira Gandhi National Old Age Pension Scheme- Bihar",
+   "n": 310
+  },
+  {
+   "question_id": "F46",
+   "ask": "I am a 24 year old man in Bihar, SC, unemployed, family income 90000 a year. Which schemes am I eligible for?",
+   "name": "National Career Service Centers For SC/STs (erstwhile Coaching-cum-Guidance Centre for SC/STs)",
+   "n": 311
+  },
+  {
+   "question_id": "F15",
+   "ask": "drip irrigation schemes",
+   "name": "Construction of Water Storage Tanks for Drip Irrigation",
+   "n": 312
+  },
+  {
+   "question_id": "F2",
+   "ask": "schemes for farmers in Assam",
+   "name": "Integrated Horticulture Development",
+   "n": 313
+  },
+  {
+   "question_id": "83",
+   "ask": "help to buy a solar pump",
+   "name": "\"Reactivation Of Fisheries Cooperative Societies\" Component of the \"Mukhyamantri Maschyajibi Kalyan Yojana\" Scheme",
+   "repeat": 259,
+   "n": 314
+  },
+  {
+   "question_id": "22",
+   "ask": "schemes for minorities in Uttar Pradesh",
+   "name": "Term Loan Scheme of NMDFC",
+   "n": 315
+  },
+  {
+   "question_id": "F16",
+   "ask": "schemes for sanitation workers",
+   "name": "Asangathit Karmakar Prasuti Sahayata Yojana",
+   "n": 316
+  },
+  {
+   "question_id": "12",
+   "ask": "housing schemes in Chhattisgarh",
+   "name": "Garima Greh Shelter Homes For Transgender Persons",
+   "n": 317
+  },
+  {
+   "question_id": "F9",
+   "ask": "schemes for students in Pune",
+   "name": "Educational Assistance for Degree Course",
+   "n": 318
+  },
+  {
+   "question_id": "F8",
+   "ask": "health schemes for children in Odisha",
+   "name": "Maternity Benefit (O.B.O.C.W.W.B)",
+   "n": 319
+  },
+  {
+   "question_id": "F10",
+   "ask": "schemes for women in Jaipur",
+   "name": "Economic Help To Sahariya Tribal Girl Students (Class 11 And 12)",
+   "n": 320
+  },
+  {
+   "question_id": "F14",
+   "ask": "schemes for street vendors",
+   "name": "Merit Loan Scheme for Good Borrowers",
+   "n": 321
+  },
+  {
+   "question_id": "F48",
+   "ask": "I am a 38 year old farmer in Gujarat, male, OBC, family income 180000 a year. Which schemes am I eligible for?",
+   "name": "Mukhya Mantri Agricultural Mechanization Scheme",
+   "n": 322
+  },
+  {
+   "question_id": "88",
+   "ask": "sewing machine schemes",
+   "name": "Distribution of Sewing Machines at Free of Cost",
+   "repeat": 1017,
+   "n": 323
+  },
+  {
+   "question_id": "F11",
+   "ask": "pension schemes in Lucknow",
+   "name": "Uttar Pradesh Old Age Pension Scheme",
+   "n": 324
+  },
+  {
+   "question_id": "F16",
+   "ask": "schemes for sanitation workers",
+   "name": "Saral Bijli Bill Scheme",
+   "n": 325
+  },
+  {
+   "question_id": "28",
+   "ask": "central schemes for entrepreneurs",
+   "name": "\"Capital Investment Subsidy: SC/ST/Women Entrepreneurs\" Component of the \"Motivation of Entrepreneurs to Start Industries and Fiscal Assistance to Industries\" Scheme",
+   "repeat": 1308,
+   "n": 326
+  },
+  {
+   "question_id": "F33",
+   "ask": "I am pregnant and have no money for the hospital",
+   "name": "Assistance for Delivery of a Child or the Miscarriage of Pregnancy or the Termination of Pregnancy",
+   "n": 327
+  },
+  {
+   "question_id": "F34",
+   "ask": "my son is blind and needs help with school",
+   "name": "Pre-Matric Scholarships to the Children of Those Engaged in Occupations Involving Cleaning and Prone to Health Hazards",
+   "n": 328
+  },
+  {
+   "question_id": "F15",
+   "ask": "drip irrigation schemes",
+   "name": "Atal Bhujal Yojana",
+   "n": 329
+  },
+  {
+   "question_id": "F13",
+   "ask": "tractor subsidy",
+   "name": "Scheme to Provide Financial Assistance to Farmers for Purchasing Sanedo Agricultural Equipment",
+   "n": 330
+  },
+  {
+   "question_id": "F48",
+   "ask": "I am a 38 year old farmer in Gujarat, male, OBC, family income 180000 a year. Which schemes am I eligible for?",
+   "name": "National Mission on Edible Oil- Oil Palm: Drip Irrigation",
+   "n": 331
+  },
+  {
+   "question_id": "98",
+   "ask": "I am a 45 year old farmer in Madhya Pradesh, male, General category, family income 200000 a year. Which schemes am I eligible for?",
+   "name": "Weather Based Crop Insurance Scheme",
+   "n": 332
+  },
+  {
+   "question_id": "F18",
+   "ask": "poultry farming schemes",
+   "name": "Subsidy Scheme For Establishment Of 100 Broiler Birds' Farm For Schedule Caste",
+   "n": 333
+  },
+  {
+   "question_id": "F22",
+   "ask": "schemes for lawyers",
+   "name": "Chief Minister’s Award for Excellence in Public Administration",
+   "n": 334
+  },
+  {
+   "question_id": "88",
+   "ask": "sewing machine schemes",
+   "name": "Skill Development Training - 90 Days Skill Development Training Programme in Curtain & Garment Stitching",
+   "repeat": 352,
+   "n": 335
+  },
+  {
+   "question_id": "F16",
+   "ask": "schemes for sanitation workers",
+   "name": "Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana",
+   "n": 336
+  },
+  {
+   "question_id": "F49",
+   "ask": "I am a 28 year old pregnant woman in Odisha, ST, family income 50000 a year, below poverty line. Which schemes am I eligible for?",
+   "name": "Coffee Development Programme in North Eastern Region: Quality Upgradation / Certification: Drying Yards",
+   "n": 337
+  },
+  {
+   "question_id": "F35",
+   "ask": "our house was damaged in a flood",
+   "name": "Aaws Bhatta Sahayata Yojana",
+   "n": 338
+  },
+  {
+   "question_id": "F4",
+   "ask": "schemes for disabled people in Bihar",
+   "name": "Bihar Disability Pension Scheme",
+   "n": 339
+  },
+  {
+   "question_id": "F15",
+   "ask": "drip irrigation schemes",
+   "name": "Agri-Clinics And Agri-Business Centres Scheme",
+   "n": 340
+  },
+  {
+   "question_id": "F21",
+   "ask": "electric rickshaw schemes",
+   "name": "Go-Green Three Wheelers Scheme (GBOCWWB)",
+   "n": 341
+  },
+  {
+   "question_id": "F44",
+   "ask": "schemes for disabled people in Punjab",
+   "name": "Disabled Person Pension Scheme - Punjab",
+   "n": 342
+  },
+  {
+   "question_id": "100",
+   "ask": "I am a 30 year old disabled man in West Bengal, General category, unemployed, family income 100000 a year. Which schemes am I eligible for?",
+   "name": "Personal Accident Insurance Scheme For Coir Workers",
+   "n": 343
+  },
+  {
+   "question_id": "F47",
+   "ask": "I am a 62 year old woman in Kerala, General category, widow, family income 70000 a year. Which schemes am I eligible for?",
+   "name": "Coir Udyami Yojana",
+   "n": 344
+  },
+  {
+   "question_id": "F13",
+   "ask": "tractor subsidy",
+   "name": "Assistance to Farmers for Mini Tractor and Power Tiller in Farm Mechanization Program",
+   "n": 345
+  },
+  {
+   "question_id": "F22",
+   "ask": "schemes for lawyers",
+   "name": "Awareness Programme on Child/Human Trafficking, Family Planning, Legal Awareness, Health etc",
+   "n": 346
+  },
+  {
+   "question_id": "F34",
+   "ask": "my son is blind and needs help with school",
+   "name": "Free Pre-Recruitment Training",
+   "n": 347
+  },
+  {
+   "question_id": "F33",
+   "ask": "I am pregnant and have no money for the hospital",
+   "name": "Indira Gandhi Matritva Poshan Yojana",
+   "n": 348
+  },
+  {
+   "question_id": "12",
+   "ask": "housing schemes in Chhattisgarh",
+   "name": "Central Assistance For One Time Settlement Of Displaced Families From PoK And Chhamb Under Prime Minister's Development Package",
+   "n": 349
+  },
+  {
+   "question_id": "F21",
+   "ask": "electric rickshaw schemes",
+   "name": "Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana",
+   "n": 350
+  },
+  {
+   "question_id": "F46",
+   "ask": "I am a 24 year old man in Bihar, SC, unemployed, family income 90000 a year. Which schemes am I eligible for?",
+   "name": "Pradhan Mantri Shram Yogi Maan-dhan",
+   "n": 351
+  },
+  {
+   "question_id": "F47",
+   "ask": "I am a 62 year old woman in Kerala, General category, widow, family income 70000 a year. Which schemes am I eligible for?",
+   "name": "Abhayakiranam Scheme-Financial Assistance To Destitute Widows",
+   "n": 352
+  },
+  {
+   "question_id": "F17",
+   "ask": "laptop for students",
+   "name": "Laptop Scheme for Meritorious Students of SC/ST",
+   "n": 353
+  },
+  {
+   "question_id": "F35",
+   "ask": "our house was damaged in a flood",
+   "name": "Aawaas Sahayata",
+   "n": 354
+  },
+  {
+   "question_id": "4",
+   "ask": "schemes for disabled people in Tamil Nadu",
+   "name": "Old Age Homes - Tamil Nadu",
+   "repeat": 1473,
+   "n": 355
+  },
+  {
+   "question_id": "F44",
+   "ask": "schemes for disabled people in Punjab",
+   "name": "Concessional Bus Travel Facility to Women above 60 years of age- Punjab",
+   "n": 356
+  },
+  {
+   "question_id": "F14",
+   "ask": "schemes for street vendors",
+   "name": "District Central Cooperative Banks and through its Branches: For Revamped Micro Credit Loan for Women Vendors of Flower, Vegetable, Fruit etc",
+   "n": 357
+  },
+  {
+   "question_id": "F33",
+   "ask": "I am pregnant and have no money for the hospital",
+   "name": "Surakshit Matritva Aashwasan Yojana",
+   "n": 358
+  },
+  {
+   "question_id": "F47",
+   "ask": "I am a 62 year old woman in Kerala, General category, widow, family income 70000 a year. Which schemes am I eligible for?",
+   "name": "Mandahasam Scheme To Provide Artificial Dentures To Senior Citizens",
+   "n": 359
+  },
+  {
+   "question_id": "F19",
+   "ask": "help to build a toilet",
+   "name": "Shauchalaya Sahayata Yojana",
+   "n": 360
+  },
+  {
+   "question_id": "F14",
+   "ask": "schemes for street vendors",
+   "name": "Financial Assistance for Setting Up of Cold Storage",
+   "n": 361
+  },
+  {
+   "question_id": "F5",
+   "ask": "loan schemes for SC people in Gujarat",
+   "name": "Mahila Samruddhi Yojana (DAADC)",
+   "n": 362
+  },
+  {
+   "question_id": "F33",
+   "ask": "I am pregnant and have no money for the hospital",
+   "name": "Janani Sahayogi Yojana",
+   "n": 363
+  },
+  {
+   "question_id": "F3",
+   "ask": "scholarships for girls in Rajasthan",
+   "name": "Distance Education Scheme for Girls",
+   "n": 364
+  },
+  {
+   "question_id": "F37",
+   "ask": "I am a single mother with two children",
+   "name": "Mukhyamantri Mahalakshmi Kit Yojana",
+   "n": 365
+  },
+  {
+   "question_id": "F16",
+   "ask": "schemes for sanitation workers",
+   "name": "Mukhyamantri Bijli Bill Bakaya Maaf Samadhan Scheme",
+   "n": 366
+  },
+  {
+   "question_id": "F15",
+   "ask": "drip irrigation schemes",
+   "name": "Coffee Development Programme in North Eastern Region: Water Augmentation",
+   "n": 367
+  },
+  {
+   "question_id": "85",
+   "ask": "hearing aid assistance",
+   "name": "Non-Governmental Aided Organization (Special Schools And Vocational Training Centre) For Disabled",
+   "repeat": 1224,
+   "n": 368
+  },
+  {
+   "question_id": "F21",
+   "ask": "electric rickshaw schemes",
+   "name": "Auto Rickshaw Regulation Scheme",
+   "n": 369
+  },
+  {
+   "question_id": "97",
+   "ask": "I am a 20 year old SC woman in Tamil Nadu, student, family income 150000 a year. Which schemes am I eligible for?",
+   "name": "Pre Examination Training Centre For All India Service Examinations Like I.A.S., I.P.S., I.R.S., Etc",
+   "n": 370
+  },
+  {
+   "question_id": "12",
+   "ask": "housing schemes in Chhattisgarh",
+   "name": "National Scheme Of Welfare Of Fishermen",
+   "n": 371
+  },
+  {
+   "question_id": "F1",
+   "ask": "schemes for widows in Tamil Nadu",
+   "name": "E.V.R. Maniammaiyar Ninaivu Marriage Assistance Scheme for Daughter’s of Poor Widows: Scheme-II",
+   "n": 372
+  },
+  {
+   "question_id": "F13",
+   "ask": "tractor subsidy",
+   "name": "Agriculture Engineering (Mechanical) Scheme",
+   "n": 373
+  },
+  {
+   "question_id": "F34",
+   "ask": "my son is blind and needs help with school",
+   "name": "Ambedkar Social Innovation and Incubation Mission (ASIIM)",
+   "n": 374
+  },
+  {
+   "question_id": "F47",
+   "ask": "I am a 62 year old woman in Kerala, General category, widow, family income 70000 a year. Which schemes am I eligible for?",
+   "name": "Mangalya Scheme For Widow Remarriage",
+   "n": 375
+  },
+  {
+   "question_id": "3",
+   "ask": "schemes for fishermen in Kerala",
+   "name": "Pradhan Mantri Matsya Sampada Yojana",
+   "n": 376
+  },
+  {
+   "question_id": "F17",
+   "ask": "laptop for students",
+   "name": "Top Class Education For Students With Disabilities",
+   "n": 377
+  },
+  {
+   "question_id": "F17",
+   "ask": "laptop for students",
+   "name": "Awarding Laptops To Meritorious Students Of Meghalaya",
+   "n": 378
+  },
+  {
+   "question_id": "F34",
+   "ask": "my son is blind and needs help with school",
+   "name": "Supply of Radio to the Blind Persons",
+   "n": 379
+  },
+  {
+   "question_id": "97",
+   "ask": "I am a 20 year old SC woman in Tamil Nadu, student, family income 150000 a year. Which schemes am I eligible for?",
+   "name": "CBSE Merit Scholarship Scheme For Single Girl Child",
+   "n": 380
+  },
+  {
+   "question_id": "F16",
+   "ask": "schemes for sanitation workers",
+   "name": "Scheme to Encourage the Children of Sanitation Workers Who have Passed the Class 10/12 Examination (GSKVN)",
+   "n": 381
+  },
+  {
+   "question_id": "F37",
+   "ask": "I am a single mother with two children",
+   "name": "Kashyapa Scheme for Food & Shelter",
+   "n": 382
+  },
+  {
+   "question_id": "F34",
+   "ask": "my son is blind and needs help with school",
+   "name": "Awas Sahayta Yojana for 100% Hearing and Visually Impaired Disabled Students in Special Trades of Industrial Training Institutes",
+   "n": 383
+  },
+  {
+   "question_id": "F35",
+   "ask": "our house was damaged in a flood",
+   "name": "Ex-Gratia Grant for Clothes, Utensils, and Household Items to Disaster-Affected Families",
+   "n": 384
+  },
+  {
+   "question_id": "F1",
+   "ask": "schemes for widows in Tamil Nadu",
+   "name": "Dr. Dharmambal Ammaiyar Ninaivu Widow Remarriage Assistance Scheme-I",
+   "n": 385
+  },
+  {
+   "question_id": "28",
+   "ask": "central schemes for entrepreneurs",
+   "name": "Jute Diversification Scheme",
+   "n": 386
+  },
+  {
+   "question_id": "F48",
+   "ask": "I am a 38 year old farmer in Gujarat, male, OBC, family income 180000 a year. Which schemes am I eligible for?",
+   "name": "Assistance for Protected Cultivation",
+   "n": 387
+  },
+  {
+   "question_id": "F20",
+   "ask": "schemes for potters",
+   "name": "Providing Latest Technology to Group of Pottery Artisans (Energy Efficient Kiln)",
+   "n": 388
+  },
+  {
+   "question_id": "F10",
+   "ask": "schemes for women in Jaipur",
+   "name": "Scheme For Grant Of Rewards To The Children Of Salt Labourers",
+   "n": 389
+  },
+  {
+   "question_id": "F50",
+   "ask": "I am a 19 year old disabled student in Uttar Pradesh, female, General category, family income 200000 a year. Which schemes am I eligible for?",
+   "name": "Divyangjan Kaushal Yojana",
+   "n": 390
+  },
+  {
+   "question_id": "F9",
+   "ask": "schemes for students in Pune",
+   "name": "Educational Assistance to the Children of the Registered Worker Studying in 11th and 12th Standard",
+   "n": 391
+  },
+  {
+   "question_id": "F13",
+   "ask": "tractor subsidy",
+   "name": "AGR 4 (Farm Mechanization) Scheme For SC Farmers",
+   "n": 392
+  },
+  {
+   "question_id": "87",
+   "ask": "help with cancer treatment",
+   "name": "Financial Assistance for Treatment of Chronic Diseases (HBOCWWB)",
+   "repeat": 202,
+   "n": 393
+  },
+  {
+   "question_id": "97",
+   "ask": "I am a 20 year old SC woman in Tamil Nadu, student, family income 150000 a year. Which schemes am I eligible for?",
+   "name": "Adi Dravidar and Tribal Welfare Department: Scholarship-Free Education upto 12th Std. to All",
+   "repeat": 1311,
+   "n": 394
+  },
+  {
+   "question_id": "F35",
+   "ask": "our house was damaged in a flood",
+   "name": "Assistance for Completely Damaged/Destroyed Houses",
+   "n": 395
+  },
+  {
+   "question_id": "F46",
+   "ask": "I am a 24 year old man in Bihar, SC, unemployed, family income 90000 a year. Which schemes am I eligible for?",
+   "name": "Scheme of Assistance to State Scheduled Castes Development Corporations",
+   "n": 396
+  },
+  {
+   "question_id": "F10",
+   "ask": "schemes for women in Jaipur",
+   "name": "Economic Help To Tribal Girls For Higher Education (Class 11 & 12)",
+   "n": 397
+  },
+  {
+   "question_id": "F8",
+   "ask": "health schemes for children in Odisha",
+   "name": "Gopabandhu Sambadika Swasthya Bima Yojana",
+   "n": 398
+  },
+  {
+   "question_id": "2",
+   "ask": "schemes for widows in Rajasthan",
+   "name": "World War II Pension",
+   "repeat": 649,
+   "n": 399
+  },
+  {
+   "question_id": "F11",
+   "ask": "pension schemes in Lucknow",
+   "name": "Rastriya Arogya Nidhi - Health Minister’s Cancer Patient Fund",
+   "n": 400
+  },
+  {
+   "question_id": "F6",
+   "ask": "schemes for fishermen in Goa",
+   "name": "Financial Assistance for Setting up Crab Culture Unit",
+   "n": 401
+  },
+  {
+   "question_id": "F22",
+   "ask": "schemes for lawyers",
+   "name": "Assistance under SC/ST Prevention of Atrocities Act",
+   "n": 402
+  },
+  {
+   "question_id": "F18",
+   "ask": "poultry farming schemes",
+   "name": "Stipend Scheme For Poultry Farming Training For Divyang People",
+   "n": 403
+  },
+  {
+   "question_id": "F17",
+   "ask": "laptop for students",
+   "name": "Laptop Purchase Assistance Scheme- Gujarat Labour Welfare Board",
+   "n": 404
+  },
+  {
+   "question_id": "F49",
+   "ask": "I am a 28 year old pregnant woman in Odisha, ST, family income 50000 a year, below poverty line. Which schemes am I eligible for?",
+   "name": "Mahatma Gandhi National Rural Employment Guarantee Act",
+   "n": 405
+  },
+  {
+   "question_id": "F44",
+   "ask": "schemes for disabled people in Punjab",
+   "name": "Denture, Spectacles & Hearing Aid Scheme (P.B.O.C.W.W.B)",
+   "n": 406
+  },
+  {
+   "question_id": "F15",
+   "ask": "drip irrigation schemes",
+   "name": "Creation of Modern Facilities in Market Committee: Scheme to provide assistance foe setting up modern facilities in Market Committee",
+   "n": 407
+  },
+  {
+   "question_id": "74",
+   "ask": "shcemes for farmrs in Gujrat",
+   "name": "Agricultural Skill Development Training Programme For Women Farmers And Farmers",
+   "n": 408
+  },
+  {
+   "question_id": "12",
+   "ask": "housing schemes in Chhattisgarh",
+   "name": "Construction of Hostels for OBC Boys and Girls",
+   "n": 409
+  },
+  {
+   "question_id": "25",
+   "ask": "schemes for transgender people in Kerala",
+   "name": "Varnam Scheme For Transgender Students Pursuing Distance Education Courses",
+   "repeat": 152,
+   "n": 410
+  },
+  {
+   "question_id": "F50",
+   "ask": "I am a 19 year old disabled student in Uttar Pradesh, female, General category, family income 200000 a year. Which schemes am I eligible for?",
+   "name": "AICTE – Saksham Scholarship Scheme For Specially-Abled Student (Diploma)",
+   "n": 411
+  },
+  {
+   "question_id": "F47",
+   "ask": "I am a 62 year old woman in Kerala, General category, widow, family income 70000 a year. Which schemes am I eligible for?",
+   "name": "Health Minister’s Discretionary Grant",
+   "n": 412
+  },
+  {
+   "question_id": "F14",
+   "ask": "schemes for street vendors",
+   "name": "Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana",
+   "n": 413
+  },
+  {
+   "question_id": "F46",
+   "ask": "I am a 24 year old man in Bihar, SC, unemployed, family income 90000 a year. Which schemes am I eligible for?",
+   "name": "Bihar Shatabdi AIDS Pirit Kalyan Yojana",
+   "n": 414
+  },
+  {
+   "question_id": "F50",
+   "ask": "I am a 19 year old disabled student in Uttar Pradesh, female, General category, family income 200000 a year. Which schemes am I eligible for?",
+   "name": "Uttar Pradesh Mukhyamantri Bal Seva Yojana (Genearal)",
+   "n": 415
+  },
+  {
+   "question_id": "F19",
+   "ask": "help to build a toilet",
+   "name": "Atithi Uttarakhand Home-Stay Registration",
+   "n": 416
+  },
+  {
+   "question_id": "F48",
+   "ask": "I am a 38 year old farmer in Gujarat, male, OBC, family income 180000 a year. Which schemes am I eligible for?",
+   "name": "Pashupalan (GBCDC)",
+   "n": 417
+  },
+  {
+   "question_id": "F13",
+   "ask": "tractor subsidy",
+   "name": "Capital Investment Subsidy Scheme for Goan Diaspora",
+   "n": 418
+  },
+  {
+   "question_id": "F13",
+   "ask": "tractor subsidy",
+   "name": "Assistance to Farmers to Purchase Heavy Farm Equipment (Tractor)",
+   "n": 419
+  },
+  {
+   "question_id": "99",
+   "ask": "I am a 35 year old widow in Karnataka, ST, family income 60000 a year. Which schemes am I eligible for?",
+   "name": "Women Scientist Scheme-B",
+   "n": 420
+  },
+  {
+   "question_id": "89",
+   "ask": "schemes for journalists",
+   "name": "Subsidy to Purchase E-Bike for Journalists",
+   "n": 421
+  },
+  {
+   "question_id": "22",
+   "ask": "schemes for minorities in Uttar Pradesh",
+   "name": "Scheme for Containing Population Decline of Small Minority Communities",
+   "n": 422
+  },
+  {
+   "question_id": "96",
+   "ask": "I am a 67 year old man in Rajasthan, OBC, family income 80000 a year, below poverty line. Which schemes am I eligible for?",
+   "name": "Rastriya Arogya Nidhi - Health Minister’s Cancer Patient Fund",
+   "n": 423
+  },
+  {
+   "question_id": "67",
+   "ask": "my husband died and I have no income",
+   "name": "Book Allowance to the Wards of Ex-Servicemen/Widows (Sainik Welfare)",
+   "repeat": 789,
+   "n": 424
+  },
+  {
+   "question_id": "F44",
+   "ask": "schemes for disabled people in Punjab",
+   "name": "Mukhmantri Sehat Bima Yojana",
+   "n": 425
+  },
+  {
+   "question_id": "F17",
+   "ask": "laptop for students",
+   "name": "Food Safety & Standards Authority Of India (FSSAI) Internship Scheme",
+   "n": 426
+  },
+  {
+   "question_id": "F44",
+   "ask": "schemes for disabled people in Punjab",
+   "name": "Ashirwad",
+   "n": 427
+  },
+  {
+   "question_id": "F10",
+   "ask": "schemes for women in Jaipur",
+   "name": "Ambedkar International Scholarship - SC",
+   "n": 428
+  },
+  {
+   "question_id": "F19",
+   "ask": "help to build a toilet",
+   "name": "Dr. Ambedkar Awas Yojana",
+   "n": 429
+  },
+  {
+   "question_id": "F6",
+   "ask": "schemes for fishermen in Goa",
+   "name": "Financial Assistance for setting up of Ornamental Fish Unit in Goa",
+   "n": 430
+  },
+  {
+   "question_id": "F13",
+   "ask": "tractor subsidy",
+   "name": "Chief Minister’s Agriculture Mechanisation Programme",
+   "n": 431
+  },
+  {
+   "question_id": "F44",
+   "ask": "schemes for disabled people in Punjab",
+   "name": "Permanent Disability Pension Scheme (P.B.O.C.W.W.B)",
+   "n": 432
+  },
+  {
+   "question_id": "31",
+   "ask": "schemes for women in Indore",
+   "name": "Gaon Ki Beti",
+   "repeat": 143,
+   "n": 433
+  },
+  {
+   "question_id": "F12",
+   "ask": "schemes for fishermen in Visakhapatnam",
+   "name": "Pradhan Mantri Matsya Sampada Yojana",
+   "n": 434
+  },
+  {
+   "question_id": "F49",
+   "ask": "I am a 28 year old pregnant woman in Odisha, ST, family income 50000 a year, below poverty line. Which schemes am I eligible for?",
+   "name": "Surakshit Matritva Aashwasan Yojana",
+   "n": 435
+  },
+  {
+   "question_id": "F13",
+   "ask": "tractor subsidy",
+   "name": "Financial Support Scheme for Farm Mechanization (FSSM)",
+   "n": 436
+  },
+  {
+   "question_id": "F35",
+   "ask": "our house was damaged in a flood",
+   "name": "Animal Husbandry: Assistance to Small and Marginal Farmers",
+   "n": 437
+  },
+  {
+   "question_id": "F50",
+   "ask": "I am a 19 year old disabled student in Uttar Pradesh, female, General category, family income 200000 a year. Which schemes am I eligible for?",
+   "name": "Top Class Education For Students With Disabilities",
+   "n": 438
+  },
+  {
+   "question_id": "F14",
+   "ask": "schemes for street vendors",
+   "name": "Mukhya Mantri Himachal Health Care Scheme-HIMCARE",
+   "n": 439
+  },
+  {
+   "question_id": "F22",
+   "ask": "schemes for lawyers",
+   "name": "Interest Help Scheme For Graduate Doctor-Lawyer-Technical Graduate",
+   "n": 440
+  },
+  {
+   "question_id": "F12",
+   "ask": "schemes for fishermen in Visakhapatnam",
+   "name": "National Scheme Of Welfare Of Fishermen",
+   "n": 441
+  },
+  {
+   "question_id": "67",
+   "ask": "my husband died and I have no income",
+   "name": "AFFDF-Financial Assistance For Treatment Of Serious Diseases To Non Pensioner Ex-Servicemen (All Ranks)/Widows",
+   "repeat": 1231,
+   "n": 442
+  },
+  {
+   "question_id": "F21",
+   "ask": "electric rickshaw schemes",
+   "name": "Atal Mission For Rejuvenation And Urban Transformation",
+   "n": 443
+  },
+  {
+   "question_id": "F9",
+   "ask": "schemes for students in Pune",
+   "name": "Dr. Panjabrao Deshmukh Hostel Maintenance Allowance",
+   "n": 444
+  },
+  {
+   "question_id": "22",
+   "ask": "schemes for minorities in Uttar Pradesh",
+   "name": "Micro Finance Scheme of NMDFC",
+   "n": 445
+  },
+  {
+   "question_id": "F13",
+   "ask": "tractor subsidy",
+   "name": "Capital Investment Subsidy Scheme",
+   "n": 446
+  },
+  {
+   "question_id": "13",
+   "ask": "schemes for ex-servicemen in Uttarakhand",
+   "name": "Trekking Traction Centre Home-stay Grant Scheme",
+   "repeat": 324,
+   "n": 447
+  },
+  {
+   "question_id": "F13",
+   "ask": "tractor subsidy",
+   "name": "Krishi Yantra",
+   "n": 448
+  },
+  {
+   "question_id": "F5",
+   "ask": "loan schemes for SC people in Gujarat",
+   "name": "Supply of Fodder Minikit",
+   "n": 449
+  },
+  {
+   "question_id": "F48",
+   "ask": "I am a 38 year old farmer in Gujarat, male, OBC, family income 180000 a year. Which schemes am I eligible for?",
+   "name": "Assistance Program for Expansion of Fruit Crop Cultivation",
+   "n": 450
+  },
+  {
+   "question_id": "74",
+   "ask": "shcemes for farmrs in Gujrat",
+   "name": "AGR-4 Scheduled Castes Sub-Plan for Distribution of Seeds and Fertilizers Input Kits at Subsidised Rates to Scheduled Caste Cultivators",
+   "n": 451
+  },
+  {
+   "question_id": "69",
+   "ask": "my crops were destroyed by rain",
+   "name": "Krishak Utpadak Kshati Sahayata Yojana",
+   "repeat": 836,
+   "n": 452
+  },
+  {
+   "question_id": "F46",
+   "ask": "I am a 24 year old man in Bihar, SC, unemployed, family income 90000 a year. Which schemes am I eligible for?",
+   "name": "Antarjatiye Vivah Protsahan Anudan Yojana",
+   "n": 453
+  },
+  {
+   "question_id": "F44",
+   "ask": "schemes for disabled people in Punjab",
+   "name": "Bebe Nanki Laadli Beti Kalyan Scheme",
+   "n": 454
+  },
+  {
+   "question_id": "F21",
+   "ask": "electric rickshaw schemes",
+   "name": "AICTE - Grant For Augmenting Infrastructure In North Eastern Region",
+   "n": 455
+  },
+  {
+   "question_id": "F46",
+   "ask": "I am a 24 year old man in Bihar, SC, unemployed, family income 90000 a year. Which schemes am I eligible for?",
+   "name": "Pradhan Mantri Dakshta Aur Kushalta Sampann Hitgrahi (PM-DAKSH)",
+   "n": 456
+  },
+  {
+   "question_id": "F38",
+   "ask": "I need money to buy a cow",
+   "name": "Zero Budget Natural Farming",
+   "n": 457
+  },
+  {
+   "question_id": "F7",
+   "ask": "schemes for minorities in Kerala",
+   "name": "Mother Teresa Scholarship",
+   "n": 458
+  },
+  {
+   "question_id": "F34",
+   "ask": "my son is blind and needs help with school",
+   "name": "Award of Scholarship to Differently Abled Person Students",
+   "n": 459
+  },
+  {
+   "question_id": "F3",
+   "ask": "scholarships for girls in Rajasthan",
+   "name": "Economic Help To Tribal Girls For Higher Education (College Level)",
+   "n": 460
+  },
+  {
+   "question_id": "F21",
+   "ask": "electric rickshaw schemes",
+   "name": "Mukhyamantri Gram Parivahan Yojana",
+   "n": 461
+  },
+  {
+   "question_id": "F18",
+   "ask": "poultry farming schemes",
+   "name": "Stipend Scheme For Scheduled Tribes - Poultry Training Stipend",
+   "n": 462
+  },
+  {
+   "question_id": "F38",
+   "ask": "I need money to buy a cow",
+   "name": "Mukhyamantri Sudharit Kamdhenu Scheme",
+   "n": 463
+  },
+  {
+   "question_id": "F4",
+   "ask": "schemes for disabled people in Bihar",
+   "name": "Bihar Shatabdi Asangathit Karyakshetra Kamagaar Evan Shilpakar Samajik Suraksha Yojana: Total Permanent Disability",
+   "n": 464
+  },
+  {
+   "question_id": "F17",
+   "ask": "laptop for students",
+   "name": "Laptop Supply Scheme",
+   "n": 465
+  },
+  {
+   "question_id": "F49",
+   "ask": "I am a 28 year old pregnant woman in Odisha, ST, family income 50000 a year, below poverty line. Which schemes am I eligible for?",
+   "name": "Coffee Development Programme in North Eastern Region: Quality Upgradation / Certification: Supply of Baby Pulpers",
+   "n": 466
+  },
+  {
+   "question_id": "F10",
+   "ask": "schemes for women in Jaipur",
+   "name": "Bicycle Distribution Scheme for Girl Students of Economically Weaker Section",
+   "n": 467
+  },
+  {
+   "question_id": "F46",
+   "ask": "I am a 24 year old man in Bihar, SC, unemployed, family income 90000 a year. Which schemes am I eligible for?",
+   "name": "Indira Gandhi National Old Age Pension Scheme- Bihar",
+   "n": 468
+  },
+  {
+   "question_id": "F18",
+   "ask": "poultry farming schemes",
+   "name": "Stipend Scheme For Poultry Farming Training For Weaker Section",
+   "n": 469
+  },
+  {
+   "question_id": "F50",
+   "ask": "I am a 19 year old disabled student in Uttar Pradesh, female, General category, family income 200000 a year. Which schemes am I eligible for?",
+   "name": "Post Graduate Scholarship for University Rank Holders Scheme",
+   "n": 470
+  },
+  {
+   "question_id": "F14",
+   "ask": "schemes for street vendors",
+   "name": "Financial Assistance to the Fish Vendors Registered with the Directorate of Fisheries to Purchase the Accessories Required for Fish Vending",
+   "n": 471
+  },
+  {
+   "question_id": "F5",
+   "ask": "loan schemes for SC people in Gujarat",
+   "name": "Subsidy Scheme On Establishment Of 40 R.I.R. Birds Unit For Divyang People",
+   "n": 472
+  },
+  {
+   "question_id": "F44",
+   "ask": "schemes for disabled people in Punjab",
+   "name": "Scholarships to Students with Disabilities Scheme",
+   "n": 473
+  },
+  {
+   "question_id": "F22",
+   "ask": "schemes for lawyers",
+   "name": "Assistance to Law Graduates",
+   "n": 474
+  },
+  {
+   "question_id": "F48",
+   "ask": "I am a 38 year old farmer in Gujarat, male, OBC, family income 180000 a year. Which schemes am I eligible for?",
+   "name": "Assistance for Establishment of On farm Storage for Sorting-Grading",
+   "n": 475
+  },
+  {
+   "question_id": "F44",
+   "ask": "schemes for disabled people in Punjab",
+   "name": "Old Age Pension Scheme - Punjab",
+   "n": 476
+  },
+  {
+   "question_id": "F47",
+   "ask": "I am a 62 year old woman in Kerala, General category, widow, family income 70000 a year. Which schemes am I eligible for?",
+   "name": "Educational Assistance to Children of Women Headed Families",
+   "n": 477
+  },
+  {
+   "question_id": "F18",
+   "ask": "poultry farming schemes",
+   "name": "Supply of Kadaknath Chicks on Subsidy",
+   "n": 478
+  },
+  {
+   "question_id": "F34",
+   "ask": "my son is blind and needs help with school",
+   "name": "AICTE – Saksham Scholarship Scheme For Specially-Abled Student (Degree)",
+   "n": 479
+  },
+  {
+   "question_id": "F49",
+   "ask": "I am a 28 year old pregnant woman in Odisha, ST, family income 50000 a year, below poverty line. Which schemes am I eligible for?",
+   "name": "Coffee Development Programme in North Eastern Region: Support for Group Nurseries",
+   "n": 480
+  },
+  {
+   "question_id": "F22",
+   "ask": "schemes for lawyers",
+   "name": "“RAKSHAK PURASKARS’’ Award",
+   "n": 481
+  },
+  {
+   "question_id": "F33",
+   "ask": "I am pregnant and have no money for the hospital",
+   "name": "Free Medical Assistance (Gujarat)",
+   "n": 482
+  },
+  {
+   "question_id": "F16",
+   "ask": "schemes for sanitation workers",
+   "name": "National Action for Mechanised Sanitation Ecosystem (NAMASTE) - \"Emergency Response Sanitation Unit (ERSU) Formation and Functionalisation\"",
+   "n": 483
+  },
+  {
+   "question_id": "F18",
+   "ask": "poultry farming schemes",
+   "name": "Stipend Scheme For Poultry Farming Training For Schedule Caste",
+   "n": 484
+  },
+  {
+   "question_id": "F20",
+   "ask": "schemes for potters",
+   "name": "\"Monthly Grant To Old Crafts Persons (Pension)\" Component of the \"Development of Handicrafts\" Scheme",
+   "n": 485
+  },
+  {
+   "question_id": "F47",
+   "ask": "I am a 62 year old woman in Kerala, General category, widow, family income 70000 a year. Which schemes am I eligible for?",
+   "name": "Jeevanam Self-Employment Scheme To Dependents Of Crime Victims",
+   "n": 486
+  },
+  {
+   "question_id": "F50",
+   "ask": "I am a 19 year old disabled student in Uttar Pradesh, female, General category, family income 200000 a year. Which schemes am I eligible for?",
+   "name": "Divyang Pension Yojana",
+   "n": 487
+  },
+  {
+   "question_id": "F35",
+   "ask": "our house was damaged in a flood",
+   "name": "Advance For Purchase Or Construction Of House (APB&OCWWB)",
+   "n": 488
+  },
+  {
+   "question_id": "22",
+   "ask": "schemes for minorities in Uttar Pradesh",
+   "name": "Pradhan Mantri Virasat ka Samvardhan",
+   "n": 489
+  },
+  {
+   "question_id": "89",
+   "ask": "schemes for journalists",
+   "name": "\"Training in Handicrafts\" Component of the \"Development Of Handicrafts\" Scheme",
+   "repeat": 1282,
+   "n": 490
+  },
+  {
+   "question_id": "12",
+   "ask": "housing schemes in Chhattisgarh",
+   "name": "Indian Community Welfare Fund",
+   "n": 491
+  },
+  {
+   "question_id": "F38",
+   "ask": "I need money to buy a cow",
+   "name": "Scheme to Provide Assistance in Cow Maintenance Expenses to Farmers Practicing Completely Natural Farming Based on Indigenous Cows",
+   "n": 492
+  },
+  {
+   "question_id": "F19",
+   "ask": "help to build a toilet",
+   "name": "Loan based Scheme for Pay and Use Community Toilets",
+   "n": 493
+  },
+  {
+   "question_id": "F18",
+   "ask": "poultry farming schemes",
+   "name": "Scheme for Establishment of Backyard Poultry Units under Mukhya Mantri Antyodaya Parivaar Utthan Yojana",
+   "n": 494
+  },
+  {
+   "question_id": "F19",
+   "ask": "help to build a toilet",
+   "name": "Banglar Awaas Yojana (BAY)",
+   "n": 495
+  },
+  {
+   "question_id": "F50",
+   "ask": "I am a 19 year old disabled student in Uttar Pradesh, female, General category, family income 200000 a year. Which schemes am I eligible for?",
+   "name": "Laxman Award / Rani Laxmi Bai Award Scheme",
+   "n": 496
+  },
+  {
+   "question_id": "F1",
+   "ask": "schemes for widows in Tamil Nadu",
+   "name": "Sathiyavanimuthu Ammaiyar Ninaivu Free Supply of Sewing Machine Scheme",
+   "n": 497
+  },
+  {
+   "question_id": "F2",
+   "ask": "schemes for farmers in Assam",
+   "name": "Integrated Scheme on Agriculture Cooperation",
+   "n": 498
+  },
+  {
+   "question_id": "F44",
+   "ask": "schemes for disabled people in Punjab",
+   "name": "Bed & Breakfast/Homestay Scheme- Punjab",
+   "n": 499
+  },
+  {
+   "question_id": "F7",
+   "ask": "schemes for minorities in Kerala",
+   "name": "Imbichi Bawa Housing Renovation Scheme",
+   "n": 500
+  },
+  {
+   "question_id": "F14",
+   "ask": "schemes for street vendors",
+   "name": "\"In-Plant Training\" Component of the \"Development of Industries\" Scheme",
+   "n": 501
+  },
+  {
+   "question_id": "F18",
+   "ask": "poultry farming schemes",
+   "name": "Subsidy Scheme on Establishment of 25 R.I.R./Kadaknath & 1000 Broiler Bird’s Unit and Stipend for Poultry Farming Training for Scheduled Tribes People of the State",
+   "n": 502
+  },
+  {
+   "question_id": "F49",
+   "ask": "I am a 28 year old pregnant woman in Odisha, ST, family income 50000 a year, below poverty line. Which schemes am I eligible for?",
+   "name": "Coffee Development Programme in North Eastern Region: Water Augmentation",
+   "n": 503
+  },
+  {
+   "question_id": "F6",
+   "ask": "schemes for fishermen in Goa",
+   "name": "Financial Assistance for Purchase of Fuel (Petrol) to the Fishermen for Operation of Out Board Motors",
+   "n": 504
+  },
+  {
+   "question_id": "F47",
+   "ask": "I am a 62 year old woman in Kerala, General category, widow, family income 70000 a year. Which schemes am I eligible for?",
+   "name": "Financial Assistance as Interest Subsidy on Home Loan",
+   "n": 505
+  },
+  {
+   "question_id": "F17",
+   "ask": "laptop for students",
+   "name": "Sanction of Laptops - Andhra Pradesh",
+   "n": 506
+  },
+  {
+   "question_id": "F34",
+   "ask": "my son is blind and needs help with school",
+   "name": "Pre Matric Scholarship For Scheduled Tribe Students",
+   "n": 507
+  },
+  {
+   "question_id": "F34",
+   "ask": "my son is blind and needs help with school",
+   "name": "Educational Assistance (Scheme for the Pre-Matric and Post-Matric Scholarship to Children of Construction Workers Registered with the MBOCWWB)",
+   "n": 508
+  },
+  {
+   "question_id": "F1",
+   "ask": "schemes for widows in Tamil Nadu",
+   "name": "Government Service Home - Tamil Nadu",
+   "n": 509
+  },
+  {
+   "question_id": "F13",
+   "ask": "tractor subsidy",
+   "name": "AGR 3 (Farm Mechanization) Scheme For ST Farmers",
+   "n": 510
+  },
+  {
+   "question_id": "F48",
+   "ask": "I am a 38 year old farmer in Gujarat, male, OBC, family income 180000 a year. Which schemes am I eligible for?",
+   "name": "National Mission for Sustainable Agriculture - Reinforced Area Development",
+   "n": 511
+  },
+  {
+   "question_id": "F50",
+   "ask": "I am a 19 year old disabled student in Uttar Pradesh, female, General category, family income 200000 a year. Which schemes am I eligible for?",
+   "name": "Laxman Award / Rani Laxmi Bai Award Scheme- Differently-abled and Posthumously",
+   "n": 512
+  },
+  {
+   "question_id": "F2",
+   "ask": "schemes for farmers in Assam",
+   "name": "Mukhya Mantri Krishi Sa Sajuli Yozana - Assam",
+   "n": 513
+  },
+  {
+   "question_id": "F15",
+   "ask": "drip irrigation schemes",
+   "name": "Development Support for Coffee in Traditional Areas: Water Augmentation",
+   "n": 514
+  },
+  {
+   "question_id": "F46",
+   "ask": "I am a 24 year old man in Bihar, SC, unemployed, family income 90000 a year. Which schemes am I eligible for?",
+   "name": "Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom: Export Oriented Production:Large Cardamom Replanting/New planting (Ha)",
+   "n": 515
+  },
+  {
+   "question_id": "F8",
+   "ask": "health schemes for children in Odisha",
+   "name": "Mukhyamantri Sampoorna Pushti Yojana: Purna Aahaara for Children (6 months - 5 years)",
+   "n": 516
+  },
+  {
+   "question_id": "F50",
+   "ask": "I am a 19 year old disabled student in Uttar Pradesh, female, General category, family income 200000 a year. Which schemes am I eligible for?",
+   "name": "AICTE – Mitacs Globalink Research Internship (GRI) Scheme",
+   "n": 517
+  },
+  {
+   "question_id": "F49",
+   "ask": "I am a 28 year old pregnant woman in Odisha, ST, family income 50000 a year, below poverty line. Which schemes am I eligible for?",
+   "name": "Coffee Development Programme in North Eastern Region: Expansion of Coffee",
+   "n": 518
+  },
+  {
+   "question_id": "98",
+   "ask": "I am a 45 year old farmer in Madhya Pradesh, male, General category, family income 200000 a year. Which schemes am I eligible for?",
+   "name": "Agricultural Marketing Infrastructure",
+   "n": 519
+  },
+  {
+   "question_id": "F35",
+   "ask": "our house was damaged in a flood",
+   "name": "Aawasiy Suvidha 1 – Indralok Aawasiy Yojana (Group Housing)",
+   "n": 520
+  },
+  {
+   "question_id": "F17",
+   "ask": "laptop for students",
+   "name": "Biju Yuva Sashaktikaran Yojana",
+   "n": 521
+  },
+  {
+   "question_id": "F47",
+   "ask": "I am a 62 year old woman in Kerala, General category, widow, family income 70000 a year. Which schemes am I eligible for?",
+   "name": "Self-Employment loan scheme for Minority Widows, Divorcees / Abandoned Women",
+   "n": 522
+  },
+  {
+   "question_id": "F9",
+   "ask": "schemes for students in Pune",
+   "name": "Educational Assistance for Government Recognised Diploma Courses",
+   "n": 523
+  },
+  {
+   "question_id": "22",
+   "ask": "schemes for minorities in Uttar Pradesh",
+   "name": "Padho Pardesh",
+   "n": 524
+  },
+  {
+   "question_id": "97",
+   "ask": "I am a 20 year old SC woman in Tamil Nadu, student, family income 150000 a year. Which schemes am I eligible for?",
+   "name": "Child Adoption - Tamil Nadu",
+   "repeat": 807,
+   "n": 525
+  },
+  {
+   "question_id": "F13",
+   "ask": "tractor subsidy",
+   "name": "\"Input Assistance to Farmers for Taking up Fish Farming in Farm Ponds\" Component of the \"Mukhyamantri Maschyajibi Kalyan Yojana\" Scheme",
+   "n": 526
+  },
+  {
+   "question_id": "F48",
+   "ask": "I am a 38 year old farmer in Gujarat, male, OBC, family income 180000 a year. Which schemes am I eligible for?",
+   "name": "Sardar Patel Agriculture Research Award",
+   "n": 527
+  },
+  {
+   "question_id": "F47",
+   "ask": "I am a 62 year old woman in Kerala, General category, widow, family income 70000 a year. Which schemes am I eligible for?",
+   "name": "Snehayanam Scheme For Mothers Of Persons With Special Needs",
+   "n": 528
+  },
+  {
+   "question_id": "F17",
+   "ask": "laptop for students",
+   "name": "Interest Free Loan Scheme To Teachers For The Purchase Of Laptops",
+   "n": 529
+  },
+  {
+   "question_id": "F13",
+   "ask": "tractor subsidy",
+   "name": "\"Subsidy for Cultivation of Fodder Crops\" Component of the \"Crop Production Technology\" Scheme",
+   "n": 530
+  },
+  {
+   "question_id": "F3",
+   "ask": "scholarships for girls in Rajasthan",
+   "name": "Incentive To Girls",
+   "n": 531
+  },
+  {
+   "question_id": "F10",
+   "ask": "schemes for women in Jaipur",
+   "name": "Distance Education Scheme for Girls",
+   "n": 532
+  },
+  {
+   "question_id": "F37",
+   "ask": "I am a single mother with two children",
+   "name": "Government Service Home - Tamil Nadu",
+   "n": 533
+  },
+  {
+   "question_id": "F35",
+   "ask": "our house was damaged in a flood",
+   "name": "Assistance for Damage to Agricultural Land and Other Losses",
+   "n": 534
+  },
+  {
+   "question_id": "F50",
+   "ask": "I am a 19 year old disabled student in Uttar Pradesh, female, General category, family income 200000 a year. Which schemes am I eligible for?",
+   "name": "Shop Construction/Shop Operation Scheme For Rehabilitation Of PwDs",
+   "n": 535
+  },
+  {
+   "question_id": "F6",
+   "ask": "schemes for fishermen in Goa",
+   "name": "Natural Calamity Relief to Fishermen of State",
+   "n": 536
+  },
+  {
+   "question_id": "F35",
+   "ask": "our house was damaged in a flood",
+   "name": "Agricultural Investment Grant (in Case of Crop Damage of 33% or More)",
+   "n": 537
+  },
+  {
+   "question_id": "99",
+   "ask": "I am a 35 year old widow in Karnataka, ST, family income 60000 a year. Which schemes am I eligible for?",
+   "name": "Mahatma Gandhi National Rural Employment Guarantee Act",
+   "n": 538
+  },
+  {
+   "question_id": "4",
+   "ask": "schemes for disabled people in Tamil Nadu",
+   "name": "Assistance For Delivery / Miscarriage Of Pregnancy / Termination Of Pregnancy To Female Differently Abled Person",
+   "repeat": 1477,
+   "n": 539
+  },
+  {
+   "question_id": "F14",
+   "ask": "schemes for street vendors",
+   "name": "Car Loan Scheme",
+   "n": 540
+  },
+  {
+   "question_id": "F22",
+   "ask": "schemes for lawyers",
+   "name": "Goa Village & Municipal Child Committee Grants And Awards Scheme",
+   "n": 541
+  },
+  {
+   "question_id": "F2",
+   "ask": "schemes for farmers in Assam",
+   "name": "Chief Minister Samagra Gramya Unnayan Yojana",
+   "n": 542
+  },
+  {
+   "question_id": "F50",
+   "ask": "I am a 19 year old disabled student in Uttar Pradesh, female, General category, family income 200000 a year. Which schemes am I eligible for?",
+   "name": "National Scholarship For Post Graduate Studies",
+   "n": 543
+  },
+  {
+   "question_id": "F6",
+   "ask": "schemes for fishermen in Goa",
+   "name": "Craft & Gear (Unit: Boats of Appropriate Sizes Including Nets, Fish & Ice Holding Boxes, Etc.)",
+   "n": 544
+  },
+  {
+   "question_id": "F44",
+   "ask": "schemes for disabled people in Punjab",
+   "name": "Dependent Children Pension Scheme - Punjab",
+   "n": 545
+  },
+  {
+   "question_id": "F47",
+   "ask": "I am a 62 year old woman in Kerala, General category, widow, family income 70000 a year. Which schemes am I eligible for?",
+   "name": "KSCSTE Research Fellowship",
+   "n": 546
+  },
+  {
+   "question_id": "F36",
+   "ask": "I want to learn tailoring",
+   "name": "Vocational Training Of Destitute Women And Adolescent Girls",
+   "n": 547
+  },
+  {
+   "question_id": "F10",
+   "ask": "schemes for women in Jaipur",
+   "name": "Chhatraon Ke Liye Protsahan Rashi",
+   "n": 548
+  },
+  {
+   "question_id": "F4",
+   "ask": "schemes for disabled people in Bihar",
+   "name": "Bihar Startup Policy",
+   "n": 549
+  },
+  {
+   "question_id": "F10",
+   "ask": "schemes for women in Jaipur",
+   "name": "Financial Assistance for the Treatment of Blind, Disabled, Deaf, Dumb, or Mentally Challenged Ex-Servicemen and their Dependents (Wife and Children)",
+   "n": 550
+  },
+  {
+   "question_id": "F19",
+   "ask": "help to build a toilet",
+   "name": "Fair Recreational Activity and Non-Competitive Involvement in Sports Urban Connect Scheme (F.R.A.N.C.I.S Urban Connect Scheme)",
+   "n": 551
+  },
+  {
+   "question_id": "16",
+   "ask": "schemes for unemployed youth in Goa",
+   "name": "Promotion of Tiatr Music",
+   "repeat": 1542,
+   "n": 552
+  },
+  {
+   "question_id": "F14",
+   "ask": "schemes for street vendors",
+   "name": "\"Vocational Training\" Component of the \"Development of Industries\" Scheme",
+   "n": 553
+  },
+  {
+   "question_id": "F10",
+   "ask": "schemes for women in Jaipur",
+   "name": "Financial Assistance Scheme for Dependents of Deceased Journalists and Litterateurs - Rajasthan",
+   "n": 554
+  },
+  {
+   "question_id": "F48",
+   "ask": "I am a 38 year old farmer in Gujarat, male, OBC, family income 180000 a year. Which schemes am I eligible for?",
+   "name": "National Mission on Edible Oil- Oil Palm: Custom Hiring Centre cum Harvester Groups",
+   "n": 555
+  },
+  {
+   "question_id": "F13",
+   "ask": "tractor subsidy",
+   "name": "\"Integrated Farming for Productivity Improvement Scheme\" by the Coconut Development Board",
+   "n": 556
+  },
+  {
+   "question_id": "F3",
+   "ask": "scholarships for girls in Rajasthan",
+   "name": "Kali Bai Bheel Medhavi Chhatra Scooty Scheme",
+   "n": 557
+  },
+  {
+   "question_id": "67",
+   "ask": "my husband died and I have no income",
+   "name": "Post Matric Scholarship Scheme For The Students Belonging To Scheduled Tribe For Studies In India",
+   "repeat": 1195,
+   "n": 558
+  },
+  {
+   "question_id": "F9",
+   "ask": "schemes for students in Pune",
+   "name": "Free Coaching for Students with Disabilities",
+   "n": 559
+  },
+  {
+   "question_id": "F11",
+   "ask": "pension schemes in Lucknow",
+   "name": "Employees' Pension Scheme",
+   "n": 560
+  },
+  {
+   "question_id": "F19",
+   "ask": "help to build a toilet",
+   "name": "Bihar State Madarsa Strengthening Scheme",
+   "n": 561
+  },
+  {
+   "question_id": "F38",
+   "ask": "I need money to buy a cow",
+   "name": "Mukhyamantri Pragatishil Pashupalak Protsahan Yojana",
+   "n": 562
+  },
+  {
+   "question_id": "F34",
+   "ask": "my son is blind and needs help with school",
+   "name": "Scholarship To Son And Daughter Of Differently Abled Persons",
+   "n": 563
+  },
+  {
+   "question_id": "22",
+   "ask": "schemes for minorities in Uttar Pradesh",
+   "name": "Coaching Schemes For Sc/st/obc (non-creamy Layer) & Minority Students For Universities",
+   "n": 564
+  },
+  {
+   "question_id": "F10",
+   "ask": "schemes for women in Jaipur",
+   "name": "Assistance to Persons with Disabilities for Purchase/Fitting of Artificial Limbs/Appliances",
+   "n": 565
+  },
+  {
+   "question_id": "97",
+   "ask": "I am a 20 year old SC woman in Tamil Nadu, student, family income 150000 a year. Which schemes am I eligible for?",
+   "name": "Mahatma Gandhi National Rural Employment Guarantee Act",
+   "n": 566
+  },
+  {
+   "question_id": "F6",
+   "ask": "schemes for fishermen in Goa",
+   "name": "Financial Assistance for Purchase of Stake Net and its Accessories",
+   "n": 567
+  },
+  {
+   "question_id": "97",
+   "ask": "I am a 20 year old SC woman in Tamil Nadu, student, family income 150000 a year. Which schemes am I eligible for?",
+   "name": "Adi Dravidar and Tribal Welfare Department: Scholarship-Public Examination Fee for 10th and 12th Std",
+   "repeat": 1252,
+   "n": 568
+  },
+  {
+   "question_id": "1",
+   "ask": "schemes for students in Odisha",
+   "name": "Krishi Vidya Nidhi Yojana",
+   "repeat": 934,
+   "n": 569
+  },
+  {
+   "question_id": "F19",
+   "ask": "help to build a toilet",
+   "name": "Deen Dayal Upadhyaya Grah Aawas (Home-Stay) Vikas Yojana",
+   "n": 570
+  },
+  {
+   "question_id": "F9",
+   "ask": "schemes for students in Pune",
+   "name": "Educational Assistance to the 10th to 12th Students",
+   "n": 571
+  },
+  {
+   "question_id": "F2",
+   "ask": "schemes for farmers in Assam",
+   "name": "Price Support Scheme",
+   "n": 572
+  },
+  {
+   "question_id": "F7",
+   "ask": "schemes for minorities in Kerala",
+   "name": "Entrepreneurship Development by SC & ST Women in Science Technology Engineering Mathematics",
+   "n": 573
+  },
+  {
+   "question_id": "F10",
+   "ask": "schemes for women in Jaipur",
+   "name": "Rajasthan Chief Minister's Relief Fund - Accident Assistance",
+   "n": 574
+  },
+  {
+   "question_id": "F18",
+   "ask": "poultry farming schemes",
+   "name": "Meghalaya Poultry Farming Scheme",
+   "n": 575
+  },
+  {
+   "question_id": "F44",
+   "ask": "schemes for disabled people in Punjab",
+   "name": "Widow / Destitute Women Pension Scheme - Punjab",
+   "n": 576
+  },
+  {
+   "question_id": "98",
+   "ask": "I am a 45 year old farmer in Madhya Pradesh, male, General category, family income 200000 a year. Which schemes am I eligible for?",
+   "name": "Motor Vehicle Driver-Conductor Welfare Scheme- Maternity Assistance",
+   "repeat": 498,
+   "n": 577
+  },
+  {
+   "question_id": "F11",
+   "ask": "pension schemes in Lucknow",
+   "name": "Divyang Pension Yojana",
+   "n": 578
+  },
+  {
+   "question_id": "67",
+   "ask": "my husband died and I have no income",
+   "name": "Assistance for Daughter's Marriage",
+   "repeat": 918,
+   "n": 579
+  },
+  {
+   "question_id": "F50",
+   "ask": "I am a 19 year old disabled student in Uttar Pradesh, female, General category, family income 200000 a year. Which schemes am I eligible for?",
+   "name": "General Pre Matric Scholarship-Uttar Pradesh",
+   "n": 580
+  },
+  {
+   "question_id": "F34",
+   "ask": "my son is blind and needs help with school",
+   "name": "AICTE – Saksham Scholarship Scheme For Specially-Abled Student (Diploma)",
+   "n": 581
+  },
+  {
+   "question_id": "F46",
+   "ask": "I am a 24 year old man in Bihar, SC, unemployed, family income 90000 a year. Which schemes am I eligible for?",
+   "name": "Mukhyamantri Vridhjan Pension Yojna",
+   "n": 582
+  },
+  {
+   "question_id": "F2",
+   "ask": "schemes for farmers in Assam",
+   "name": "Mukhya Mantrir Eti koli duti paat",
+   "n": 583
+  },
+  {
+   "question_id": "F5",
+   "ask": "loan schemes for SC people in Gujarat",
+   "name": "Mobile Food Court Van (DAADC)",
+   "n": 584
+  },
+  {
+   "question_id": "F33",
+   "ask": "I am pregnant and have no money for the hospital",
+   "name": "District Central Cooperative Banks and through its Branches: For Maternity Loan through Self Help Groups",
+   "n": 585
+  },
+  {
+   "question_id": "F45",
+   "ask": "schemes for girl students in Assam",
+   "name": "Financial Incentive to SC Meritorious Girls Students",
+   "n": 586
+  },
+  {
+   "question_id": "F50",
+   "ask": "I am a 19 year old disabled student in Uttar Pradesh, female, General category, family income 200000 a year. Which schemes am I eligible for?",
+   "name": "CBSE Merit Scholarship Scheme For Single Girl Child",
+   "n": 587
+  },
+  {
+   "question_id": "F48",
+   "ask": "I am a 38 year old farmer in Gujarat, male, OBC, family income 180000 a year. Which schemes am I eligible for?",
+   "name": "Assistance for Area Expansion in Fruit crops",
+   "n": 588
+  },
+  {
+   "question_id": "F18",
+   "ask": "poultry farming schemes",
+   "name": "Establishment of Small Scale Poultry Unit (Layer) for livestock owner of Daman & Diu",
+   "n": 589
+  },
+  {
+   "question_id": "F13",
+   "ask": "tractor subsidy",
+   "name": "\"Sugarcane Nursery Premium\" Sub-Scheme of the \"Crop Production Technology\" Scheme",
+   "n": 590
+  },
+  {
+   "question_id": "F33",
+   "ask": "I am pregnant and have no money for the hospital",
+   "name": "Grant of Financial Assistance to Poor Scheduled Caste Pregnant & Lactating Women",
+   "n": 591
+  },
+  {
+   "question_id": "22",
+   "ask": "schemes for minorities in Uttar Pradesh",
+   "name": "Begum Hazrat Mahal National Scholarship Program",
+   "n": 592
+  },
+  {
+   "question_id": "F49",
+   "ask": "I am a 28 year old pregnant woman in Odisha, ST, family income 50000 a year, below poverty line. Which schemes am I eligible for?",
+   "name": "Pradhan Mantri Garib Kalyan Anna Yojana",
+   "n": 593
+  },
+  {
+   "question_id": "89",
+   "ask": "schemes for journalists",
+   "name": "Pension Scheme for the Journalists",
+   "n": 594
+  },
+  {
+   "question_id": "F36",
+   "ask": "I want to learn tailoring",
+   "name": "Distribution of Sewing Machines at Free of Cost",
+   "n": 595
+  },
+  {
+   "question_id": "22",
+   "ask": "schemes for minorities in Uttar Pradesh",
+   "name": "Maulana Azad National Fellowship For Minority Students",
+   "n": 596
+  },
+  {
+   "question_id": "F2",
+   "ask": "schemes for farmers in Assam",
+   "name": "Swanirbhar Naari",
+   "n": 597
+  },
+  {
+   "question_id": "17",
+   "ask": "subsidy schemes for farmers in Telangana",
+   "name": "Fatal Accident Relief - Telangana",
+   "repeat": 1504,
+   "n": 598
+  },
+  {
+   "question_id": "F14",
+   "ask": "schemes for street vendors",
+   "name": "PM Street Vendor’s AtmaNirbhar Nidhi (PM SVANidhi)",
+   "n": 599
+  },
+  {
+   "question_id": "F13",
+   "ask": "tractor subsidy",
+   "name": "Chief Minister Samagra Gramya Unnayan Yojana",
+   "n": 600
+  },
+  {
+   "question_id": "F4",
+   "ask": "schemes for disabled people in Bihar",
+   "name": "Chief Minister Nari Shakti Yojana",
+   "n": 601
+  },
+  {
+   "question_id": "F4",
+   "ask": "schemes for disabled people in Bihar",
+   "name": "Chief Minister Divyangjan Empowerment Scheme (Sambal)",
+   "n": 602
+  },
+  {
+   "question_id": "F10",
+   "ask": "schemes for women in Jaipur",
+   "name": "Financial Assistance Scheme for Journalists and Litterateurs - Rajasthan",
+   "n": 603
+  },
+  {
+   "question_id": "F15",
+   "ask": "drip irrigation schemes",
+   "name": "Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom: Small Cardamom Irrigation Land Development : Irrigation equipment (Nos.)",
+   "n": 604
+  },
+  {
+   "question_id": "F17",
+   "ask": "laptop for students",
+   "name": "Chhattisgarh Yuva Suchna Kranti Yojana",
+   "n": 605
+  },
+  {
+   "question_id": "F14",
+   "ask": "schemes for street vendors",
+   "name": "Scheme for Purchase of Paddy Harvesting Machine",
+   "n": 606
+  },
+  {
+   "question_id": "F22",
+   "ask": "schemes for lawyers",
+   "name": "Grant of Stipend to Junior Advocates Scheme",
+   "n": 607
+  },
+  {
+   "question_id": "F10",
+   "ask": "schemes for women in Jaipur",
+   "name": "Financial Help On Death Of Family Head",
+   "n": 608
+  },
+  {
+   "question_id": "F48",
+   "ask": "I am a 38 year old farmer in Gujarat, male, OBC, family income 180000 a year. Which schemes am I eligible for?",
+   "name": "PM-YASASVI: Top Class College Education for OBC, EBC and DNT Students",
+   "n": 609
+  },
+  {
+   "question_id": "F21",
+   "ask": "electric rickshaw schemes",
+   "name": "\"Infrastructure Subsidy\" under \"Motivation of Entrepreneurs to Start Industries and Fiscal Assistance to Industries\"",
+   "n": 610
+  },
+  {
+   "question_id": "F15",
+   "ask": "drip irrigation schemes",
+   "name": "Arka Vertical Garden",
+   "n": 611
+  },
+  {
+   "question_id": "81",
+   "ask": "schemes for disabled people in Delhi (pension or other)",
+   "name": "Ex-gratia Payment for the Construction Workers",
+   "repeat": 1617,
+   "n": 612
+  },
+  {
+   "question_id": "74",
+   "ask": "shcemes for farmrs in Gujrat",
+   "name": "A Program to Provide 90 Percent Assistance in Planting Material of Horticultural Fruit Crops",
+   "repeat": 420,
+   "n": 613
+  },
+  {
+   "question_id": "F48",
+   "ask": "I am a 38 year old farmer in Gujarat, male, OBC, family income 180000 a year. Which schemes am I eligible for?",
+   "name": "Subsidy Scheme For Establishment Of Goat Unit (10+1) For Scheduled Caste People",
+   "n": 614
+  },
+  {
+   "question_id": "F22",
+   "ask": "schemes for lawyers",
+   "name": "Saksham Scheme for Backward Classes",
+   "n": 615
+  },
+  {
+   "question_id": "F7",
+   "ask": "schemes for minorities in Kerala",
+   "name": "Scheme for Promoting Young Talents in Science-II",
+   "n": 616
+  },
+  {
+   "question_id": "F9",
+   "ask": "schemes for students in Pune",
+   "name": "Educational Assistance to the Children Studying in 1st to 7th and 8th to 10th Class",
+   "n": 617
+  },
+  {
+   "question_id": "F17",
+   "ask": "laptop for students",
+   "name": "Bihar Student Credit Card Scheme",
+   "n": 618
+  },
+  {
+   "question_id": "F50",
+   "ask": "I am a 19 year old disabled student in Uttar Pradesh, female, General category, family income 200000 a year. Which schemes am I eligible for?",
+   "name": "Mahatma Gandhi National Rural Employment Guarantee Act",
+   "n": 619
+  },
+  {
+   "question_id": "F36",
+   "ask": "I want to learn tailoring",
+   "name": "Advanced Vocational Training Scheme",
+   "n": 620
+  },
+  {
+   "question_id": "F11",
+   "ask": "pension schemes in Lucknow",
+   "name": "Atal Awasiya Vidyala Yojana",
+   "n": 621
+  },
+  {
+   "question_id": "70",
+   "ask": "I want to study but my parents can't afford college",
+   "name": "Post Matric College Scholarship (Scheduled Caste)",
+   "n": 622
+  },
+  {
+   "question_id": "F44",
+   "ask": "schemes for disabled people in Punjab",
+   "name": "Direct Lending Scheme",
+   "n": 623
+  },
+  {
+   "question_id": "F33",
+   "ask": "I am pregnant and have no money for the hospital",
+   "name": "Maternity Assistance Scheme (GBOCWWB)",
+   "n": 624
+  },
+  {
+   "question_id": "F44",
+   "ask": "schemes for disabled people in Punjab",
+   "name": "Scheme of Pension for Eminent Sports Persons",
+   "n": 625
+  },
+  {
+   "question_id": "F48",
+   "ask": "I am a 38 year old farmer in Gujarat, male, OBC, family income 180000 a year. Which schemes am I eligible for?",
+   "name": "Educational Loan Scheme (GMFDC)",
+   "n": 626
+  },
+  {
+   "question_id": "F14",
+   "ask": "schemes for street vendors",
+   "name": "Aatmanirbhar Gujarat Scheme for assistance to Large Industries and Thrust Sector: Assistance of Interest Subsidy",
+   "n": 627
+  },
+  {
+   "question_id": "F20",
+   "ask": "schemes for potters",
+   "name": "Tool Assistance Scheme for Pottery Artisans",
+   "n": 628
+  },
+  {
+   "question_id": "F15",
+   "ask": "drip irrigation schemes",
+   "name": "National Mission on Edible Oil- Oil Palm: Drip Irrigation",
+   "n": 629
+  },
+  {
+   "question_id": "F50",
+   "ask": "I am a 19 year old disabled student in Uttar Pradesh, female, General category, family income 200000 a year. Which schemes am I eligible for?",
+   "name": "National Overseas Scholarship For Students With Disabilities",
+   "n": 630
+  },
+  {
+   "question_id": "5",
+   "ask": "pension schemes in Punjab",
+   "name": "Scheme of Pension for Eminent Sports Persons",
+   "repeat": 176,
+   "n": 631
+  },
+  {
+   "question_id": "F14",
+   "ask": "schemes for street vendors",
+   "name": "Mukhyamantri Gramin Street Vendor Rin Yojana",
+   "n": 632
+  },
+  {
+   "question_id": "F6",
+   "ask": "schemes for fishermen in Goa",
+   "name": "Financial Assistance for Registered Fishermen Society",
+   "n": 633
+  },
+  {
+   "question_id": "F35",
+   "ask": "our house was damaged in a flood",
+   "name": "\"Protected Cultivation\" Component of \"Establishment of New Gardens (Area Expansion)\" Scheme",
+   "n": 634
+  },
+  {
+   "question_id": "F14",
+   "ask": "schemes for street vendors",
+   "name": "The Wired Internet Scheme for Information and Communication Technology Laboratory in Schools in the State of Goa",
+   "n": 635
+  },
+  {
+   "question_id": "F6",
+   "ask": "schemes for fishermen in Goa",
+   "name": "Financial Assistance to Brackish Water Aquaculture Farms",
+   "n": 636
+  },
+  {
+   "question_id": "F34",
+   "ask": "my son is blind and needs help with school",
+   "name": "Dattopant Thengadi Artisan Interest Subsidy Scheme",
+   "n": 637
+  },
+  {
+   "question_id": "F38",
+   "ask": "I need money to buy a cow",
+   "name": "Feed The Seed",
+   "n": 638
+  },
+  {
+   "question_id": "F18",
+   "ask": "poultry farming schemes",
+   "name": "Him Kukkut Palan Yojna",
+   "n": 639
+  },
+  {
+   "question_id": "70",
+   "ask": "I want to study but my parents can't afford college",
+   "name": "National Water Awards",
+   "repeat": 437,
+   "n": 640
+  },
+  {
+   "question_id": "F3",
+   "ask": "scholarships for girls in Rajasthan",
+   "name": "Schedule Caste Pre-Metric Scholarship Class 06 To 08",
+   "n": 641
+  },
+  {
+   "question_id": "F13",
+   "ask": "tractor subsidy",
+   "name": "Providing Mini Tractor and its Sub Parts to the Self Help Group of Scheduled Castes",
+   "n": 642
+  },
+  {
+   "question_id": "F21",
+   "ask": "electric rickshaw schemes",
+   "name": "Annual Tour to the Differently Abled Persons",
+   "n": 643
+  },
+  {
+   "question_id": "F13",
+   "ask": "tractor subsidy",
+   "name": "AGR 2 (Farm Mechanization) Scheme Of Farmers Other Than SC/ST",
+   "n": 644
+  },
+  {
+   "question_id": "F8",
+   "ask": "health schemes for children in Odisha",
+   "name": "Aama Kuni Pilaa",
+   "n": 645
+  },
+  {
+   "question_id": "F47",
+   "ask": "I am a 62 year old woman in Kerala, General category, widow, family income 70000 a year. Which schemes am I eligible for?",
+   "name": "Indira Gandhi National Widow Pension Scheme",
+   "n": 646
+  },
+  {
+   "question_id": "73",
+   "ask": "I want to open a small shop but have no money",
+   "name": "Term Loan under NSKFDC- Haryana",
+   "repeat": 373,
+   "n": 647
+  },
+  {
+   "question_id": "F15",
+   "ask": "drip irrigation schemes",
+   "name": "Balram Talab Yojana",
+   "n": 648
+  },
+  {
+   "question_id": "F37",
+   "ask": "I am a single mother with two children",
+   "name": "Free Supply of Note Books to the Children of Poor Widows",
+   "n": 649
+  },
+  {
+   "question_id": "28",
+   "ask": "central schemes for entrepreneurs",
+   "name": "Stand-Up India",
+   "n": 650
+  },
+  {
+   "question_id": "F49",
+   "ask": "I am a 28 year old pregnant woman in Odisha, ST, family income 50000 a year, below poverty line. Which schemes am I eligible for?",
+   "name": "Pradhan Mantri Surakshit Matritva Abhiyan",
+   "n": 651
+  },
+  {
+   "question_id": "F14",
+   "ask": "schemes for street vendors",
+   "name": "6% Interest Subsidy on Loans taken through Banks up to a Limit of Rs.5 Lakh for Self-Employment",
+   "n": 652
+  },
+  {
+   "question_id": "F15",
+   "ask": "drip irrigation schemes",
+   "name": "Horticulture Mission for North Eastern Hill Scheme- Meghalaya",
+   "n": 653
+  },
+  {
+   "question_id": "F37",
+   "ask": "I am a single mother with two children",
+   "name": "Chief Minister Kanya Utthan Yojana",
+   "n": 654
+  },
+  {
+   "question_id": "F10",
+   "ask": "schemes for women in Jaipur",
+   "name": "Devnarayan Chhatra Cycle Scheme",
+   "n": 655
+  },
+  {
+   "question_id": "F35",
+   "ask": "our house was damaged in a flood",
+   "name": "Krishak Utpadak Kshati Sahayata Yojana",
+   "n": 656
+  },
+  {
+   "question_id": "F22",
+   "ask": "schemes for lawyers",
+   "name": "Assistance to Voluntary Organisations for Promotion of the Official Languages in the Field of Law",
+   "n": 657
+  },
+  {
+   "question_id": "F12",
+   "ask": "schemes for fishermen in Visakhapatnam",
+   "name": "Pradhan Mantri Matsya Kisan Samridhi Sah-yojana (PM-MKSSY): COMPONENT 1B: One-Time Incentive for the Adoption of Aquaculture Insurance",
+   "n": 658
+  },
+  {
+   "question_id": "F35",
+   "ask": "our house was damaged in a flood",
+   "name": "Krishi Input Anudan Yojana",
+   "n": 659
+  },
+  {
+   "question_id": "F37",
+   "ask": "I am a single mother with two children",
+   "name": "Gopabandhu Sikhya Sahayata Yojana",
+   "n": 660
+  },
+  {
+   "question_id": "F22",
+   "ask": "schemes for lawyers",
+   "name": "Dr. P. G. Solanki Scheme for Stipend to Scheduled Caste Lawyers",
+   "n": 661
+  },
+  {
+   "question_id": "F38",
+   "ask": "I need money to buy a cow",
+   "name": "Maintenance Of Pregnant Desi Indigenous Cows Ration For BPL Families",
+   "n": 662
+  },
+  {
+   "question_id": "F16",
+   "ask": "schemes for sanitation workers",
+   "name": "Safai Karmakar Hetu Aavashyak Upakaran Sahayata Yojana",
+   "n": 663
+  },
+  {
+   "question_id": "F44",
+   "ask": "schemes for disabled people in Punjab",
+   "name": "Balri Birth Gift Scheme (P.B.O.C.W.W.B)",
+   "n": 664
+  },
+  {
+   "question_id": "F21",
+   "ask": "electric rickshaw schemes",
+   "name": "National Food Security Scheme (Priority Households - White Ration Card) - Uttarakhand",
+   "n": 665
+  },
+  {
+   "question_id": "20",
+   "ask": "sports schemes in Manipur",
+   "name": "Startup Manipur",
+   "repeat": 218,
+   "n": 666
+  },
+  {
+   "question_id": "F19",
+   "ask": "help to build a toilet",
+   "name": "Financial Assistance For Cultural Activities In Performing Arts For Building Grants Including Studio Theatres",
+   "n": 667
+  },
+  {
+   "question_id": "F50",
+   "ask": "I am a 19 year old disabled student in Uttar Pradesh, female, General category, family income 200000 a year. Which schemes am I eligible for?",
+   "name": "Pragati Scholarship Scheme For Girl Students (Technical Diploma)",
+   "n": 668
+  },
+  {
+   "question_id": "12",
+   "ask": "housing schemes in Chhattisgarh",
+   "name": "Credit Linked Subsidy Scheme for Middle Income Group",
+   "n": 669
+  },
+  {
+   "question_id": "70",
+   "ask": "I want to study but my parents can't afford college",
+   "name": "Scheme of Development Assistance to Colleges for the Construction of Buildings",
+   "n": 670
+  },
+  {
+   "question_id": "85",
+   "ask": "hearing aid assistance",
+   "name": "Financial Assistance For Aids And Appliances For Disabled Persons",
+   "repeat": 493,
+   "n": 671
+  },
+  {
+   "question_id": "22",
+   "ask": "schemes for minorities in Uttar Pradesh",
+   "name": "Education Loan Scheme of NMDFC",
+   "n": 672
+  },
+  {
+   "question_id": "F35",
+   "ask": "our house was damaged in a flood",
+   "name": "Advance for Purchase or Construction of House (GBOCWWB)",
+   "n": 673
+  },
+  {
+   "question_id": "F19",
+   "ask": "help to build a toilet",
+   "name": "Financial Assistance for Construction of Toilet (UKBOCWWB)",
+   "n": 674
+  },
+  {
+   "question_id": "F6",
+   "ask": "schemes for fishermen in Goa",
+   "name": "Financial Assistance To Fishermen For Purchase of Fisheries Requisites (Gill Net/ River Gill Net with Accessories)",
+   "n": 675
+  },
+  {
+   "question_id": "F49",
+   "ask": "I am a 28 year old pregnant woman in Odisha, ST, family income 50000 a year, below poverty line. Which schemes am I eligible for?",
+   "name": "Women Scientist Scheme-C",
+   "n": 676
+  },
+  {
+   "question_id": "F5",
+   "ask": "loan schemes for SC people in Gujarat",
+   "name": "Loan for Small Businesses (DAADC)",
+   "n": 677
+  },
+  {
+   "question_id": "F50",
+   "ask": "I am a 19 year old disabled student in Uttar Pradesh, female, General category, family income 200000 a year. Which schemes am I eligible for?",
+   "name": "Post Matric Scholarship Students With Disabilities",
+   "n": 678
+  },
+  {
+   "question_id": "F48",
+   "ask": "I am a 38 year old farmer in Gujarat, male, OBC, family income 180000 a year. Which schemes am I eligible for?",
+   "name": "Pradhan Mantri Kisan Maandhan Yojana",
+   "n": 679
+  },
+  {
+   "question_id": "70",
+   "ask": "I want to study but my parents can't afford college",
+   "name": "RIMC Scholarship (Military Scholarship)",
+   "n": 680
+  },
+  {
+   "question_id": "F46",
+   "ask": "I am a 24 year old man in Bihar, SC, unemployed, family income 90000 a year. Which schemes am I eligible for?",
+   "name": "Chief Minister Family Benefit Scheme",
+   "n": 681
+  },
+  {
+   "question_id": "F3",
+   "ask": "scholarships for girls in Rajasthan",
+   "name": "Economic Help To Tribal Girls For Higher Education (Class 11 & 12)",
+   "n": 682
+  },
+  {
+   "question_id": "96",
+   "ask": "I am a 67 year old man in Rajasthan, OBC, family income 80000 a year, below poverty line. Which schemes am I eligible for?",
+   "name": "Health Minister’s Discretionary Grant",
+   "repeat": 494,
+   "n": 683
+  },
+  {
+   "question_id": "F38",
+   "ask": "I need money to buy a cow",
+   "name": "Scheme for Conservation and Development of Indigenous Cattle and Murrah Development",
+   "n": 684
+  },
+  {
+   "question_id": "F50",
+   "ask": "I am a 19 year old disabled student in Uttar Pradesh, female, General category, family income 200000 a year. Which schemes am I eligible for?",
+   "name": "SC/ST Pre Matric Scholarship - Uttar Pradesh",
+   "n": 685
+  },
+  {
+   "question_id": "F48",
+   "ask": "I am a 38 year old farmer in Gujarat, male, OBC, family income 180000 a year. Which schemes am I eligible for?",
+   "name": "Small Scale Lending Scheme (Microfinance)",
+   "n": 686
+  },
+  {
+   "question_id": "F17",
+   "ask": "laptop for students",
+   "name": "Supply Free Laptops to Visually Impaired Students Pursuing Higher Education",
+   "n": 687
+  },
+  {
+   "question_id": "F5",
+   "ask": "loan schemes for SC people in Gujarat",
+   "name": "Dr. P. G. Solanki Scheme for Loan/Assistance to Law Graduates of Scheduled Caste",
+   "n": 688
+  },
+  {
+   "question_id": "74",
+   "ask": "shcemes for farmrs in Gujrat",
+   "name": "AGR-50 Scheme-Assistance To Purchase Tractors",
+   "n": 689
+  },
+  {
+   "question_id": "F13",
+   "ask": "tractor subsidy",
+   "name": "AGR-50 Scheme-Assistance To Purchase Tractors",
+   "n": 690
+  },
+  {
+   "question_id": "F13",
+   "ask": "tractor subsidy",
+   "name": "Primary Cooperative Agriculture and Rural Development Bank: For Tractor Purchase",
+   "n": 691
+  },
+  {
+   "question_id": "F37",
+   "ask": "I am a single mother with two children",
+   "name": "Swasraya Scheme For Parents/Mothers Of Physically Handicapped/Mentally Retarded Persons",
+   "n": 692
+  },
+  {
+   "question_id": "F1",
+   "ask": "schemes for widows in Tamil Nadu",
+   "name": "E.V.R. Maniammaiyar Ninaivu Marriage Assistance Scheme for Daughter’s of Poor Widows: Scheme-I",
+   "n": 693
+  },
+  {
+   "question_id": "F34",
+   "ask": "my son is blind and needs help with school",
+   "name": "Allowance for 100% Blind",
+   "n": 694
+  },
+  {
+   "question_id": "F38",
+   "ask": "I need money to buy a cow",
+   "name": "Maintenance Of Pregnant Desi/Indigenous Cow/Buffalo Ration Scheme For BPL Families Belonging To Scheduled Caste (SC) Category",
+   "n": 695
+  },
+  {
+   "question_id": "F47",
+   "ask": "I am a 62 year old woman in Kerala, General category, widow, family income 70000 a year. Which schemes am I eligible for?",
+   "name": "Mahatma Gandhi National Rural Employment Guarantee Act",
+   "n": 696
+  },
+  {
+   "question_id": "F50",
+   "ask": "I am a 19 year old disabled student in Uttar Pradesh, female, General category, family income 200000 a year. Which schemes am I eligible for?",
+   "name": "AICTE – Saksham Scholarship Scheme For Specially-Abled Student (Degree)",
+   "n": 697
+  },
+  {
+   "question_id": "73",
+   "ask": "I want to open a small shop but have no money",
+   "name": "Preferential Purchase Incentives for Micro and Small Enterprises Scheme",
+   "repeat": 678,
+   "n": 698
+  },
+  {
+   "question_id": "F2",
+   "ask": "schemes for farmers in Assam",
+   "name": "Distribution Of Tractor Unit Under CMSGUY",
+   "n": 699
+  },
+  {
+   "question_id": "F1",
+   "ask": "schemes for widows in Tamil Nadu",
+   "name": "Rural Girls’ Incentive Scheme",
+   "n": 700
+  },
+  {
+   "question_id": "F48",
+   "ask": "I am a 38 year old farmer in Gujarat, male, OBC, family income 180000 a year. Which schemes am I eligible for?",
+   "name": "Small Business Scheme (Gujarat Gopalak Vikas Nigam)",
+   "n": 701
+  },
+  {
+   "question_id": "F15",
+   "ask": "drip irrigation schemes",
+   "name": "To Assist the Farmers for Construction of Community Base Water Tank/Storage Structure for Efficient Use of Water Through Drip Irrigation",
+   "n": 702
+  },
+  {
+   "question_id": "F9",
+   "ask": "schemes for students in Pune",
+   "name": "Student READY (Rural Entrepreneurship Awareness Development Yojana)",
+   "n": 703
+  },
+  {
+   "question_id": "F3",
+   "ask": "scholarships for girls in Rajasthan",
+   "name": "Economic Help To Sahariya Tribal Girl Students (Class 11 And 12)",
+   "n": 704
+  },
+  {
+   "question_id": "F48",
+   "ask": "I am a 38 year old farmer in Gujarat, male, OBC, family income 180000 a year. Which schemes am I eligible for?",
+   "name": "A Program to Provide 90 Percent Assistance in Planting Material of Horticultural Fruit Crops",
+   "n": 705
+  },
+  {
+   "question_id": "F22",
+   "ask": "schemes for lawyers",
+   "name": "Free Legal Aid under the Legal Services Authority Act 1987",
+   "n": 706
+  },
+  {
+   "question_id": "F33",
+   "ask": "I am pregnant and have no money for the hospital",
+   "name": "Pradhan Mantri Surakshit Matritva Abhiyan",
+   "n": 707
+  },
+  {
+   "question_id": "F16",
+   "ask": "schemes for sanitation workers",
+   "name": "Asangathit Karmakar Ke Bachcho Hetu Chhatravriti Yojana",
+   "n": 708
+  }
+ ],
+ "wrong_place": [
+  {
+   "question_id": "F1",
+   "name": "Reimbursement of Tuition Fees for Typewriting and Shorthand Courses for Children of Widows"
+  },
+  {
+   "question_id": "F9",
+   "name": "Award of Adhoc Merit Grant (Special Incentive) to Scheduled Caste Students"
+  },
+  {
+   "question_id": "F9",
+   "name": "BPL Scholarship for College Students"
+  },
+  {
+   "question_id": "F9",
+   "name": "Mukhyamantri Shiksha Alankar Yojana for Students of Economically Weaker Section"
+  },
+  {
+   "question_id": "F9",
+   "name": "Printing and Free Distribution of Sanskrit Textbooks"
+  },
+  {
+   "question_id": "F11",
+   "name": "Family Pension (MBOCWWB)"
+  },
+  {
+   "question_id": "F11",
+   "name": "Family Pension Scheme (UKBOCWWB)"
+  },
+  {
+   "question_id": "F11",
+   "name": "INDIRAMMA Disabled Pension (Urban)"
+  },
+  {
+   "question_id": "F11",
+   "name": "INDIRAMMA Old Age Pension (Urban)"
+  },
+  {
+   "question_id": "F11",
+   "name": "INDIRAMMA Weavers Pension (Urban)"
+  },
+  {
+   "question_id": "F11",
+   "name": "INDIRAMMA Widow Pension (Urban)"
+  },
+  {
+   "question_id": "F11",
+   "name": "Pension to Indigent Sportspersons of Odisha"
+  },
+  {
+   "question_id": "F12",
+   "name": "\"Annual Insurance Premium for Boat Owners\" under \"Financial Assistance for Availing Subsidy Components for the Development of Marine Fisheries\""
+  },
+  {
+   "question_id": "F12",
+   "name": "\"Conversion/Modernisation of Mechanised Fishing Boats for Deep Sea Fishing\" under \"Financial Assistance for Availing Subsidy Components for the Development of Marine Fisheries\""
+  },
+  {
+   "question_id": "F12",
+   "name": "\"Financial Grant for Reactivation of Mechanised Boats\" under \"Financial Assistance for Availing Subsidy Components for the Development of Marine Fisheries\""
+  },
+  {
+   "question_id": "F12",
+   "name": "\"Fishing Ban Period Assistance\" under \"Welfare and Relief for Fishermen During Lean Seasons and Natural Calamities Scheme\""
+  },
+  {
+   "question_id": "F12",
+   "name": "\"Immediate Death Relief Assistance\" under \"Welfare and Relief for Fishermen During Lean Seasons and Natural Calamities Scheme\""
+  },
+  {
+   "question_id": "F12",
+   "name": "\"Subsidy for the Purchase of Fiber-reinforced Plastic Cattamaran/ Vallam/ Wooden Nava/ Marine Plywood Canoe With Nets\" under \"Financial Assistance for Availing Subsidy Components for the Development of Marine Fisheries\""
+  },
+  {
+   "question_id": "F12",
+   "name": "Diesel VAT Relief Scheme for Fishermen"
+  },
+  {
+   "question_id": "F12",
+   "name": "Lean Season Assistance under \"Welfare and Relief for Fishermen During Lean Seasons and Natural Calamities Scheme\""
+  },
+  {
+   "question_id": "F12",
+   "name": "Reimbursement/ Spot Exemption of Sales Tax on High-Speed Diesel Oil"
+  },
+  {
+   "question_id": "F44",
+   "name": "Alpshankhyak Vikas Nidhi"
+  },
+  {
+   "question_id": "F45",
+   "name": "APJ Abdul Kalam Scholarship"
+  },
+  {
+   "question_id": "F45",
+   "name": "Aahar Anudan Yojana"
+  },
+  {
+   "question_id": "F45",
+   "name": "Aapki Beti Hamari Beti"
+  },
+  {
+   "question_id": "F45",
+   "name": "Aapki Beti Yojana"
+  },
+  {
+   "question_id": "F45",
+   "name": "Adi Dravidar and Tribal Welfare Department-Hostels: Special Guides"
+  },
+  {
+   "question_id": "F45",
+   "name": "Annai Teresa Ninaivu Marriage Assistance Scheme for Orphan Girls-I"
+  },
+  {
+   "question_id": "F45",
+   "name": "Annai Teresa Ninaivu Marriage Assistance Scheme for Orphan Girls-II"
+  },
+  {
+   "question_id": "F45",
+   "name": "Ashirwad"
+  },
+  {
+   "question_id": "F45",
+   "name": "Ashramshalas (Grant in Aid)"
+  },
+  {
+   "question_id": "F45",
+   "name": "Attendance Scholarship Scheme for Girl Students with Disabilities of Rural Areas"
+  },
+  {
+   "question_id": "F45",
+   "name": "Bhagyalaxmi Scheme"
+  },
+  {
+   "question_id": "F45",
+   "name": "Dr. Bhim Rao Ambedkar Meritorious Student Award Scheme"
+  },
+  {
+   "question_id": "F45",
+   "name": "Girl Students Health & Hygiene Scheme"
+  },
+  {
+   "question_id": "F45",
+   "name": "Kanya Saksharta Protsahan Yojana (For Scheduled Caste Girls)"
+  },
+  {
+   "question_id": "F45",
+   "name": "Ladli Laxmi Yojana"
+  },
+  {
+   "question_id": "F45",
+   "name": "Mukhyamantri Sampoorna Pushti Yojana: Adolescent Girls Nutrition"
+  },
+  {
+   "question_id": "F45",
+   "name": "Noni Suraksha Yojana"
+  },
+  {
+   "question_id": "F45",
+   "name": "Scholarship for Fatherless Girls"
+  },
+  {
+   "question_id": "F45",
+   "name": "Tripura Scheme For Incentive To Girl Child"
+  },
+  {
+   "question_id": "F46",
+   "name": "Intensive Fisheries Development Programme - Subsidy on Purchase of Fishing Nets (Scheduled Caste)"
+  },
+  {
+   "question_id": "F46",
+   "name": "Old Age Assistance"
+  },
+  {
+   "question_id": "F46",
+   "name": "State Government-Run Old Age and Infirm Homes"
+  },
+  {
+   "question_id": "F46",
+   "name": "Unemployment Allowance"
+  },
+  {
+   "question_id": "F46",
+   "name": "Unemployment Allowance Scheme"
+  },
+  {
+   "question_id": "F47",
+   "name": "Chief Minister Ekal Nari Samman Pension Yojana"
+  },
+  {
+   "question_id": "F47",
+   "name": "Integrated Social Security Scheme - Women In Distress"
+  },
+  {
+   "question_id": "F47",
+   "name": "Mukhya Mantri Vivah Shagun Yojna"
+  },
+  {
+   "question_id": "F48",
+   "name": "Child Adoption - Tamil Nadu"
+  },
+  {
+   "question_id": "F48",
+   "name": "Financial Assistance to SC Students for Pursuing Higher Studies Abroad"
+  },
+  {
+   "question_id": "F48",
+   "name": "INDIRAMMA Old Age Pension (Rural)"
+  },
+  {
+   "question_id": "F48",
+   "name": "State Government-Run Old Age and Infirm Homes"
+  },
+  {
+   "question_id": "F49",
+   "name": "INDIRAMMA Old Age Pension (Rural)"
+  },
+  {
+   "question_id": "F49",
+   "name": "INDIRAMMA Old Age Pension (Urban)"
+  },
+  {
+   "question_id": "F49",
+   "name": "Indira Gandhi National Old Age Pension Scheme- Bihar"
+  },
+  {
+   "question_id": "F49",
+   "name": "Janani Sahayogi Yojana"
+  },
+  {
+   "question_id": "F49",
+   "name": "Madhya Pradesh Janani Suraksha Yojana"
+  },
+  {
+   "question_id": "F49",
+   "name": "Mamta Taruni Abhiyan"
+  },
+  {
+   "question_id": "F49",
+   "name": "NAMO Shree Scheme"
+  },
+  {
+   "question_id": "F49",
+   "name": "Pension Scheme for Craftsmen"
+  },
+  {
+   "question_id": "F50",
+   "name": "Mukhyamantri Covid-19 Bal Seva Yojana"
+  }
+ ]
+}

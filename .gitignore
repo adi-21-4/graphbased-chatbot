@@ -7,3 +7,6 @@ __pycache__/
 # Scheme data: rebuild it with build_schemes.py
 backend/data/
 backend/schemes.json
+
+# Made by evaluation/csv_search.py
+evaluation/schemes.csv

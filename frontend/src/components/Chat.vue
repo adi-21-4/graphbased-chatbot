@@ -60,6 +60,15 @@
           <p class="mt-2 text-soft">Say who you are, where you live or what you need.</p>
           <Composer ref="composer" v-model="question" class="mt-6" v-bind="composerState" @send="ask(question)" @speak="toggleListening" />
 
+          <div class="mt-6 flex flex-col items-start justify-between gap-3 rounded-lg bg-panel p-4 sm:flex-row sm:items-center">
+            <div>
+              <h3 class="font-semibold">Not sure what you can get?</h3>
+              <p class="text-sm text-soft">Answer up to 6 short questions and see the schemes that fit you.</p>
+            </div>
+            <button type="button" class="press h-11 flex-none rounded-md bg-action px-4 font-medium text-on-action hover:bg-action-deep disabled:opacity-50"
+              :disabled="!!loadingId" @click="startCheck()">Check my eligibility</button>
+          </div>
+
           <h3 class="mt-10 text-sm font-medium text-soft">Examples</h3>
           <ul class="mt-2 border-t border-line">
             <li v-for="example in EXAMPLES" :key="example.question" class="border-b border-line">
@@ -78,16 +87,23 @@
         <section class="flex min-w-0 flex-col" :class="hasBoard ? 'w-[40%] flex-none' : 'flex-1'" aria-label="Conversation">
           <div ref="chatWindow" class="scroller flex-1 overflow-y-auto">
             <div ref="messageList" class="mx-auto max-w-3xl space-y-8 px-4 py-6 sm:px-6" aria-live="polite">
-              <ChatMessage v-for="(message, i) in active.messages" :key="`${active.id}-${i}`" :message="message" :busy="!!loadingId"
+              <ChatMessage v-for="(message, i) in active.messages" :key="`${active.id}-${i}`" :message="message" :busy="!!loadingId || !!active.ended"
+                v-show="!(active.ended && message.type === 'form')"
                 :wide="wide" :on-board="message === boardMessage"
-                @ask="ask" @retry="retry" @show="boardIndex = i" />
+                :latest="i === active.messages.length - 1"
+                @ask="ask" @retry="retry" @show="boardIndex = i" @check="startCheck" @checked="checkEligibility" @changed="saveChats" />
               <div v-if="isLoading" role="status">
                 <p class="text-soft">{{ slow ? 'Still working. The first answer can take a minute or two.' : 'Searching the schemes…' }}</p>
                 <Skeleton v-if="!wide" class="mt-4" />
               </div>
             </div>
           </div>
-          <Composer ref="composer" v-model="question" v-bind="composerState" @send="ask(question)" @speak="toggleListening"
+          <div v-if="active.ended" role="status" class="mx-auto flex w-full max-w-3xl flex-wrap items-center gap-2 border-t border-line px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 sm:px-6 sm:pb-5">
+            <p class="mr-auto text-soft">This chat has ended.</p>
+            <button type="button" class="outline-button press" @click="continueChat">Continue it</button>
+            <button type="button" class="press h-11 rounded-md bg-action px-4 font-medium text-on-action hover:bg-action-deep" @click="newChat">New chat</button>
+          </div>
+          <Composer v-else ref="composer" v-model="question" v-bind="composerState" @send="ask(question)" @speak="toggleListening"
             class="mx-auto w-full max-w-3xl px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-2 sm:px-5 sm:pb-5" />
         </section>
 
@@ -96,7 +112,7 @@
             <Skeleton v-if="isLoading" />
             <template v-else>
               <h2 class="mb-4 text-lg font-semibold">{{ boardMessage.schemes.length }} {{ boardMessage.schemes.length === 1 ? 'scheme' : 'schemes' }}</h2>
-              <SchemeList :key="`${active.id}-${active.messages.indexOf(boardMessage)}`" :message="boardMessage" :busy="!!loadingId" @ask="ask" />
+              <SchemeList :key="`${active.id}-${active.messages.indexOf(boardMessage)}`" :message="boardMessage" :busy="!!loadingId || !!active.ended" @ask="ask" />
               <p class="mt-6 text-sm text-soft">Collected in July 2026. Check the official page before you apply.</p>
             </template>
           </div>
@@ -117,9 +133,9 @@ import Composer from './Composer.vue'
 import RenameInput from './RenameInput.vue'
 import SchemeList from './SchemeList.vue'
 import Skeleton from './Skeleton.vue'
+import { API_URL } from '../api'
 import { theme, toggleTheme } from '../theme'
 
-const API_URL = import.meta.env.VITE_API_URL || 'http://127.0.0.1:5000'
 const STORAGE_KEY = 'scheme_assistant_chats'
 const EXAMPLES = [
   { question: 'Schemes for farmers in Bihar', hint: 'For one state' },
@@ -144,7 +160,7 @@ const board = ref(null)
 const boardIndex = ref(null) // the answer picked for the scheme panel, or null for the latest
 const isEmpty = computed(() => !active.value.messages.length)
 const isLoading = computed(() => loadingId.value === activeId.value)
-const canEnd = computed(() => !isEmpty.value && !isLoading.value)
+const canEnd = computed(() => !isEmpty.value && !isLoading.value && !active.value.ended)
 
 // Wide screens show the schemes in a panel beside the chat. Phones show them in the chat.
 const wideScreen = matchMedia('(min-width: 1280px)')
@@ -212,12 +228,13 @@ function newChat() {
 // On a phone this would open the keyboard over the page.
 async function focusQuestion() {
   await nextTick()
-  if (matchMedia('(pointer: fine)').matches) composer.value.focus()
+  if (matchMedia('(pointer: fine)').matches) composer.value?.focus()
 }
 
 let undoTimer = null
 function deleteChat(id) {
   const index = chats.value.findIndex((c) => c.id === id)
+  if (index < 0) return // already deleted, e.g. by a double click
   const [chat] = chats.value.splice(index, 1)
   if (!chats.value.length) chats.value.push(emptyChat())
   if (activeId.value === id) activeId.value = chats.value[Math.min(index, chats.value.length - 1)].id
@@ -277,7 +294,7 @@ function recentHistory(messages) {
 }
 
 async function ask(text, spoken = false) {
-  if (!text.trim() || loadingId.value) return
+  if (!text.trim() || loadingId.value || active.value.ended) return
   // Keep hold of this chat: the user may switch to another while waiting.
   const chat = active.value
   const history = recentHistory(chat.messages)
@@ -297,6 +314,7 @@ async function ask(text, spoken = false) {
       speech_lang: speechLang.value
     })
     addMessage(chat, { sender: 'bot', text: data.answer, schemes: data.schemes || [], mode: data.mode, showAll: false })
+    if (data.start_check) startCheck(data.check_answers, chat)
   } catch (err) {
     const fallback = err.response ? 'Something went wrong. Please try again.' : "Can't reach the backend. Check that it's running, then try again."
     addMessage(chat, { sender: 'bot', type: 'error', text: err.response?.data?.error || fallback, question: text })
@@ -311,11 +329,52 @@ async function ask(text, spoken = false) {
 function retry(error) {
   const { messages } = active.value
   messages.splice(messages.indexOf(error) - 1, 2)
-  ask(error.question)
+  error.answers ? checkEligibility(error.answers) : ask(error.question)
 }
 
+// ---------- Eligibility check ----------
+
+// Adds the questions to the chat, filled in with any earlier answers. One set at a time.
+function startCheck(answers = {}, chat = active.value) {
+  chat.messages = chat.messages.filter((m) => m.type !== 'form')
+  addMessage(chat, { sender: 'bot', type: 'form', step: 0, answers: { ...answers } })
+}
+
+function describe({ state, age, gender, category, income, groups }) {
+  return ['Schemes I may be eligible for', state, age != null && `age ${age}`, gender?.toLowerCase(), category,
+    income != null && `family income ₹${income.toLocaleString('en-IN')} a year`, ...(groups || []).map((g) => (g === 'Below poverty line' ? 'BPL' : g.toLowerCase()))]
+    .filter(Boolean).join(', ').replace(',', ':')
+}
+
+async function checkEligibility(answers) {
+  if (loadingId.value) return
+  const chat = active.value
+  chat.messages = chat.messages.filter((m) => m.type !== 'form')
+  boardIndex.value = null
+  addMessage(chat, { sender: 'user', text: describe(answers) })
+  loadingId.value = chat.id
+  try {
+    const { data } = await axios.post(`${API_URL}/eligibility`, answers)
+    addMessage(chat, { sender: 'bot', text: data.answer, schemes: data.schemes, answers, showAll: false })
+  } catch (err) {
+    const fallback = err.response ? 'Something went wrong. Please try again.' : "Can't reach the backend. Check that it's running, then try again."
+    addMessage(chat, { sender: 'bot', type: 'error', text: err.response?.data?.error || fallback, answers })
+  } finally {
+    loadingId.value = null
+  }
+}
+
+// An ended chat can be read but not added to, until it is continued.
 function endChat() {
-  addMessage(active.value, { sender: 'bot', text: 'This chat has been ended.' })
+  if (listening.value) recognition.abort()
+  active.value.ended = true
+  saveChats()
+}
+
+function continueChat() {
+  active.value.ended = false
+  saveChats()
+  focusQuestion()
 }
 
 // Start at the latest question, so a long answer is read from its beginning.

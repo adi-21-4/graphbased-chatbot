@@ -1,0 +1,4546 @@
+{
+ "items": [
+  {
+   "question_id": "M10",
+   "ask": "I want to go abroad to study",
+   "name": "Education Loan Scheme (NSFDC)",
+   "n": 0
+  },
+  {
+   "question_id": "M15",
+   "ask": "I got injured on a building site",
+   "name": "Disability Pension for the Construction Workers",
+   "n": 1
+  },
+  {
+   "question_id": "M26",
+   "ask": "schemes for tea garden workers",
+   "name": "Arundhati Gold Scheme",
+   "n": 2
+  },
+  {
+   "question_id": "M15",
+   "ask": "I got injured on a building site",
+   "name": "Annath Pension Yojana (JBOCWWB)",
+   "n": 3
+  },
+  {
+   "question_id": "M35",
+   "ask": "help for deaf people in Gujarat",
+   "name": "Free Travel in S.T Bus to the Disabled Persons",
+   "n": 4
+  },
+  {
+   "question_id": "M14",
+   "ask": "I am leaving the army next year, what help is there",
+   "name": "Mukhyamantri Majadoor Suraksha Yojana",
+   "n": 5
+  },
+  {
+   "question_id": "M24",
+   "ask": "schemes for actors and musicians",
+   "name": "Popular Tiatr Competition",
+   "n": 6
+  },
+  {
+   "question_id": "M16",
+   "ask": "I want to buy an auto to drive for a living",
+   "name": "Transportation Scheme (Gujarat Gopalak Vikas Nigam)",
+   "n": 7
+  },
+  {
+   "question_id": "M35",
+   "ask": "help for deaf people in Gujarat",
+   "name": "Decentralized People’s Nursery",
+   "n": 8
+  },
+  {
+   "question_id": "M4",
+   "ask": "I lost my job at the factory",
+   "name": "Unemployment Allowance Scheme",
+   "n": 9
+  },
+  {
+   "question_id": "21",
+   "ask": "training schemes for women in Tripura",
+   "name": "Tripura Journalist Health Insurance Scheme",
+   "repeat": false,
+   "n": 10
+  },
+  {
+   "question_id": "M10",
+   "ask": "I want to go abroad to study",
+   "name": "Bharati Scheme for Master’s Degree Overseas",
+   "n": 11
+  },
+  {
+   "question_id": "M20",
+   "ask": "schemes for truck drivers",
+   "name": "Auto Rickshaw Regulation Scheme",
+   "n": 12
+  },
+  {
+   "question_id": "M17",
+   "ask": "my baby is underweight",
+   "name": "Su-Swastha Yojana",
+   "n": 13
+  },
+  {
+   "question_id": "M22",
+   "ask": "schemes for hearing aids",
+   "name": "Prosthetic Aid Scheme",
+   "n": 14
+  },
+  {
+   "question_id": "M35",
+   "ask": "help for deaf people in Gujarat",
+   "name": "100% State Government Divyangjan Term Loan Yojana",
+   "n": 15
+  },
+  {
+   "question_id": "M3",
+   "ask": "I need help paying for my daughter's wedding",
+   "name": "Samuhik Kanya Vivah Sahayata Yojana (UKBOCWWB)",
+   "n": 16
+  },
+  {
+   "question_id": "M5",
+   "ask": "my child stopped going to school because we are poor",
+   "name": "Grant of Financial Assistance to the School Going Children of Industrial Workers/Employees Studying in 1st to 4th Standard for Supply of One Set of Uniform",
+   "n": 17
+  },
+  {
+   "question_id": "73",
+   "ask": "I want to open a small shop but have no money",
+   "name": "Share Capital to Local Entrepreneurs and Self Employed Scheme, 2008",
+   "n": 18
+  },
+  {
+   "question_id": "M27",
+   "ask": "crop storage schemes",
+   "name": "Annapurna Scheme: Seed Production Programme",
+   "n": 19
+  },
+  {
+   "question_id": "F37",
+   "ask": "I am a single mother with two children",
+   "name": "Scheme To Support Orphan Child/Children Of Widows Belonging To Scheduled Tribe Community",
+   "n": 20
+  },
+  {
+   "question_id": "M20",
+   "ask": "schemes for truck drivers",
+   "name": "West Bengal Transport Workers’ Social Security Scheme: Maternity Benefit",
+   "n": 21
+  },
+  {
+   "question_id": "F34",
+   "ask": "my son is blind and needs help with school",
+   "name": "Provision of Special Assistance for Development of Low-Cost Educational Materials (SIPDA)",
+   "n": 22
+  },
+  {
+   "question_id": "M30",
+   "ask": "schemes for toddy tappers",
+   "name": "\"Financial Grant for Reactivation of Mechanised Boats\" under \"Financial Assistance for Availing Subsidy Components for the Development of Marine Fisheries\"",
+   "n": 23
+  },
+  {
+   "question_id": "M14",
+   "ask": "I am leaving the army next year, what help is there",
+   "name": "ICAR Emeritus Scientist Scheme",
+   "n": 24
+  },
+  {
+   "question_id": "98",
+   "ask": "I am a 45 year old farmer in Madhya Pradesh, male, General category, family income 200000 a year. Which schemes am I eligible for?",
+   "name": "Motor Vehicle Driver-Conductor Welfare Scheme- Maternity Assistance",
+   "repeat": false,
+   "n": 25
+  },
+  {
+   "question_id": "M1",
+   "ask": "I want to open a small shop",
+   "name": "Self-Employment Scheme: Nana Vyavasay Mate Loan Yojana",
+   "n": 26
+  },
+  {
+   "question_id": "M20",
+   "ask": "schemes for truck drivers",
+   "name": "Yatra Pass in DTC non AC Buses for the Construction Workers",
+   "n": 27
+  },
+  {
+   "question_id": "F36",
+   "ask": "I want to learn tailoring",
+   "name": "Sewing Machine Scheme (HBOCWWB)",
+   "n": 28
+  },
+  {
+   "question_id": "M17",
+   "ask": "my baby is underweight",
+   "name": "Poshan Aahaar- Madhya Pradesh",
+   "n": 29
+  },
+  {
+   "question_id": "M1",
+   "ask": "I want to open a small shop",
+   "name": "Scheme for Small Business Owners of Scheduled Castes to Buy a Place of Business/Shop",
+   "n": 30
+  },
+  {
+   "question_id": "29",
+   "ask": "schemes for farmers in Nashik",
+   "name": "National Mission on Natural Farming",
+   "repeat": true,
+   "n": 31
+  },
+  {
+   "question_id": "M29",
+   "ask": "organic manure schemes",
+   "name": "Market Development Assistance",
+   "n": 32
+  },
+  {
+   "question_id": "M10",
+   "ask": "I want to go abroad to study",
+   "name": "Begum Hazrat Mahal National Scholarship Program",
+   "n": 33
+  },
+  {
+   "question_id": "M8",
+   "ask": "my husband drinks and beats me",
+   "name": "Mukhyamantri Kalyani Vivah Sahayta Yojana",
+   "n": 34
+  },
+  {
+   "question_id": "M9",
+   "ask": "I have cancer and can't pay for treatment",
+   "name": "Gambhir Bimari Sahayata Yojana",
+   "n": 35
+  },
+  {
+   "question_id": "M12",
+   "ask": "I want to start raising goats",
+   "name": "Goat Rearing Scheme",
+   "n": 36
+  },
+  {
+   "question_id": "M29",
+   "ask": "organic manure schemes",
+   "name": "Development of Manures & Fertilizers: Assistance for Construction/Installation of Vermi-Compost Units",
+   "n": 37
+  },
+  {
+   "question_id": "72",
+   "ask": "I can't walk and need a wheelchair",
+   "name": "Scheme to Provide Electric Scooter to Disabled Person",
+   "n": 38
+  },
+  {
+   "question_id": "M20",
+   "ask": "schemes for truck drivers",
+   "name": "West Bengal Transport Workers’ Social Security Scheme: Medical Benefit for Major Ailments",
+   "n": 39
+  },
+  {
+   "question_id": "M1",
+   "ask": "I want to open a small shop",
+   "name": "Trade and Business Sector Scheme (HSFDC)",
+   "n": 40
+  },
+  {
+   "question_id": "M6",
+   "ask": "I want to dig a well on my farm",
+   "name": "Krishak Bakri Palan Yojna",
+   "n": 41
+  },
+  {
+   "question_id": "M17",
+   "ask": "my baby is underweight",
+   "name": "Bal Sakha Yojana",
+   "n": 42
+  },
+  {
+   "question_id": "M2",
+   "ask": "my crops failed because there was no rain",
+   "name": "Registration for Crop Procurement",
+   "n": 43
+  },
+  {
+   "question_id": "M29",
+   "ask": "organic manure schemes",
+   "name": "\"Integrated Farming for Productivity Improvement Scheme\" by the Coconut Development Board",
+   "n": 44
+  },
+  {
+   "question_id": "M11",
+   "ask": "we have no electricity at home",
+   "name": "Hostel Scheme for Disabled Students",
+   "n": 45
+  },
+  {
+   "question_id": "M11",
+   "ask": "we have no electricity at home",
+   "name": "Chief Minister’s Solar Rooftop Capital Incentive Scheme",
+   "n": 46
+  },
+  {
+   "question_id": "M15",
+   "ask": "I got injured on a building site",
+   "name": "Accident Medical Assistance Scheme (PBAOCWWB)",
+   "n": 47
+  },
+  {
+   "question_id": "M20",
+   "ask": "schemes for truck drivers",
+   "name": "Agricultural Marketing Infrastructure",
+   "n": 48
+  },
+  {
+   "question_id": "M30",
+   "ask": "schemes for toddy tappers",
+   "name": "Popularisation Of Fishery Machinery/ Equipments/ Implements” For Intensive Aquaculture In Odisha For The Financial Year 2021-22",
+   "n": 49
+  },
+  {
+   "question_id": "M29",
+   "ask": "organic manure schemes",
+   "name": "Scheme for Loan and Subsidy for Manure and Fertilizer-DNH&DD",
+   "n": 50
+  },
+  {
+   "question_id": "67",
+   "ask": "my husband died and I have no income",
+   "name": "Widow Pension Scheme (HPBOCWWB)",
+   "n": 51
+  },
+  {
+   "question_id": "M20",
+   "ask": "schemes for truck drivers",
+   "name": "Motor Vehicle Driver-Conductor Welfare Scheme- Medical Assistance",
+   "n": 52
+  },
+  {
+   "question_id": "68",
+   "ask": "I lost my job and need work",
+   "name": "Unemployment Assistance Scheme - Tamil Nadu",
+   "n": 53
+  },
+  {
+   "question_id": "M16",
+   "ask": "I want to buy an auto to drive for a living",
+   "name": "Vehicle Loan Scheme (GTKVN)",
+   "n": 54
+  },
+  {
+   "question_id": "M2",
+   "ask": "my crops failed because there was no rain",
+   "name": "Atal Bhujal Yojana",
+   "n": 55
+  },
+  {
+   "question_id": "M10",
+   "ask": "I want to go abroad to study",
+   "name": "Loan For Foreign Study (E.B.C.)",
+   "n": 56
+  },
+  {
+   "question_id": "M14",
+   "ask": "I am leaving the army next year, what help is there",
+   "name": "Savitribai Jyotirao Phule Fellowship For Single Girl Child",
+   "n": 57
+  },
+  {
+   "question_id": "M30",
+   "ask": "schemes for toddy tappers",
+   "name": "Free Supply of Sarees and Dhothies to the Poor People",
+   "n": 58
+  },
+  {
+   "question_id": "M26",
+   "ask": "schemes for tea garden workers",
+   "name": "Pradhan Mantri Ujjwala Yojana",
+   "n": 59
+  },
+  {
+   "question_id": "M27",
+   "ask": "crop storage schemes",
+   "name": "Mission on Integrated Development of Horticulture- NHM and HMNEH",
+   "n": 60
+  },
+  {
+   "question_id": "M20",
+   "ask": "schemes for truck drivers",
+   "name": "Motor Vehicle Driver-Conductor Welfare Scheme- Maternity Assistance",
+   "n": 61
+  },
+  {
+   "question_id": "M22",
+   "ask": "schemes for hearing aids",
+   "name": "Artificial Limbs and Assistive Devices Supply Scheme",
+   "n": 62
+  },
+  {
+   "question_id": "72",
+   "ask": "I can't walk and need a wheelchair",
+   "name": "Sanction of Motorized Three Wheeler to Orthopedically Challenged",
+   "n": 63
+  },
+  {
+   "question_id": "M18",
+   "ask": "I make baskets and want to sell more",
+   "name": "Minimum Support Price for Aromatic Oils/Products - Centre for Aromatic Plants",
+   "n": 64
+  },
+  {
+   "question_id": "M29",
+   "ask": "organic manure schemes",
+   "name": "Galvanizing Organic Bio-Agro Resources Dhan (GOBARdhan)",
+   "n": 65
+  },
+  {
+   "question_id": "M16",
+   "ask": "I want to buy an auto to drive for a living",
+   "name": "Scheme for Purchase of 4 Wheeler for Own Use",
+   "n": 66
+  },
+  {
+   "question_id": "F34",
+   "ask": "my son is blind and needs help with school",
+   "name": "Special Education - Tamil Nadu",
+   "n": 67
+  },
+  {
+   "question_id": "98",
+   "ask": "I am a 45 year old farmer in Madhya Pradesh, male, General category, family income 200000 a year. Which schemes am I eligible for?",
+   "name": "Scheme for Supply of Male Goat on Subsidy Basis",
+   "repeat": false,
+   "n": 68
+  },
+  {
+   "question_id": "M28",
+   "ask": "schemes for prisoners",
+   "name": "President’s Medal for Distinguished Service",
+   "n": 69
+  },
+  {
+   "question_id": "M5",
+   "ask": "my child stopped going to school because we are poor",
+   "name": "Pradhan Mantri Poshan Shakti Nirman - DNH&DD",
+   "n": 70
+  },
+  {
+   "question_id": "M24",
+   "ask": "schemes for actors and musicians",
+   "name": "'Rent Subsidy for Sales Emporia Established by Handicrafts / Micro & Small Industries Emporium' under 'Marketing And Publicity'",
+   "n": 71
+  },
+  {
+   "question_id": "72",
+   "ask": "I can't walk and need a wheelchair",
+   "name": "Assistance to Persons with Disabilities for Purchase/Fitting of Artificial Limbs/Appliances",
+   "repeat": true,
+   "n": 72
+  },
+  {
+   "question_id": "M22",
+   "ask": "schemes for hearing aids",
+   "name": "Welfare Services for Disabled Persons",
+   "n": 73
+  },
+  {
+   "question_id": "M9",
+   "ask": "I have cancer and can't pay for treatment",
+   "name": "Sneha Sparsha",
+   "n": 74
+  },
+  {
+   "question_id": "M24",
+   "ask": "schemes for actors and musicians",
+   "name": "\"Grant to Silk Societies/Agency\" Component of the \"Development of Silk\" Scheme",
+   "n": 75
+  },
+  {
+   "question_id": "M2",
+   "ask": "my crops failed because there was no rain",
+   "name": "Compensation for Loss of Life and Property Caused by Wild Animals in and around Forest Areas: Assistance for Crop Losses Due to Wild Animal Attacks",
+   "n": 76
+  },
+  {
+   "question_id": "M30",
+   "ask": "schemes for toddy tappers",
+   "name": "Goa Value Added Tax-Based Subsidy on H.S.D. Oil Consumed by Fishing Vessels Scheme",
+   "n": 77
+  },
+  {
+   "question_id": "M10",
+   "ask": "I want to go abroad to study",
+   "name": "Scheme For Study In Abroad",
+   "n": 78
+  },
+  {
+   "question_id": "M9",
+   "ask": "I have cancer and can't pay for treatment",
+   "name": "Pension Scheme for Cancer Patients",
+   "n": 79
+  },
+  {
+   "question_id": "M21",
+   "ask": "schemes for beekeepers",
+   "name": "Kisan-Vaigyanik Sangoshthi",
+   "n": 80
+  },
+  {
+   "question_id": "73",
+   "ask": "I want to open a small shop but have no money",
+   "name": "Livelihood Opportunity Promotion Scheme (Disabled)",
+   "repeat": false,
+   "n": 81
+  },
+  {
+   "question_id": "M19",
+   "ask": "schemes for barbers",
+   "name": "Barbershop Renovation Grant",
+   "n": 82
+  },
+  {
+   "question_id": "M20",
+   "ask": "schemes for truck drivers",
+   "name": "West Bengal Transport Workers’ Social Security Scheme: Pension",
+   "n": 83
+  },
+  {
+   "question_id": "M18",
+   "ask": "I make baskets and want to sell more",
+   "name": "\"Grant to Coir Cluster/Societies/Agency\" Component of the \"Development of Coir\" Scheme",
+   "n": 84
+  },
+  {
+   "question_id": "M1",
+   "ask": "I want to open a small shop",
+   "name": "Shop Construction/Shop Operation Scheme For Rehabilitation Of PwDs",
+   "n": 85
+  },
+  {
+   "question_id": "M1",
+   "ask": "I want to open a small shop",
+   "name": "Mahila Samruddhi Yojana (GSKVN)",
+   "n": 86
+  },
+  {
+   "question_id": "23",
+   "ask": "schemes for orphans in Delhi",
+   "name": "Scheme To Support Orphan Child/Children Of Widows Belonging To Scheduled Tribe Community",
+   "repeat": false,
+   "n": 87
+  },
+  {
+   "question_id": "M13",
+   "ask": "my father died while fishing at sea",
+   "name": "Financial Assistance to Mussel Culture and Oyster Farming in Goa",
+   "n": 88
+  },
+  {
+   "question_id": "M20",
+   "ask": "schemes for truck drivers",
+   "name": "West Bengal Transport Workers’ Social Security Scheme: Assistance on Death and Permanent Disablement",
+   "n": 89
+  },
+  {
+   "question_id": "M24",
+   "ask": "schemes for actors and musicians",
+   "name": "Scheme of Extending Financial Assistance to New Drama Productions",
+   "n": 90
+  },
+  {
+   "question_id": "M2",
+   "ask": "my crops failed because there was no rain",
+   "name": "Krishi Input Anudan Yojana",
+   "n": 91
+  },
+  {
+   "question_id": "M17",
+   "ask": "my baby is underweight",
+   "name": "Bal Shakti Yojana",
+   "n": 92
+  },
+  {
+   "question_id": "12",
+   "ask": "housing schemes in Chhattisgarh",
+   "name": "Pradhan Mantri Awas Yojana - Urban",
+   "n": 93
+  },
+  {
+   "question_id": "M12",
+   "ask": "I want to start raising goats",
+   "name": "Goat Unit Scheme On Grants And Bank Loans",
+   "n": 94
+  },
+  {
+   "question_id": "83",
+   "ask": "help to buy a solar pump",
+   "name": "Intensive Fisheries Development Programme - Subsidy on Solar System for fish/shrimp culture",
+   "n": 95
+  },
+  {
+   "question_id": "M4",
+   "ask": "I lost my job at the factory",
+   "name": "Atma Nirbhar Pashu Palan Yojana",
+   "n": 96
+  },
+  {
+   "question_id": "M33",
+   "ask": "loans for young people to start a business in Tamil Nadu",
+   "name": "Scheme of Encouragement to Young Artists",
+   "n": 97
+  },
+  {
+   "question_id": "M31",
+   "ask": "money for girls going to college in Punjab",
+   "name": "Ashirwad",
+   "n": 98
+  },
+  {
+   "question_id": "M4",
+   "ask": "I lost my job at the factory",
+   "name": "Assistance to Lawyers for Starting their Practice",
+   "n": 99
+  },
+  {
+   "question_id": "M26",
+   "ask": "schemes for tea garden workers",
+   "name": "Establishment of Tea Factories - Uttarakhand Tea Development Board",
+   "n": 100
+  },
+  {
+   "question_id": "M28",
+   "ask": "schemes for prisoners",
+   "name": "Sathya Ammaiyar Ninaivu Government Children Homes",
+   "n": 101
+  },
+  {
+   "question_id": "M18",
+   "ask": "I make baskets and want to sell more",
+   "name": "Swavalambi/Sanchari Marata Malige",
+   "n": 102
+  },
+  {
+   "question_id": "M11",
+   "ask": "we have no electricity at home",
+   "name": "Assistance For Purchase of Aids/Appliances",
+   "n": 103
+  },
+  {
+   "question_id": "M29",
+   "ask": "organic manure schemes",
+   "name": "Organic Manure Scheme",
+   "n": 104
+  },
+  {
+   "question_id": "M20",
+   "ask": "schemes for truck drivers",
+   "name": "Motor Vehicle Driver-Conductor Welfare Scheme- Marriage Assistance",
+   "n": 105
+  },
+  {
+   "question_id": "M2",
+   "ask": "my crops failed because there was no rain",
+   "name": "Weather Based Crop Insurance Scheme",
+   "n": 106
+  },
+  {
+   "question_id": "M29",
+   "ask": "organic manure schemes",
+   "name": "Distribution of Seeds of more productions varieties/ Hybrids varieties Seeds and fertilizer at subsidies etc. to Adivasi farmers in Tribal Area: Castor cake/Neem cake/ Liquid Fermented Organic Manure / Green manure seed (For mix in the soil) Gujarat",
+   "n": 107
+  },
+  {
+   "question_id": "M11",
+   "ask": "we have no electricity at home",
+   "name": "Coaching Assistance to Scheduled Castes Students for Preparation of Examination Like IIM, NIFT, NLU, CEPT",
+   "n": 108
+  },
+  {
+   "question_id": "M9",
+   "ask": "I have cancer and can't pay for treatment",
+   "name": "Cancer Suraksha Scheme",
+   "n": 109
+  },
+  {
+   "question_id": "31",
+   "ask": "schemes for women in Indore",
+   "name": "Free Employment Oriented Training to Educated Unemployed Youth of Backward Class and Minority Class",
+   "repeat": false,
+   "n": 110
+  },
+  {
+   "question_id": "M16",
+   "ask": "I want to buy an auto to drive for a living",
+   "name": "Auto Rickshaw Regulation Scheme",
+   "n": 111
+  },
+  {
+   "question_id": "M18",
+   "ask": "I make baskets and want to sell more",
+   "name": "\"Grant to Silk Societies/Agency\" Component of the \"Development of Silk\" Scheme",
+   "n": 112
+  },
+  {
+   "question_id": "M17",
+   "ask": "my baby is underweight",
+   "name": "Khushiyon Ki Sawari Sewa - Uttarakhand",
+   "n": 113
+  },
+  {
+   "question_id": "M10",
+   "ask": "I want to go abroad to study",
+   "name": "Central Vigilance Commission (CVC) Internship Scheme",
+   "n": 114
+  },
+  {
+   "question_id": "M7",
+   "ask": "I need glasses, my eyes are weak",
+   "name": "Personal Accident Relief for Differently Abled Persons",
+   "n": 115
+  },
+  {
+   "question_id": "M18",
+   "ask": "I make baskets and want to sell more",
+   "name": "Bhavantar Bharpai Yojana",
+   "n": 116
+  },
+  {
+   "question_id": "M4",
+   "ask": "I lost my job at the factory",
+   "name": "Skill Development Allowance Scheme",
+   "n": 117
+  },
+  {
+   "question_id": "M30",
+   "ask": "schemes for toddy tappers",
+   "name": "\"Immediate Death Relief Assistance\" under \"Welfare and Relief for Fishermen During Lean Seasons and Natural Calamities Scheme\"",
+   "n": 118
+  },
+  {
+   "question_id": "M22",
+   "ask": "schemes for hearing aids",
+   "name": "Financial Assistance For Aids And Appliances For Disabled Persons",
+   "n": 119
+  },
+  {
+   "question_id": "M18",
+   "ask": "I make baskets and want to sell more",
+   "name": "Modified Market Development Assistance Scheme",
+   "n": 120
+  },
+  {
+   "question_id": "M16",
+   "ask": "I want to buy an auto to drive for a living",
+   "name": "West Bengal Transport Workers’ Social Security Scheme: Maternity Benefit",
+   "n": 121
+  },
+  {
+   "question_id": "M8",
+   "ask": "my husband drinks and beats me",
+   "name": "Mukhyamantri Teerth Darshan Yojana",
+   "n": 122
+  },
+  {
+   "question_id": "83",
+   "ask": "help to buy a solar pump",
+   "name": "Scheme to Provide Financial Assistance to Purchase Solar Power Unit/Kit for Solar Fencing around the Farm",
+   "n": 123
+  },
+  {
+   "question_id": "M7",
+   "ask": "I need glasses, my eyes are weak",
+   "name": "Financial Assistance/Pension to Former Renowned Sportspersons",
+   "n": 124
+  },
+  {
+   "question_id": "M33",
+   "ask": "loans for young people to start a business in Tamil Nadu",
+   "name": "Annal Ambedkar Business Champions Scheme",
+   "n": 125
+  },
+  {
+   "question_id": "M8",
+   "ask": "my husband drinks and beats me",
+   "name": "Jal Jeevan Mission (Har Ghar Jal Yojana) - Uttarakhand",
+   "n": 126
+  },
+  {
+   "question_id": "M18",
+   "ask": "I make baskets and want to sell more",
+   "name": "Handicraft Rebate Scheme",
+   "n": 127
+  },
+  {
+   "question_id": "M12",
+   "ask": "I want to start raising goats",
+   "name": "Bakri Palan Yojana",
+   "n": 128
+  },
+  {
+   "question_id": "M24",
+   "ask": "schemes for actors and musicians",
+   "name": "All Goa One-Act Play Competition in Konkani",
+   "n": 129
+  },
+  {
+   "question_id": "33",
+   "ask": "housing schemes in Ahmedabad",
+   "name": "Home Loan Interest Subsidy Scheme- Gujarat Labour Welfare Board",
+   "repeat": true,
+   "n": 130
+  },
+  {
+   "question_id": "M30",
+   "ask": "schemes for toddy tappers",
+   "name": "Medical Termination of Pregnancy Scheme (PULWS)",
+   "n": 131
+  },
+  {
+   "question_id": "M9",
+   "ask": "I have cancer and can't pay for treatment",
+   "name": "Goa Mediclaim Scheme",
+   "n": 132
+  },
+  {
+   "question_id": "M24",
+   "ask": "schemes for actors and musicians",
+   "name": "Lifetime Contribution to Tiatr Awards (Commercial)",
+   "n": 133
+  },
+  {
+   "question_id": "16",
+   "ask": "schemes for unemployed youth in Goa",
+   "name": "Share Capital to Local Entrepreneurs and Self Employed Scheme, 2008",
+   "n": 134
+  },
+  {
+   "question_id": "M12",
+   "ask": "I want to start raising goats",
+   "name": "Subsidy Scheme For Establishment Of Goat Unit (10+1) For General Category People",
+   "n": 135
+  },
+  {
+   "question_id": "M11",
+   "ask": "we have no electricity at home",
+   "name": "Assistance for Installation of Sprinkler / Drip Micro Irrigation Systems",
+   "n": 136
+  },
+  {
+   "question_id": "M16",
+   "ask": "I want to buy an auto to drive for a living",
+   "name": "Dr. B. R. Ambedkar’s Electric Auto (e-Auto) Subsidy Scheme",
+   "n": 137
+  },
+  {
+   "question_id": "M18",
+   "ask": "I make baskets and want to sell more",
+   "name": "Hamaal Hetu Joota, Huk Evan Mahila Hamaal Hetu Soopa Aur Tokari Sahaayata Yojana",
+   "n": 138
+  },
+  {
+   "question_id": "M9",
+   "ask": "I have cancer and can't pay for treatment",
+   "name": "Financial Assistance for Stage III & IV Cancer Patients",
+   "n": 139
+  },
+  {
+   "question_id": "M19",
+   "ask": "schemes for barbers",
+   "name": "Manav Garima Yojana",
+   "n": 140
+  },
+  {
+   "question_id": "21",
+   "ask": "training schemes for women in Tripura",
+   "name": "Mukhyamantri Samajik Sahayata Prakalpa - Old and Infirm",
+   "repeat": false,
+   "n": 141
+  },
+  {
+   "question_id": "M12",
+   "ask": "I want to start raising goats",
+   "name": "Subsidy Scheme For Establishment Of Goat Unit (10+1) For Scheduled Caste People",
+   "n": 142
+  },
+  {
+   "question_id": "89",
+   "ask": "schemes for journalists",
+   "name": "One Time Grant For Media Personality",
+   "n": 143
+  },
+  {
+   "question_id": "M15",
+   "ask": "I got injured on a building site",
+   "name": "Pension Scheme for State Agitators Other Than Category of Agitators Who Went to Jail for 7 Days or got Injured during the Uttarakhand State Movement",
+   "n": 144
+  },
+  {
+   "question_id": "2",
+   "ask": "schemes for widows in Rajasthan",
+   "name": "Samman Bhatta to War Widows and Parents of Martyrs",
+   "repeat": true,
+   "n": 145
+  },
+  {
+   "question_id": "M13",
+   "ask": "my father died while fishing at sea",
+   "name": "Subsidy for the Purchase of Wooden/Fiber Reinforced Plastic/Steel Mechanised Boats",
+   "n": 146
+  },
+  {
+   "question_id": "F38",
+   "ask": "I need money to buy a cow",
+   "name": "Advanced Animal Breeding Scheme (Supply of Breedable Pedigree Murrah Bull on Subsidy)",
+   "n": 147
+  },
+  {
+   "question_id": "M13",
+   "ask": "my father died while fishing at sea",
+   "name": "Financial Assistance to Boat owner / Fishermen Captured by Pakistan Marine Security Agency (PMSA)-DNH&DD",
+   "n": 148
+  },
+  {
+   "question_id": "M14",
+   "ask": "I am leaving the army next year, what help is there",
+   "name": "Free Computer Training",
+   "n": 149
+  },
+  {
+   "question_id": "M6",
+   "ask": "I want to dig a well on my farm",
+   "name": "Chief Minister Sustainable Agriculture Irrigation Scheme - Magel Tyala Shettale (Individual Farm Pond)",
+   "n": 150
+  },
+  {
+   "question_id": "M11",
+   "ask": "we have no electricity at home",
+   "name": "Establishment of 50 Milch Animals Dairy Unit",
+   "n": 151
+  },
+  {
+   "question_id": "78",
+   "ask": "schemes for girl students in Assam",
+   "name": "Adi Dravidar and Tribal Welfare Department-Hostels: Special Guides",
+   "repeat": false,
+   "n": 152
+  },
+  {
+   "question_id": "M2",
+   "ask": "my crops failed because there was no rain",
+   "name": "Kachara Binane Vaale Hetu Suraksha Upakaran Sahaayata Yojana",
+   "n": 153
+  },
+  {
+   "question_id": "M16",
+   "ask": "I want to buy an auto to drive for a living",
+   "name": "West Bengal Transport Workers’ Social Security Scheme: Funeral Expenses",
+   "n": 154
+  },
+  {
+   "question_id": "M35",
+   "ask": "help for deaf people in Gujarat",
+   "name": "Scholarship to Disabled Students",
+   "n": 155
+  },
+  {
+   "question_id": "27",
+   "ask": "state schemes for farmers in Sikkim",
+   "name": "Hon’ble Chief Minister’s Merit Scholarship Scheme-Sikkim",
+   "repeat": false,
+   "n": 156
+  },
+  {
+   "question_id": "M3",
+   "ask": "I need help paying for my daughter's wedding",
+   "name": "Kanyadaan Scheme (HBOCWWB)",
+   "n": 157
+  },
+  {
+   "question_id": "F22",
+   "ask": "schemes for lawyers",
+   "name": "Stipend To Law Graduates",
+   "n": 158
+  },
+  {
+   "question_id": "M3",
+   "ask": "I need help paying for my daughter's wedding",
+   "name": "Kalyana Lakshmi Pathakam",
+   "n": 159
+  },
+  {
+   "question_id": "M35",
+   "ask": "help for deaf people in Gujarat",
+   "name": "Sant Surdas Scheme",
+   "n": 160
+  },
+  {
+   "question_id": "M4",
+   "ask": "I lost my job at the factory",
+   "name": "West Bengal Migrant Workers’ Welfare Scheme: Cremation",
+   "n": 161
+  },
+  {
+   "question_id": "M3",
+   "ask": "I need help paying for my daughter's wedding",
+   "name": "Assistance for Daughter's Marriage",
+   "n": 162
+  },
+  {
+   "question_id": "F36",
+   "ask": "I want to learn tailoring",
+   "name": "Skill Development and Training of Candidates in Technical Textiles",
+   "n": 163
+  },
+  {
+   "question_id": "M10",
+   "ask": "I want to go abroad to study",
+   "name": "ASEAN-India Research Training Fellowship",
+   "n": 164
+  },
+  {
+   "question_id": "M15",
+   "ask": "I got injured on a building site",
+   "name": "Annual Medical Assistance Scheme (BBOCWWB)",
+   "n": 165
+  },
+  {
+   "question_id": "M4",
+   "ask": "I lost my job at the factory",
+   "name": "Fishermen Accident Relief Scheme",
+   "n": 166
+  },
+  {
+   "question_id": "71",
+   "ask": "my father is 70 and has no pension",
+   "name": "Indira Gandhi National Old Age Pension Scheme -Tamil Nadu",
+   "n": 167
+  },
+  {
+   "question_id": "M6",
+   "ask": "I want to dig a well on my farm",
+   "name": "Mukhyamantri Chiranjeevi Swasthya Beema Yojana",
+   "n": 168
+  },
+  {
+   "question_id": "M31",
+   "ask": "money for girls going to college in Punjab",
+   "name": "Mai Bhago Vidya Scheme",
+   "n": 169
+  },
+  {
+   "question_id": "M35",
+   "ask": "help for deaf people in Gujarat",
+   "name": "Disable Marriage Scheme (Divyang Lagna Sahay)",
+   "n": 170
+  },
+  {
+   "question_id": "M12",
+   "ask": "I want to start raising goats",
+   "name": "State Goat Entrepreneurship Development Scheme",
+   "n": 171
+  },
+  {
+   "question_id": "M21",
+   "ask": "schemes for beekeepers",
+   "name": "Bee Keeping",
+   "n": 172
+  },
+  {
+   "question_id": "M11",
+   "ask": "we have no electricity at home",
+   "name": "Old Age Pension - Chandigarh",
+   "n": 173
+  },
+  {
+   "question_id": "M9",
+   "ask": "I have cancer and can't pay for treatment",
+   "name": "Medical Expenses-Treatment for Major Ailments Including Surgery",
+   "n": 174
+  },
+  {
+   "question_id": "M29",
+   "ask": "organic manure schemes",
+   "name": "Integrated Horticultural Development Program Through Diversification of Agriculture",
+   "n": 175
+  },
+  {
+   "question_id": "85",
+   "ask": "hearing aid assistance",
+   "name": "Prosthetic Aid Scheme",
+   "n": 176
+  },
+  {
+   "question_id": "M15",
+   "ask": "I got injured on a building site",
+   "name": "Academic Education (JKBOCWWB)",
+   "n": 177
+  },
+  {
+   "question_id": "M15",
+   "ask": "I got injured on a building site",
+   "name": "Hospitalisation Relief Scheme",
+   "n": 178
+  },
+  {
+   "question_id": "M4",
+   "ask": "I lost my job at the factory",
+   "name": "Unemployment Allowance to Disabled Persons",
+   "n": 179
+  },
+  {
+   "question_id": "M3",
+   "ask": "I need help paying for my daughter's wedding",
+   "name": "Grant for Marriage of Daughters of Scheduled Caste Individuals",
+   "n": 180
+  },
+  {
+   "question_id": "M7",
+   "ask": "I need glasses, my eyes are weak",
+   "name": "Financial Assistance to Former Sports Person of UP",
+   "n": 181
+  },
+  {
+   "question_id": "M18",
+   "ask": "I make baskets and want to sell more",
+   "name": "Price Support Scheme",
+   "n": 182
+  },
+  {
+   "question_id": "M7",
+   "ask": "I need glasses, my eyes are weak",
+   "name": "Assistance For Purchase Of Spectacles By A Differently Abled Person",
+   "n": 183
+  },
+  {
+   "question_id": "M15",
+   "ask": "I got injured on a building site",
+   "name": "Pension Scheme to the Dependents (Husband/Wife) of Identified State Agitators, Other than those Who either went to Jail for 7 Days or were Injured During the Uttarakhand State Movement, after the Death of the Agitator",
+   "n": 184
+  },
+  {
+   "question_id": "M17",
+   "ask": "my baby is underweight",
+   "name": "Coffee Development Programme in North Eastern Region: Quality Upgradation / Certification: Supply of Baby Pulpers",
+   "n": 185
+  },
+  {
+   "question_id": "9",
+   "ask": "loan schemes for women in Karnataka",
+   "name": "Financial Assistance to Traditional Artisans (Panchavrutthi Scheme)",
+   "repeat": false,
+   "n": 186
+  },
+  {
+   "question_id": "M4",
+   "ask": "I lost my job at the factory",
+   "name": "Pension to the Persons who lost 100% eye sight",
+   "n": 187
+  },
+  {
+   "question_id": "M8",
+   "ask": "my husband drinks and beats me",
+   "name": "World Bank-funded Uttarakhand Drinking Water Programme (For Semi-Urban Areas)",
+   "n": 188
+  },
+  {
+   "question_id": "M35",
+   "ask": "help for deaf people in Gujarat",
+   "name": "Labour Accident benefit Scheme- Gujarat Labour Welfare Board",
+   "n": 189
+  },
+  {
+   "question_id": "M12",
+   "ask": "I want to start raising goats",
+   "name": "Meghalaya Goat Farming Scheme",
+   "n": 190
+  },
+  {
+   "question_id": "M22",
+   "ask": "schemes for hearing aids",
+   "name": "Denture, Spectacles & Hearing Aid Scheme (P.B.O.C.W.W.B)",
+   "n": 191
+  },
+  {
+   "question_id": "F21",
+   "ask": "electric rickshaw schemes",
+   "name": "Battery Operated Wheelchair by Welfare of Differently Abled Persons Department",
+   "n": 192
+  },
+  {
+   "question_id": "M30",
+   "ask": "schemes for toddy tappers",
+   "name": "Pension Scheme for the Tappers in Small Rubber Plantations",
+   "n": 193
+  },
+  {
+   "question_id": "88",
+   "ask": "sewing machine schemes",
+   "name": "\"Grant To Handicrafts Societies\" Component of the \"Development of Handicrafts\" Scheme",
+   "repeat": false,
+   "n": 194
+  },
+  {
+   "question_id": "69",
+   "ask": "my crops were destroyed by rain",
+   "name": "Agricultural Investment Grant (in Case of Crop Damage of 33% or More)",
+   "n": 195
+  },
+  {
+   "question_id": "F13",
+   "ask": "tractor subsidy",
+   "name": "Distribution of Manually Operated Plant Protection Equipment",
+   "n": 196
+  },
+  {
+   "question_id": "M7",
+   "ask": "I need glasses, my eyes are weak",
+   "name": "Mukhyamantri Nirmaan Shramik Dirghayu Sahayata Yojana",
+   "n": 197
+  },
+  {
+   "question_id": "83",
+   "ask": "help to buy a solar pump",
+   "name": "Investment Promotion Scheme (IPS) for MSME Sector: Assistance For Capital Investment In Solar Power Generation",
+   "n": 198
+  },
+  {
+   "question_id": "67",
+   "ask": "my husband died and I have no income",
+   "name": "Indira Gandhi National Widow Pension Scheme-Madhya Pradesh",
+   "n": 199
+  },
+  {
+   "question_id": "M24",
+   "ask": "schemes for actors and musicians",
+   "name": "\"Training in Handicrafts\" Component of the \"Development Of Handicrafts\" Scheme",
+   "n": 200
+  },
+  {
+   "question_id": "M24",
+   "ask": "schemes for actors and musicians",
+   "name": "Oral Documentation of History of Tiatr",
+   "n": 201
+  },
+  {
+   "question_id": "M20",
+   "ask": "schemes for truck drivers",
+   "name": "West Bengal Transport Workers’ Social Security Scheme: Assistance for Marriage",
+   "n": 202
+  },
+  {
+   "question_id": "M5",
+   "ask": "my child stopped going to school because we are poor",
+   "name": "Chhattisgarh Mukhyamantri Kanya Vivah Yojana",
+   "n": 203
+  },
+  {
+   "question_id": "M28",
+   "ask": "schemes for prisoners",
+   "name": "Educational Assistance To Children Of Prisoners",
+   "n": 204
+  },
+  {
+   "question_id": "M22",
+   "ask": "schemes for hearing aids",
+   "name": "Sruthitharangam (Cochlear Implantation Scheme)",
+   "n": 205
+  },
+  {
+   "question_id": "M10",
+   "ask": "I want to go abroad to study",
+   "name": "Chief Ministers’ Education Assistance Scheme",
+   "n": 206
+  },
+  {
+   "question_id": "M17",
+   "ask": "my baby is underweight",
+   "name": "Mukhyamantri Mahalakshmi Kit Yojana",
+   "n": 207
+  },
+  {
+   "question_id": "M5",
+   "ask": "my child stopped going to school because we are poor",
+   "name": "Cancer Suraksha Scheme",
+   "n": 208
+  },
+  {
+   "question_id": "M6",
+   "ask": "I want to dig a well on my farm",
+   "name": "Mukhyamantri Sudharit Kamdhenu Scheme",
+   "n": 209
+  },
+  {
+   "question_id": "M20",
+   "ask": "schemes for truck drivers",
+   "name": "Asangathit Karmakar Samachar-Patr Hawker Cycle Sahayata Yojana",
+   "n": 210
+  },
+  {
+   "question_id": "M30",
+   "ask": "schemes for toddy tappers",
+   "name": "Motorisation Of Traditional Crafts",
+   "n": 211
+  },
+  {
+   "question_id": "4",
+   "ask": "schemes for disabled people in Tamil Nadu",
+   "name": "Indira Gandhi National Disability Pension Scheme - Tamil Nadu",
+   "repeat": true,
+   "n": 212
+  },
+  {
+   "question_id": "M7",
+   "ask": "I need glasses, my eyes are weak",
+   "name": "Scheme for Giving Awards to Traditional Artists",
+   "n": 213
+  },
+  {
+   "question_id": "M8",
+   "ask": "my husband drinks and beats me",
+   "name": "Mukhyamantri Matsya Sampada Yojana",
+   "n": 214
+  },
+  {
+   "question_id": "M12",
+   "ask": "I want to start raising goats",
+   "name": "Group Supply Of Goats And Sheep",
+   "n": 215
+  },
+  {
+   "question_id": "32",
+   "ask": "schemes for disabled people in Coimbatore",
+   "name": "Sparsh Abhiyan: Surgery to Prevent Disability of Poor and Destitute Disabled People of Madhya Pradesh",
+   "repeat": false,
+   "n": 216
+  },
+  {
+   "question_id": "F33",
+   "ask": "I am pregnant and have no money for the hospital",
+   "name": "Prasuti Sahayata Yojana",
+   "n": 217
+  },
+  {
+   "question_id": "M26",
+   "ask": "schemes for tea garden workers",
+   "name": "\"Interest Subvention on Working Capital\" under the \"Assam Tea Industries Special Incentives Scheme\"",
+   "n": 218
+  },
+  {
+   "question_id": "M5",
+   "ask": "my child stopped going to school because we are poor",
+   "name": "Chief Minister’s Girl Child Protection Scheme-I",
+   "n": 219
+  },
+  {
+   "question_id": "73",
+   "ask": "I want to open a small shop but have no money",
+   "name": "Small Business (GBCDC)",
+   "n": 220
+  },
+  {
+   "question_id": "M6",
+   "ask": "I want to dig a well on my farm",
+   "name": "Krushi Mahotsav",
+   "n": 221
+  },
+  {
+   "question_id": "F3",
+   "ask": "scholarships for girls in Rajasthan",
+   "name": "Urdu Scholarship- Rajasthan",
+   "n": 222
+  },
+  {
+   "question_id": "73",
+   "ask": "I want to open a small shop but have no money",
+   "name": "Manav Garima Yojana",
+   "n": 223
+  },
+  {
+   "question_id": "M4",
+   "ask": "I lost my job at the factory",
+   "name": "Basic Agriculture Training Centre Scheme",
+   "n": 224
+  },
+  {
+   "question_id": "F33",
+   "ask": "I am pregnant and have no money for the hospital",
+   "name": "Maternity Benefit Scheme - Telangana",
+   "n": 225
+  },
+  {
+   "question_id": "F14",
+   "ask": "schemes for street vendors",
+   "name": "Allotment of Commercial Shops",
+   "n": 226
+  },
+  {
+   "question_id": "13",
+   "ask": "schemes for ex-servicemen in Uttarakhand",
+   "name": "Scholarship for Engineering and Medical Education",
+   "repeat": true,
+   "n": 227
+  },
+  {
+   "question_id": "F36",
+   "ask": "I want to learn tailoring",
+   "name": "Leather Training Scheme - Rajasthan",
+   "n": 228
+  },
+  {
+   "question_id": "M26",
+   "ask": "schemes for tea garden workers",
+   "name": "Assam Tea Plantations Provident Fund Scheme",
+   "n": 229
+  },
+  {
+   "question_id": "M14",
+   "ask": "I am leaving the army next year, what help is there",
+   "name": "Additional Pension to 100% Disabled Ex-Serviceman having Children",
+   "n": 230
+  },
+  {
+   "question_id": "10",
+   "ask": "schemes for senior citizens in Himachal Pradesh",
+   "name": "Old-Age Pension Scheme",
+   "repeat": true,
+   "n": 231
+  },
+  {
+   "question_id": "M20",
+   "ask": "schemes for truck drivers",
+   "name": "Motor Vehicle Driver-Conductor Welfare Scheme- Chief Minister Self-Employment Scheme for Drivers/Conductors",
+   "n": 232
+  },
+  {
+   "question_id": "M5",
+   "ask": "my child stopped going to school because we are poor",
+   "name": "Mukhyamantri Samajik Sahayata Prakalpa - Old and Infirm",
+   "n": 233
+  },
+  {
+   "question_id": "M6",
+   "ask": "I want to dig a well on my farm",
+   "name": "MMKY-New Tank Excavation Under Brackish Water Aquaculture",
+   "n": 234
+  },
+  {
+   "question_id": "M35",
+   "ask": "help for deaf people in Gujarat",
+   "name": "Go-Green Three Wheelers Scheme (GBOCWWB)",
+   "n": 235
+  },
+  {
+   "question_id": "M4",
+   "ask": "I lost my job at the factory",
+   "name": "Sponsorship Scheme (90% Centrally Funded)",
+   "n": 236
+  },
+  {
+   "question_id": "67",
+   "ask": "my husband died and I have no income",
+   "name": "Indira Gandhi National Widow Pension Scheme - Tamil Nadu",
+   "n": 237
+  },
+  {
+   "question_id": "67",
+   "ask": "my husband died and I have no income",
+   "name": "Widow Pension-West Bengal",
+   "n": 238
+  },
+  {
+   "question_id": "M33",
+   "ask": "loans for young people to start a business in Tamil Nadu",
+   "name": "District Central Cooperative Banks and through its Branches: For SSI Unit Loan and Other NFS Activities",
+   "n": 239
+  },
+  {
+   "question_id": "M25",
+   "ask": "schemes for inventors",
+   "name": "\"Innovation in Technology [Product (or) Process]\" under “Motivation of Entrepreneurs to Start Industries and Fiscal Assistance to Industries - State Awards to Micro, Small and Medium Enterprises”",
+   "n": 240
+  },
+  {
+   "question_id": "69",
+   "ask": "my crops were destroyed by rain",
+   "name": "Investment Grant for Farmers with More than 2 Hectares of Agricultural Land",
+   "n": 241
+  },
+  {
+   "question_id": "M33",
+   "ask": "loans for young people to start a business in Tamil Nadu",
+   "name": "Unemployed Youth Employment Generation Programme",
+   "n": 242
+  },
+  {
+   "question_id": "M29",
+   "ask": "organic manure schemes",
+   "name": "Scheme on Promotion of Use of Liquid Fermented Organic Manure (LFOM) for Increasing Organic Carbon in Soil",
+   "n": 243
+  },
+  {
+   "question_id": "M2",
+   "ask": "my crops failed because there was no rain",
+   "name": "Mission on Integrated Development of Horticulture- NHM and HMNEH",
+   "n": 244
+  },
+  {
+   "question_id": "M27",
+   "ask": "crop storage schemes",
+   "name": "Farm Storage Structure Scheme",
+   "n": 245
+  },
+  {
+   "question_id": "M30",
+   "ask": "schemes for toddy tappers",
+   "name": "Assistance to Scheduled Castes for Fisheries",
+   "n": 246
+  },
+  {
+   "question_id": "M24",
+   "ask": "schemes for actors and musicians",
+   "name": "\"Exhibition\" Component of the \"Development Of Handicrafts\" Scheme",
+   "n": 247
+  },
+  {
+   "question_id": "M20",
+   "ask": "schemes for truck drivers",
+   "name": "Free Training for Vehicle Drivers",
+   "n": 248
+  },
+  {
+   "question_id": "M22",
+   "ask": "schemes for hearing aids",
+   "name": "Hearing Aid Grant (Sainik Welfare)",
+   "n": 249
+  },
+  {
+   "question_id": "M9",
+   "ask": "I have cancer and can't pay for treatment",
+   "name": "Grants In Aid To SC/ST Patients Suffering From Cancer And Other Malignant Diseases",
+   "n": 250
+  },
+  {
+   "question_id": "23",
+   "ask": "schemes for orphans in Delhi",
+   "name": "Financial Assistance For The Marriage Of Daughters Of Poor Widows And Orphan Girls",
+   "repeat": true,
+   "n": 251
+  },
+  {
+   "question_id": "M13",
+   "ask": "my father died while fishing at sea",
+   "name": "Mukhyamantri Majadoor Suraksha Yojana",
+   "n": 252
+  },
+  {
+   "question_id": "12",
+   "ask": "housing schemes in Chhattisgarh",
+   "name": "Pradhan Mantri Awaas Yojana - Gramin",
+   "n": 253
+  },
+  {
+   "question_id": "M15",
+   "ask": "I got injured on a building site",
+   "name": "Compensation for Livestock Loss Caused by Wild Animals",
+   "n": 254
+  },
+  {
+   "question_id": "M5",
+   "ask": "my child stopped going to school because we are poor",
+   "name": "Beti Hai Anmol Yojana",
+   "n": 255
+  },
+  {
+   "question_id": "M7",
+   "ask": "I need glasses, my eyes are weak",
+   "name": "Rajiv Gandhi Family Insurance Scheme",
+   "n": 256
+  },
+  {
+   "question_id": "M2",
+   "ask": "my crops failed because there was no rain",
+   "name": "Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom:Small Cardamom Irrigation Land Development : Rain water harvesting structure (nos)",
+   "n": 257
+  },
+  {
+   "question_id": "M28",
+   "ask": "schemes for prisoners",
+   "name": "Gallantry Medal – PMG/GM",
+   "n": 258
+  },
+  {
+   "question_id": "M10",
+   "ask": "I want to go abroad to study",
+   "name": "Foreign Education Scheme",
+   "n": 259
+  },
+  {
+   "question_id": "M7",
+   "ask": "I need glasses, my eyes are weak",
+   "name": "Pradhan Mantri Suraksha Bima Yojana",
+   "n": 260
+  },
+  {
+   "question_id": "M6",
+   "ask": "I want to dig a well on my farm",
+   "name": "To Assist the Farmers for Construction of Community Base Water Tank/Storage Structure for Efficient Use of Water Through Drip Irrigation",
+   "n": 261
+  },
+  {
+   "question_id": "M22",
+   "ask": "schemes for hearing aids",
+   "name": "Financial Assistance for Purchase of Spectacles, Denture, Hearing Aid (CBOCWWB)",
+   "n": 262
+  },
+  {
+   "question_id": "M30",
+   "ask": "schemes for toddy tappers",
+   "name": "Funeral Assistance Scheme (PULWS)",
+   "n": 263
+  },
+  {
+   "question_id": "M24",
+   "ask": "schemes for actors and musicians",
+   "name": "Lifetime Contribution to Konkani Cinema Award",
+   "n": 264
+  },
+  {
+   "question_id": "90",
+   "ask": "coaching for competitive exams",
+   "name": "Training Assistance for Competitive Examinations",
+   "n": 265
+  },
+  {
+   "question_id": "M16",
+   "ask": "I want to buy an auto to drive for a living",
+   "name": "Grant of Subsidy for Procurement of Vehicle",
+   "n": 266
+  },
+  {
+   "question_id": "67",
+   "ask": "my husband died and I have no income",
+   "name": "Destitute Widow Pension Scheme - Uttarakhand",
+   "n": 267
+  },
+  {
+   "question_id": "M27",
+   "ask": "crop storage schemes",
+   "name": "Krishonnati Yojana - Sub Mission On Seed And Planting Material (SMSP)",
+   "n": 268
+  },
+  {
+   "question_id": "68",
+   "ask": "I lost my job and need work",
+   "name": "Mukhyamantri Protsahan Yojana Jharkhand",
+   "n": 269
+  },
+  {
+   "question_id": "M4",
+   "ask": "I lost my job at the factory",
+   "name": "Accidental Death Assistance Scheme- Gujarat Labour Welfare Board",
+   "n": 270
+  },
+  {
+   "question_id": "M10",
+   "ask": "I want to go abroad to study",
+   "name": "Padho Pardesh",
+   "n": 271
+  },
+  {
+   "question_id": "M15",
+   "ask": "I got injured on a building site",
+   "name": "Medical Assistance for the Construction Workers",
+   "n": 272
+  },
+  {
+   "question_id": "M19",
+   "ask": "schemes for barbers",
+   "name": "Rajiv Gandhi Gramin Bhoomihin Krishi Majdoor Nyay Yojana",
+   "n": 273
+  },
+  {
+   "question_id": "M10",
+   "ask": "I want to go abroad to study",
+   "name": "Comprehensive Educational Loan Scheme - Sikkim",
+   "n": 274
+  },
+  {
+   "question_id": "M19",
+   "ask": "schemes for barbers",
+   "name": "Financial Assistance to Launderers and Barbers",
+   "n": 275
+  },
+  {
+   "question_id": "M22",
+   "ask": "schemes for hearing aids",
+   "name": "Behind the Ear Hearing Aids by Welfare of Differently Abled Persons",
+   "n": 276
+  },
+  {
+   "question_id": "M28",
+   "ask": "schemes for prisoners",
+   "name": "Educational Assistance To Children Of Prisoners (Pursuing Professional Course)",
+   "n": 277
+  },
+  {
+   "question_id": "24",
+   "ask": "insurance schemes for workers in Puducherry",
+   "name": "Funeral Assistance Scheme (PBAOCWWB)",
+   "n": 278
+  },
+  {
+   "question_id": "72",
+   "ask": "I can't walk and need a wheelchair",
+   "name": "Modified Special Wheel Chairs for Persons Affected with Cerebral Palsy",
+   "n": 279
+  },
+  {
+   "question_id": "15",
+   "ask": "schemes for girls in Haryana",
+   "name": "Mukhya Mantri Vivah Shagun Yojna",
+   "repeat": true,
+   "n": 280
+  },
+  {
+   "question_id": "M20",
+   "ask": "schemes for truck drivers",
+   "name": "Motor Vehicle Driver-Conductor Welfare Scheme- Training and Rehabilitation in Case of Permanent Disability due to Accident",
+   "n": 281
+  },
+  {
+   "question_id": "M15",
+   "ask": "I got injured on a building site",
+   "name": "Accidental Death Assistance Scheme (GBOCWWB)",
+   "n": 282
+  },
+  {
+   "question_id": "69",
+   "ask": "my crops were destroyed by rain",
+   "name": "Compensation for Crop Damage Caused by Wildlife (in Revenue and Forest Villages)",
+   "n": 283
+  },
+  {
+   "question_id": "M5",
+   "ask": "my child stopped going to school because we are poor",
+   "name": "Free Supply of Note Books to the Children of Poor Widows",
+   "n": 284
+  },
+  {
+   "question_id": "M4",
+   "ask": "I lost my job at the factory",
+   "name": "Scholarship for Fatherless Girls",
+   "n": 285
+  },
+  {
+   "question_id": "M11",
+   "ask": "we have no electricity at home",
+   "name": "Go-Green Shramik Scheme (GBOCWWB)",
+   "n": 286
+  },
+  {
+   "question_id": "M18",
+   "ask": "I make baskets and want to sell more",
+   "name": "Simplification of Sale Process of Herbal Products - Herbal Research and Development Institute, Uttarakhand",
+   "n": 287
+  },
+  {
+   "question_id": "M15",
+   "ask": "I got injured on a building site",
+   "name": "Assistance Scheme For Construction Worker In Case Of General Or Accidental Death Or Injury",
+   "n": 288
+  },
+  {
+   "question_id": "M14",
+   "ask": "I am leaving the army next year, what help is there",
+   "name": "Dr. D.S. Kothari Post Doctoral Fellowships In Sciences",
+   "n": 289
+  },
+  {
+   "question_id": "M35",
+   "ask": "help for deaf people in Gujarat",
+   "name": "Group Accident Insurance Scheme under PMMSY: Permanent Partial Disability Gujarat",
+   "n": 290
+  },
+  {
+   "question_id": "85",
+   "ask": "hearing aid assistance",
+   "name": "Fitter Training to Hearing Impaired Persons",
+   "n": 291
+  },
+  {
+   "question_id": "M26",
+   "ask": "schemes for tea garden workers",
+   "name": "Tea Development Scheme",
+   "n": 292
+  },
+  {
+   "question_id": "M31",
+   "ask": "money for girls going to college in Punjab",
+   "name": "Bebe Nanki Laadli Beti Kalyan Scheme",
+   "n": 293
+  },
+  {
+   "question_id": "67",
+   "ask": "my husband died and I have no income",
+   "name": "Delhi Pension Scheme To Women In Distress (Widow Pension)",
+   "n": 294
+  },
+  {
+   "question_id": "M6",
+   "ask": "I want to dig a well on my farm",
+   "name": "Tubewell Installation /Pond Construction",
+   "n": 295
+  },
+  {
+   "question_id": "M20",
+   "ask": "schemes for truck drivers",
+   "name": "West Bengal Transport Workers’ Social Security Scheme: Assistance on Hospitalization",
+   "n": 296
+  },
+  {
+   "question_id": "M26",
+   "ask": "schemes for tea garden workers",
+   "name": "Primary Cooperative Agriculture and Rural Development Bank: For Plantation (Tea)",
+   "n": 297
+  },
+  {
+   "question_id": "M30",
+   "ask": "schemes for toddy tappers",
+   "name": "Deepawali Cash Gift Scheme (PULWS)",
+   "n": 298
+  },
+  {
+   "question_id": "M15",
+   "ask": "I got injured on a building site",
+   "name": "15 Days Skill Up-gradation Training",
+   "n": 299
+  },
+  {
+   "question_id": "M32",
+   "ask": "help for old people living alone in Kerala",
+   "name": "Self-Employment loan scheme for Minority Widows, Divorcees / Abandoned Women",
+   "n": 300
+  },
+  {
+   "question_id": "M29",
+   "ask": "organic manure schemes",
+   "name": "Development of Manures & Fertilizers: Assistance for construction/Installation of Organic Manure Units",
+   "n": 301
+  },
+  {
+   "question_id": "M26",
+   "ask": "schemes for tea garden workers",
+   "name": "Tea Development and Promotion Scheme (TDPS): Plantation Development for Small Tea Growers (PDSTG): Mechanization for Individual Small Growers",
+   "n": 302
+  },
+  {
+   "question_id": "M5",
+   "ask": "my child stopped going to school because we are poor",
+   "name": "Scheme of Free Supply of Textbooks, Stationery, Uniforms and Footwears to Poor Children",
+   "n": 303
+  },
+  {
+   "question_id": "M11",
+   "ask": "we have no electricity at home",
+   "name": "Coaching Assistance Scheme for Preparation of Recruitment Exams for Scheduled Caste Students",
+   "n": 304
+  },
+  {
+   "question_id": "M14",
+   "ask": "I am leaving the army next year, what help is there",
+   "name": "Immediate Assistance for Severe Injury in Road/Fire Accident (Sainik Welfare)",
+   "n": 305
+  },
+  {
+   "question_id": "M8",
+   "ask": "my husband drinks and beats me",
+   "name": "Hand Pump Yojana",
+   "n": 306
+  },
+  {
+   "question_id": "M12",
+   "ask": "I want to start raising goats",
+   "name": "Subsidy Scheme For Establishment Of Goat Unit (10+1) For Scheduled Tribe Women",
+   "n": 307
+  },
+  {
+   "question_id": "M18",
+   "ask": "I make baskets and want to sell more",
+   "name": "Khadi Gramodyog Vikas Yojana: Khadi Vikas Yojana",
+   "n": 308
+  },
+  {
+   "question_id": "M33",
+   "ask": "loans for young people to start a business in Tamil Nadu",
+   "name": "District Central Cooperative Banks and through its Branches: For Professional Loan to Doctors, Engineers and Self Employed Professional",
+   "n": 309
+  },
+  {
+   "question_id": "M2",
+   "ask": "my crops failed because there was no rain",
+   "name": "Agricultural Investment Grant (in Case of Crop Damage of 33% or More)",
+   "n": 310
+  },
+  {
+   "question_id": "F34",
+   "ask": "my son is blind and needs help with school",
+   "name": "Readers Allowance to Visually Impaired Persons",
+   "n": 311
+  },
+  {
+   "question_id": "M9",
+   "ask": "I have cancer and can't pay for treatment",
+   "name": "Cancer Day Care Centre - Uttarakhand",
+   "n": 312
+  },
+  {
+   "question_id": "M13",
+   "ask": "my father died while fishing at sea",
+   "name": "Natural Calamity Relief to Fishermen of State",
+   "n": 313
+  },
+  {
+   "question_id": "M4",
+   "ask": "I lost my job at the factory",
+   "name": "Unemployment Allowance to Differently Abled Persons",
+   "n": 314
+  },
+  {
+   "question_id": "71",
+   "ask": "my father is 70 and has no pension",
+   "name": "Old Age Pension Scheme - Uttarakhand",
+   "n": 315
+  },
+  {
+   "question_id": "M5",
+   "ask": "my child stopped going to school because we are poor",
+   "name": "Award of Opportunity Cost to Parents of Scheduled Caste Girl Students",
+   "n": 316
+  },
+  {
+   "question_id": "M30",
+   "ask": "schemes for toddy tappers",
+   "name": "\"Immediate Relief Assistance\" under \"Welfare and Relief for Fishermen During Lean Seasons and Natural Calamities Scheme\"",
+   "n": 317
+  },
+  {
+   "question_id": "96",
+   "ask": "I am a 67 year old man in Rajasthan, OBC, family income 80000 a year, below poverty line. Which schemes am I eligible for?",
+   "name": "Mahatma Gandhi National Rural Employment Guarantee Act",
+   "repeat": true,
+   "n": 318
+  },
+  {
+   "question_id": "M1",
+   "ask": "I want to open a small shop",
+   "name": "Semi-Commercial Duck Farming",
+   "n": 319
+  },
+  {
+   "question_id": "M20",
+   "ask": "schemes for truck drivers",
+   "name": "Amma Two Wheeler Scheme for Working Women",
+   "n": 320
+  },
+  {
+   "question_id": "M12",
+   "ask": "I want to start raising goats",
+   "name": "Establishment of Goat Unit (10 +1)",
+   "n": 321
+  },
+  {
+   "question_id": "M27",
+   "ask": "crop storage schemes",
+   "name": "Assistance for Establishment of On farm Storage for Sorting-Grading",
+   "n": 322
+  },
+  {
+   "question_id": "70",
+   "ask": "I want to study but my parents can't afford college",
+   "name": "Merit·cum·Means Scholarships For Under Graduate Studies In Various Branches Of Agriculture And Animal Science Subjects",
+   "repeat": true,
+   "n": 323
+  },
+  {
+   "question_id": "90",
+   "ask": "coaching for competitive exams",
+   "name": "Coaching For Higher Studies",
+   "n": 324
+  },
+  {
+   "question_id": "M22",
+   "ask": "schemes for hearing aids",
+   "name": "Scheme Of Assistance To Persons With Disabilities For Purchase/Fitting Of Aids And Appliances",
+   "n": 325
+  },
+  {
+   "question_id": "M27",
+   "ask": "crop storage schemes",
+   "name": "Meghalaya Agriculture Warehouse Scheme",
+   "n": 326
+  },
+  {
+   "question_id": "M27",
+   "ask": "crop storage schemes",
+   "name": "Registration for Crop Procurement",
+   "n": 327
+  },
+  {
+   "question_id": "M5",
+   "ask": "my child stopped going to school because we are poor",
+   "name": "General Poor Class Scholarship (Class 6 to 8)",
+   "n": 328
+  },
+  {
+   "question_id": "89",
+   "ask": "schemes for journalists",
+   "name": "Scheme for Grant of Pension Benefits to Journalists",
+   "n": 329
+  },
+  {
+   "question_id": "M9",
+   "ask": "I have cancer and can't pay for treatment",
+   "name": "Chief Minister’s Free Cancer Chemotherapy Scheme",
+   "n": 330
+  },
+  {
+   "question_id": "M27",
+   "ask": "crop storage schemes",
+   "name": "Assistance in Packing Materials under Post Harvest Management of Horticultural Produce",
+   "n": 331
+  },
+  {
+   "question_id": "28",
+   "ask": "central schemes for entrepreneurs",
+   "name": "Consortia & Tender Marketing Scheme",
+   "n": 332
+  },
+  {
+   "question_id": "M27",
+   "ask": "crop storage schemes",
+   "name": "Payment Related to Wheat Procurement",
+   "n": 333
+  },
+  {
+   "question_id": "M1",
+   "ask": "I want to open a small shop",
+   "name": "Pradhan Mantri Formalisation Of Micro Food Processing Enterprises",
+   "n": 334
+  },
+  {
+   "question_id": "M24",
+   "ask": "schemes for actors and musicians",
+   "name": "Team Production Award",
+   "n": 335
+  },
+  {
+   "question_id": "M12",
+   "ask": "I want to start raising goats",
+   "name": "Prani Sampad Samruddhi Yojana: Small Scale Goat / Sheep Farming (10+1 Capacity)",
+   "n": 336
+  },
+  {
+   "question_id": "M14",
+   "ask": "I am leaving the army next year, what help is there",
+   "name": "Assistance for Daughter's Marriage",
+   "n": 337
+  },
+  {
+   "question_id": "M11",
+   "ask": "we have no electricity at home",
+   "name": "Credit Linked Subsidy Scheme for Middle Income Group",
+   "n": 338
+  },
+  {
+   "question_id": "M10",
+   "ask": "I want to go abroad to study",
+   "name": "Backward Classes Foreign Study Scholarship Scheme",
+   "n": 339
+  },
+  {
+   "question_id": "M14",
+   "ask": "I am leaving the army next year, what help is there",
+   "name": "Cash Grant in lieu of Sewing Machine",
+   "n": 340
+  },
+  {
+   "question_id": "M15",
+   "ask": "I got injured on a building site",
+   "name": "Rajasthan Chief Minister's Relief Fund - Accident Assistance",
+   "n": 341
+  },
+  {
+   "question_id": "M10",
+   "ask": "I want to go abroad to study",
+   "name": "Foreign Study Loan",
+   "n": 342
+  },
+  {
+   "question_id": "F21",
+   "ask": "electric rickshaw schemes",
+   "name": "Dr. B. R. Ambedkar’s Electric Auto (e-Auto) Subsidy Scheme",
+   "n": 343
+  },
+  {
+   "question_id": "M5",
+   "ask": "my child stopped going to school because we are poor",
+   "name": "Mukhyamantri Samajik Sahayata Prakalpa - Vulnerable Women",
+   "n": 344
+  },
+  {
+   "question_id": "M3",
+   "ask": "I need help paying for my daughter's wedding",
+   "name": "Financial Assistance for Daughter's Marriage (UKBOCWWB)",
+   "n": 345
+  },
+  {
+   "question_id": "M6",
+   "ask": "I want to dig a well on my farm",
+   "name": "Nalkoop Khanan Yojana- Madhya Pradesh",
+   "n": 346
+  },
+  {
+   "question_id": "M4",
+   "ask": "I lost my job at the factory",
+   "name": "Green Passage Scheme",
+   "n": 347
+  },
+  {
+   "question_id": "M6",
+   "ask": "I want to dig a well on my farm",
+   "name": "Assistance to General Farmers for Installation of Submersible / Centrifugal Motor Pumpsets With Accessories",
+   "n": 348
+  },
+  {
+   "question_id": "M24",
+   "ask": "schemes for actors and musicians",
+   "name": "Young Achievers Awards",
+   "n": 349
+  },
+  {
+   "question_id": "F34",
+   "ask": "my son is blind and needs help with school",
+   "name": "Grant of Stipends to the Physically Handicapped Students",
+   "n": 350
+  },
+  {
+   "question_id": "F36",
+   "ask": "I want to learn tailoring",
+   "name": "Skill Development Training - 90 Days Skill Development Training Programme in Curtain & Garment Stitching",
+   "n": 351
+  },
+  {
+   "question_id": "F37",
+   "ask": "I am a single mother with two children",
+   "name": "RMEWF-Financial Assistance To 100% Disabled Child Of Ex-Servicemen",
+   "n": 352
+  },
+  {
+   "question_id": "12",
+   "ask": "housing schemes in Chhattisgarh",
+   "name": "Youth Hostel Scheme",
+   "n": 353
+  },
+  {
+   "question_id": "M6",
+   "ask": "I want to dig a well on my farm",
+   "name": "Pathari Kshetr Talab Nirman Aadharit Matsya Paalan ki Yojana",
+   "n": 354
+  },
+  {
+   "question_id": "M15",
+   "ask": "I got injured on a building site",
+   "name": "Medical Assistance (A.B.O.C.W.W.B)",
+   "n": 355
+  },
+  {
+   "question_id": "68",
+   "ask": "I lost my job and need work",
+   "name": "Unemployment Allowance Scheme",
+   "n": 356
+  },
+  {
+   "question_id": "M14",
+   "ask": "I am leaving the army next year, what help is there",
+   "name": "RMEWF-Financial Assistance For Ex-Servicemen In Penury",
+   "n": 357
+  },
+  {
+   "question_id": "M16",
+   "ask": "I want to buy an auto to drive for a living",
+   "name": "Parivahan Scheme (GBCDC)",
+   "n": 358
+  },
+  {
+   "question_id": "M35",
+   "ask": "help for deaf people in Gujarat",
+   "name": "Farmers Accidental Insurance Scheme",
+   "n": 359
+  },
+  {
+   "question_id": "M17",
+   "ask": "my baby is underweight",
+   "name": "Mukhyamantri Sampoorna Pushti Yojana: Nutrition for Severely Underweight and Moderately Acute Malnourished Children (3 years - 6 years)",
+   "n": 360
+  },
+  {
+   "question_id": "M14",
+   "ask": "I am leaving the army next year, what help is there",
+   "name": "HSCST Fellowship Programme",
+   "n": 361
+  },
+  {
+   "question_id": "M13",
+   "ask": "my father died while fishing at sea",
+   "name": "\"Conversion/Modernisation of Mechanised Fishing Boats for Deep Sea Fishing\" under \"Financial Assistance for Availing Subsidy Components for the Development of Marine Fisheries\"",
+   "n": 362
+  },
+  {
+   "question_id": "M32",
+   "ask": "help for old people living alone in Kerala",
+   "name": "Vayomadhuram Scheme For Providing Glucometer To Senior Citizens",
+   "n": 363
+  },
+  {
+   "question_id": "M33",
+   "ask": "loans for young people to start a business in Tamil Nadu",
+   "name": "New Entrepreneur-cum-enterprise Development Scheme",
+   "n": 364
+  },
+  {
+   "question_id": "M1",
+   "ask": "I want to open a small shop",
+   "name": "Aatmanirbhar Gujarat Scheme for assistance to MSMEs: Assistance for Reimbursement of CGTMSE Fees",
+   "n": 365
+  },
+  {
+   "question_id": "M29",
+   "ask": "organic manure schemes",
+   "name": "Vermicompost Ikai",
+   "n": 366
+  },
+  {
+   "question_id": "M11",
+   "ask": "we have no electricity at home",
+   "name": "PM – Surya Ghar: Muft Bijli Yojana",
+   "n": 367
+  },
+  {
+   "question_id": "M28",
+   "ask": "schemes for prisoners",
+   "name": "SAKSHAM - KVK 2.0",
+   "n": 368
+  },
+  {
+   "question_id": "M27",
+   "ask": "crop storage schemes",
+   "name": "Procurement of Food Grains From Farmers at Support Price",
+   "n": 369
+  },
+  {
+   "question_id": "M35",
+   "ask": "help for deaf people in Gujarat",
+   "name": "Financial Assistance to Destitute Elderly and Disabled Person",
+   "n": 370
+  },
+  {
+   "question_id": "F36",
+   "ask": "I want to learn tailoring",
+   "name": "\"Training in Silk\" Component of the \"Development of Silk\" Scheme",
+   "n": 371
+  },
+  {
+   "question_id": "M14",
+   "ask": "I am leaving the army next year, what help is there",
+   "name": "Security Related Expenditure (Relief and Rehabilitation)",
+   "n": 372
+  },
+  {
+   "question_id": "68",
+   "ask": "I lost my job and need work",
+   "name": "Unemployment Allowance to Differently Abled Persons",
+   "n": 373
+  },
+  {
+   "question_id": "M34",
+   "ask": "schemes for cattle owners in Haryana",
+   "name": "Pandit Deen Dayal Upadhyay Samoohik Pashudhan Beema Yojana",
+   "n": 374
+  },
+  {
+   "question_id": "M15",
+   "ask": "I got injured on a building site",
+   "name": "Accidental Death Benefit Scheme (PBAOCWWB)",
+   "n": 375
+  },
+  {
+   "question_id": "F3",
+   "ask": "scholarships for girls in Rajasthan",
+   "name": "Transgender Utthan Kosh - Pre Matric Scholarship for Studying Transgender",
+   "n": 376
+  },
+  {
+   "question_id": "M29",
+   "ask": "organic manure schemes",
+   "name": "AGR-4 Scheduled Castes Sub-Plan for Distribution of Seeds and Fertilizers Input Kits at Subsidised Rates to Scheduled Caste Cultivators",
+   "n": 377
+  },
+  {
+   "question_id": "M8",
+   "ask": "my husband drinks and beats me",
+   "name": "Jal Jeevan Mission",
+   "n": 378
+  },
+  {
+   "question_id": "M24",
+   "ask": "schemes for actors and musicians",
+   "name": "\"Advance/High Skill Training in Coir\" Component of the \"Development of Coir\" Scheme",
+   "n": 379
+  },
+  {
+   "question_id": "16",
+   "ask": "schemes for unemployed youth in Goa",
+   "name": "Short Term Professional Training Courses",
+   "n": 380
+  },
+  {
+   "question_id": "M29",
+   "ask": "organic manure schemes",
+   "name": "Paramparagat Krishi Vikas Yojana",
+   "n": 381
+  },
+  {
+   "question_id": "M24",
+   "ask": "schemes for actors and musicians",
+   "name": "\"Outstanding Artisan of the Year\" under “Motivation of Entrepreneurs to Start Industries and Fiscal Assistance to Industries - State Awards to Micro, Small and Medium Enterprises”",
+   "n": 382
+  },
+  {
+   "question_id": "M28",
+   "ask": "schemes for prisoners",
+   "name": "Swatantrata Sainik Samman Pension Scheme",
+   "n": 383
+  },
+  {
+   "question_id": "M28",
+   "ask": "schemes for prisoners",
+   "name": "Sanjay Gandhi Niradhar Grant Scheme",
+   "n": 384
+  },
+  {
+   "question_id": "35",
+   "ask": "pension schemes in Kochi",
+   "name": "Family Pension Scheme (UKBOCWWB)",
+   "repeat": false,
+   "n": 385
+  },
+  {
+   "question_id": "F38",
+   "ask": "I need money to buy a cow",
+   "name": "Pashu Palan Yojana (GTKVN)",
+   "n": 386
+  },
+  {
+   "question_id": "M3",
+   "ask": "I need help paying for my daughter's wedding",
+   "name": "Mai Ramabai Ambedakar Saat Phera Samuh Lagna Yojana",
+   "n": 387
+  },
+  {
+   "question_id": "M6",
+   "ask": "I want to dig a well on my farm",
+   "name": "Niji Talabon Ka Jirnoddhar Ki Yojana",
+   "n": 388
+  },
+  {
+   "question_id": "M20",
+   "ask": "schemes for truck drivers",
+   "name": "Atal Mission For Rejuvenation And Urban Transformation",
+   "n": 389
+  },
+  {
+   "question_id": "M11",
+   "ask": "we have no electricity at home",
+   "name": "Zupda Vijlikaran Yojana",
+   "n": 390
+  },
+  {
+   "question_id": "M3",
+   "ask": "I need help paying for my daughter's wedding",
+   "name": "Marriage Grant for the Marriage of the Daughter of War Disabled Ex-Servicemen above 50% Disability",
+   "n": 391
+  },
+  {
+   "question_id": "M30",
+   "ask": "schemes for toddy tappers",
+   "name": "Group Accident Insurance Scheme under PMMSY: Accidental death or Permanent Total Disability Gujarat",
+   "n": 392
+  },
+  {
+   "question_id": "M17",
+   "ask": "my baby is underweight",
+   "name": "Mukhyamantri Sampoorna Pushti Yojana: Nutrition for Severely Underweight and Moderately Acute Malnourished Children (6 months - 3 years)",
+   "n": 393
+  },
+  {
+   "question_id": "M13",
+   "ask": "my father died while fishing at sea",
+   "name": "Supply of Insulated Boxes",
+   "n": 394
+  },
+  {
+   "question_id": "M24",
+   "ask": "schemes for actors and musicians",
+   "name": "Revised Education Scheme For Children Of Artisans/Weavers Of Handicrafts And Handloom Departments",
+   "n": 395
+  },
+  {
+   "question_id": "71",
+   "ask": "my father is 70 and has no pension",
+   "name": "Union Territory of Lakshadweep Pension Scheme for Old Age",
+   "n": 396
+  },
+  {
+   "question_id": "M24",
+   "ask": "schemes for actors and musicians",
+   "name": "West Bengal Artisans Financial Benefit Scheme 2024: Grant to Individual Artisans",
+   "n": 397
+  },
+  {
+   "question_id": "M9",
+   "ask": "I have cancer and can't pay for treatment",
+   "name": "Grants To Patients Suffering From Tuberculosis/Cancer And Other Major Diseases",
+   "n": 398
+  },
+  {
+   "question_id": "M1",
+   "ask": "I want to open a small shop",
+   "name": "Allotment of Commercial Shops",
+   "n": 399
+  },
+  {
+   "question_id": "M18",
+   "ask": "I make baskets and want to sell more",
+   "name": "\"Design Development Training For Master Crafts Persons\" Component of the \"Development of Handicrafts\" Scheme",
+   "n": 400
+  },
+  {
+   "question_id": "70",
+   "ask": "I want to study but my parents can't afford college",
+   "name": "Post Metric Scholarship (Denotified, Nomadic and Semi-Nomadic)",
+   "n": 401
+  },
+  {
+   "question_id": "19",
+   "ask": "schemes for artisans in Gujarat",
+   "name": "West Bengal Artisans Financial Benefit Scheme: Facilitation Supports",
+   "repeat": false,
+   "n": 402
+  },
+  {
+   "question_id": "M3",
+   "ask": "I need help paying for my daughter's wedding",
+   "name": "Vivah Sahayata Yojana - Madhya Pradesh",
+   "n": 403
+  },
+  {
+   "question_id": "7",
+   "ask": "scholarships for ST students in Jharkhand",
+   "name": "Scheme Of Coaching & Allied For Scheduled Tribes",
+   "n": 404
+  },
+  {
+   "question_id": "M16",
+   "ask": "I want to buy an auto to drive for a living",
+   "name": "Self-Employment Scheme: Vahan Loan Sahay Yojana",
+   "n": 405
+  },
+  {
+   "question_id": "M5",
+   "ask": "my child stopped going to school because we are poor",
+   "name": "Bal Ashrams",
+   "n": 406
+  },
+  {
+   "question_id": "M6",
+   "ask": "I want to dig a well on my farm",
+   "name": "National Mission on Edible Oil- Oil Palm: Replanting of Old Oil Palm Garden",
+   "n": 407
+  },
+  {
+   "question_id": "69",
+   "ask": "my crops were destroyed by rain",
+   "name": "Krishi Input Anudan Yojana",
+   "n": 408
+  },
+  {
+   "question_id": "M11",
+   "ask": "we have no electricity at home",
+   "name": "Prosthetic Aid and Appliances for Person with Disabilities",
+   "n": 409
+  },
+  {
+   "question_id": "M4",
+   "ask": "I lost my job at the factory",
+   "name": "Craftsmen Training Scheme",
+   "n": 410
+  },
+  {
+   "question_id": "M12",
+   "ask": "I want to start raising goats",
+   "name": "Integrated Sheep Development Scheme",
+   "n": 411
+  },
+  {
+   "question_id": "M14",
+   "ask": "I am leaving the army next year, what help is there",
+   "name": "Book Allowance to the Wards of Ex-Servicemen/Widows (Sainik Welfare)",
+   "n": 412
+  },
+  {
+   "question_id": "F34",
+   "ask": "my son is blind and needs help with school",
+   "name": "Computer Training Scheme for Visually Impaired Persons",
+   "n": 413
+  },
+  {
+   "question_id": "M31",
+   "ask": "money for girls going to college in Punjab",
+   "name": "Balri Birth Gift Scheme (P.B.O.C.W.W.B)",
+   "n": 414
+  },
+  {
+   "question_id": "M35",
+   "ask": "help for deaf people in Gujarat",
+   "name": "Scheme to Provide Electric Scooter to Disabled Person",
+   "n": 415
+  },
+  {
+   "question_id": "M6",
+   "ask": "I want to dig a well on my farm",
+   "name": "Soil Health Card Scheme - Uttarakhand",
+   "n": 416
+  },
+  {
+   "question_id": "F3",
+   "ask": "scholarships for girls in Rajasthan",
+   "name": "Indira Priyadarshini Award",
+   "n": 417
+  },
+  {
+   "question_id": "M9",
+   "ask": "I have cancer and can't pay for treatment",
+   "name": "Medical Expenses for Treatment of Major Ailments of a Beneficiary",
+   "n": 418
+  },
+  {
+   "question_id": "M2",
+   "ask": "my crops failed because there was no rain",
+   "name": "Farm Pond (Khet Talai) Nirman Karyakram",
+   "n": 419
+  },
+  {
+   "question_id": "M6",
+   "ask": "I want to dig a well on my farm",
+   "name": "Bihar Rajya Fasal Sahayata Yojna",
+   "n": 420
+  },
+  {
+   "question_id": "M22",
+   "ask": "schemes for hearing aids",
+   "name": "Financial Assistance of Hearing Machine/Hearing Aid to Workers and their Dependents- Haryana Labour Welfare Board",
+   "n": 421
+  },
+  {
+   "question_id": "M8",
+   "ask": "my husband drinks and beats me",
+   "name": "Mukhyamantri Gramin Peyjal Nishchay Yojana",
+   "n": 422
+  },
+  {
+   "question_id": "M9",
+   "ask": "I have cancer and can't pay for treatment",
+   "name": "Chikitsa Pratipoorti Yojana",
+   "n": 423
+  },
+  {
+   "question_id": "M35",
+   "ask": "help for deaf people in Gujarat",
+   "name": "Group Accident Insurance Scheme under PMMSY: Accidental death or Permanent Total Disability Gujarat",
+   "n": 424
+  },
+  {
+   "question_id": "M10",
+   "ask": "I want to go abroad to study",
+   "name": "6% Interest Subsidy on Loans taken through Banks for Study Abroad",
+   "n": 425
+  },
+  {
+   "question_id": "F36",
+   "ask": "I want to learn tailoring",
+   "name": "Tailoring Training To Scheduled Caste & Backward Classes Widows/Destitute Women/Girls",
+   "n": 426
+  },
+  {
+   "question_id": "M4",
+   "ask": "I lost my job at the factory",
+   "name": "Banglar Yuba Sathi",
+   "n": 427
+  },
+  {
+   "question_id": "M16",
+   "ask": "I want to buy an auto to drive for a living",
+   "name": "Sub-mission On Agriculture Mechanization",
+   "n": 428
+  },
+  {
+   "question_id": "M20",
+   "ask": "schemes for truck drivers",
+   "name": "West Bengal Transport Workers’ Social Security Scheme: Funeral Expenses",
+   "n": 429
+  },
+  {
+   "question_id": "M11",
+   "ask": "we have no electricity at home",
+   "name": "Scheme to Provide Electric Scooter to Disabled Person",
+   "n": 430
+  },
+  {
+   "question_id": "M3",
+   "ask": "I need help paying for my daughter's wedding",
+   "name": "Marriage Gift Scheme - Telangana",
+   "n": 431
+  },
+  {
+   "question_id": "72",
+   "ask": "I can't walk and need a wheelchair",
+   "name": "Calipers and Crutches - Tamil Nadu",
+   "n": 432
+  },
+  {
+   "question_id": "M10",
+   "ask": "I want to go abroad to study",
+   "name": "Loan For Foreign Study (S.E.B.C.)",
+   "n": 433
+  },
+  {
+   "question_id": "M23",
+   "ask": "schemes for maids",
+   "name": "Chief Minister Kanya Utthan Yojana",
+   "n": 434
+  },
+  {
+   "question_id": "M9",
+   "ask": "I have cancer and can't pay for treatment",
+   "name": "Free Medical Assistance (Gujarat)",
+   "n": 435
+  },
+  {
+   "question_id": "M15",
+   "ask": "I got injured on a building site",
+   "name": "Compensation Amount Towards Cattle Injury Caused by Forest Animals",
+   "n": 436
+  },
+  {
+   "question_id": "M35",
+   "ask": "help for deaf people in Gujarat",
+   "name": "Subsidy Scheme On Establishment Of - 25 Kadaknath/R.I.R. Birds Unit To Scheduled Tribes",
+   "n": 437
+  },
+  {
+   "question_id": "16",
+   "ask": "schemes for unemployed youth in Goa",
+   "name": "Tourist Guide Certification Scheme",
+   "n": 438
+  },
+  {
+   "question_id": "M32",
+   "ask": "help for old people living alone in Kerala",
+   "name": "Advocate Grant",
+   "n": 439
+  },
+  {
+   "question_id": "M3",
+   "ask": "I need help paying for my daughter's wedding",
+   "name": "Raising and Accelerating MSME Performance (RAMP) Interventions: Reimbursement of GST Amount for Promoting Destination Wedding- DNH&DD",
+   "n": 440
+  },
+  {
+   "question_id": "M30",
+   "ask": "schemes for toddy tappers",
+   "name": "Assistance to OBM Boat Owner Fishermen on Purchase of Kerosene/Petrol",
+   "n": 441
+  },
+  {
+   "question_id": "M15",
+   "ask": "I got injured on a building site",
+   "name": "Disability Assistance (ANBOCWWB)",
+   "n": 442
+  },
+  {
+   "question_id": "M9",
+   "ask": "I have cancer and can't pay for treatment",
+   "name": "Medical Assistance (A.B.O.C.W.W.B)",
+   "n": 443
+  },
+  {
+   "question_id": "71",
+   "ask": "my father is 70 and has no pension",
+   "name": "NSAP - Indira Gandhi National Old Age Pension Scheme",
+   "n": 444
+  },
+  {
+   "question_id": "M19",
+   "ask": "schemes for barbers",
+   "name": "Contributory Social Security Scheme",
+   "n": 445
+  },
+  {
+   "question_id": "M14",
+   "ask": "I am leaving the army next year, what help is there",
+   "name": "\"Capital Investment Subsidy: Physically Handicapped Persons/ Ex-Servicemen\" under \"Motivation of Entrepreneurs to Start Industries and Fiscal Assistance to Industries\"",
+   "n": 446
+  },
+  {
+   "question_id": "M26",
+   "ask": "schemes for tea garden workers",
+   "name": "Mukhya Mantrir Eti koli duti paat",
+   "n": 447
+  },
+  {
+   "question_id": "M10",
+   "ask": "I want to go abroad to study",
+   "name": "Education Loan Scheme of NMDFC",
+   "n": 448
+  },
+  {
+   "question_id": "M6",
+   "ask": "I want to dig a well on my farm",
+   "name": "Assistance to General Farmers for Sinking Tubewell",
+   "n": 449
+  },
+  {
+   "question_id": "M4",
+   "ask": "I lost my job at the factory",
+   "name": "Skill Development Training - 90 Days Skill Development Training Programme in Curtain & Garment Stitching",
+   "n": 450
+  },
+  {
+   "question_id": "M1",
+   "ask": "I want to open a small shop",
+   "name": "Manav Garima Yojana DCW (Minority)",
+   "n": 451
+  },
+  {
+   "question_id": "89",
+   "ask": "schemes for journalists",
+   "name": "6% Interest Subsidy on Loans taken for Vehicle Purchase through Banks",
+   "repeat": false,
+   "n": 452
+  },
+  {
+   "question_id": "M13",
+   "ask": "my father died while fishing at sea",
+   "name": "\"Immediate Relief Assistance\" under \"Welfare and Relief for Fishermen During Lean Seasons and Natural Calamities Scheme\"",
+   "n": 453
+  },
+  {
+   "question_id": "M13",
+   "ask": "my father died while fishing at sea",
+   "name": "\"Immediate Death Relief Assistance\" under \"Welfare and Relief for Fishermen During Lean Seasons and Natural Calamities Scheme\"",
+   "n": 454
+  },
+  {
+   "question_id": "M21",
+   "ask": "schemes for beekeepers",
+   "name": "Mission for Integrated Development of Horticulture Sub Scheme Horticulture Mission for North East and Himalayan Region- Meghalaya",
+   "n": 455
+  },
+  {
+   "question_id": "M22",
+   "ask": "schemes for hearing aids",
+   "name": "Grant for Purchase and Repair of Various Assistive Devices/Equipment for Persons with Disabilities",
+   "n": 456
+  },
+  {
+   "question_id": "M11",
+   "ask": "we have no electricity at home",
+   "name": "Gujarat State Electric Vehicle Policy",
+   "n": 457
+  },
+  {
+   "question_id": "M15",
+   "ask": "I got injured on a building site",
+   "name": "Medical Assistance Scheme (PBAOCWWB)",
+   "n": 458
+  },
+  {
+   "question_id": "M14",
+   "ask": "I am leaving the army next year, what help is there",
+   "name": "Additional Pension to Widow of Ex-Serviceman having No Child",
+   "n": 459
+  },
+  {
+   "question_id": "M8",
+   "ask": "my husband drinks and beats me",
+   "name": "Deserted Women Pension Scheme",
+   "n": 460
+  },
+  {
+   "question_id": "M7",
+   "ask": "I need glasses, my eyes are weak",
+   "name": "Spectacles Scheme- Haryana Labour Welfare Board",
+   "n": 461
+  },
+  {
+   "question_id": "M13",
+   "ask": "my father died while fishing at sea",
+   "name": "PMMSY: Support for Acquisition of Deep Sea Fishing Vessels for Traditional Fishermen - Gujarat",
+   "n": 462
+  },
+  {
+   "question_id": "M18",
+   "ask": "I make baskets and want to sell more",
+   "name": "Jute Design Resource Centre Scheme",
+   "n": 463
+  },
+  {
+   "question_id": "M26",
+   "ask": "schemes for tea garden workers",
+   "name": "Tea Development Programme in the Hilly Districts of Uttarakhand - Uttarakhand Tea Development Board",
+   "n": 464
+  },
+  {
+   "question_id": "M1",
+   "ask": "I want to open a small shop",
+   "name": "Allotment of Shops in Kisan Bazaar",
+   "n": 465
+  },
+  {
+   "question_id": "83",
+   "ask": "help to buy a solar pump",
+   "name": "Assistance to OBM Boat Owner Fishermen on Purchase of Kerosene/Petrol",
+   "repeat": false,
+   "n": 466
+  },
+  {
+   "question_id": "M6",
+   "ask": "I want to dig a well on my farm",
+   "name": "Diggy",
+   "n": 467
+  },
+  {
+   "question_id": "M12",
+   "ask": "I want to start raising goats",
+   "name": "Establishment of Entrepreneur for Breed Development in Small Ruminant Sector (Sheep and Goat Farming)",
+   "n": 468
+  },
+  {
+   "question_id": "M7",
+   "ask": "I need glasses, my eyes are weak",
+   "name": "Aam Aadmi Bima Yojana (Maharashtra)",
+   "n": 469
+  },
+  {
+   "question_id": "M4",
+   "ask": "I lost my job at the factory",
+   "name": "\"Grant to Coir Cluster/Societies/Agency\" Component of the \"Development of Coir\" Scheme",
+   "n": 470
+  },
+  {
+   "question_id": "M11",
+   "ask": "we have no electricity at home",
+   "name": "Coir Vikas Yojana- Coir Industry Technology Upgradation Scheme",
+   "n": 471
+  },
+  {
+   "question_id": "69",
+   "ask": "my crops were destroyed by rain",
+   "name": "Crop Input Subsidy to the Farmers for Crop Loss Due to Natural Calamities",
+   "n": 472
+  },
+  {
+   "question_id": "F34",
+   "ask": "my son is blind and needs help with school",
+   "name": "Skill Development and Economic Empowerment",
+   "n": 473
+  },
+  {
+   "question_id": "M24",
+   "ask": "schemes for actors and musicians",
+   "name": "\"Monthly Grant To Old Crafts Persons (Pension)\" Component of the \"Development of Handicrafts\" Scheme",
+   "n": 474
+  },
+  {
+   "question_id": "M30",
+   "ask": "schemes for toddy tappers",
+   "name": "\"Reactivation Of Fisheries Cooperative Societies\" Component of the \"Mukhyamantri Maschyajibi Kalyan Yojana\" Scheme",
+   "n": 475
+  },
+  {
+   "question_id": "M13",
+   "ask": "my father died while fishing at sea",
+   "name": "Providing Navigational Aids and Other Infrastructure Facilities",
+   "n": 476
+  },
+  {
+   "question_id": "M4",
+   "ask": "I lost my job at the factory",
+   "name": "\"Vocational Training\" Component of the \"Development of Industries\" Scheme",
+   "n": 477
+  },
+  {
+   "question_id": "M32",
+   "ask": "help for old people living alone in Kerala",
+   "name": "Marriage Assistance For Legally Married Transgender Couples",
+   "n": 478
+  },
+  {
+   "question_id": "28",
+   "ask": "central schemes for entrepreneurs",
+   "name": "Advance Authorisation(AA)",
+   "repeat": false,
+   "n": 479
+  },
+  {
+   "question_id": "29",
+   "ask": "schemes for farmers in Nashik",
+   "name": "Rythu Bima Scheme",
+   "repeat": false,
+   "n": 480
+  },
+  {
+   "question_id": "M3",
+   "ask": "I need help paying for my daughter's wedding",
+   "name": "Marriage Grant to War Widows’ Daughters of Ex-Servicemen",
+   "n": 481
+  },
+  {
+   "question_id": "M15",
+   "ask": "I got injured on a building site",
+   "name": "Disability Benefit Who Met With an Accident at Worksite",
+   "n": 482
+  },
+  {
+   "question_id": "M35",
+   "ask": "help for deaf people in Gujarat",
+   "name": "Subsidy Scheme On Establishment Of 25 R.I.R. Birds' Unit For Weaker Section",
+   "n": 483
+  },
+  {
+   "question_id": "M2",
+   "ask": "my crops failed because there was no rain",
+   "name": "Crop Input Subsidy to the Farmers for Crop Loss Due to Natural Calamities",
+   "n": 484
+  },
+  {
+   "question_id": "70",
+   "ask": "I want to study but my parents can't afford college",
+   "name": "Grant of Financial Assistance to the Poor Parents Having Only One Girl Child Who is Studying 8th to 10th Standard",
+   "n": 485
+  },
+  {
+   "question_id": "M16",
+   "ask": "I want to buy an auto to drive for a living",
+   "name": "Car Loan Scheme",
+   "n": 486
+  },
+  {
+   "question_id": "87",
+   "ask": "help with cancer treatment",
+   "name": "Financial Grants In Aid To SC/ST Patients Suffering From Cancer And Other Malignant Diseases",
+   "n": 487
+  },
+  {
+   "question_id": "M14",
+   "ask": "I am leaving the army next year, what help is there",
+   "name": "Additional Pension to 100% Disabled Ex-Serviceman having No Child",
+   "n": 488
+  },
+  {
+   "question_id": "M10",
+   "ask": "I want to go abroad to study",
+   "name": "Education Loan Scheme under NSKFDC- Haryana",
+   "n": 489
+  },
+  {
+   "question_id": "M2",
+   "ask": "my crops failed because there was no rain",
+   "name": "Pradhan Mantri Fasal Bima Yojna (PMFBY)",
+   "n": 490
+  },
+  {
+   "question_id": "24",
+   "ask": "insurance schemes for workers in Puducherry",
+   "name": "Medical Assistance Scheme (PBAOCWWB)",
+   "n": 491
+  },
+  {
+   "question_id": "M3",
+   "ask": "I need help paying for my daughter's wedding",
+   "name": "Marriage Grant for the Marriage of Daughters of Widows of Ex-servicemen (other than War Widows)",
+   "n": 492
+  },
+  {
+   "question_id": "M2",
+   "ask": "my crops failed because there was no rain",
+   "name": "Investment Grant for Farmers with More than 2 Hectares of Agricultural Land",
+   "n": 493
+  },
+  {
+   "question_id": "73",
+   "ask": "I want to open a small shop but have no money",
+   "name": "Direct Loan Scheme Karnataka",
+   "n": 494
+  },
+  {
+   "question_id": "M33",
+   "ask": "loans for young people to start a business in Tamil Nadu",
+   "name": "Multimedia Training - Tamil Nadu",
+   "n": 495
+  },
+  {
+   "question_id": "M27",
+   "ask": "crop storage schemes",
+   "name": "Construction of Godown for Grain Storage",
+   "n": 496
+  },
+  {
+   "question_id": "M5",
+   "ask": "my child stopped going to school because we are poor",
+   "name": "Educational Allowances to the Children of Widows",
+   "n": 497
+  },
+  {
+   "question_id": "F36",
+   "ask": "I want to learn tailoring",
+   "name": "Skill Development Training Karnataka",
+   "n": 498
+  },
+  {
+   "question_id": "M14",
+   "ask": "I am leaving the army next year, what help is there",
+   "name": "Financial Assistance for the Treatment of Blind, Disabled, Deaf, Dumb, or Mentally Challenged Ex-Servicemen and their Dependents (Wife and Children)",
+   "n": 499
+  },
+  {
+   "question_id": "1",
+   "ask": "schemes for students in Odisha",
+   "name": "Supply Free Laptops to Visually Impaired Students Pursuing Higher Education",
+   "repeat": true,
+   "n": 500
+  },
+  {
+   "question_id": "M5",
+   "ask": "my child stopped going to school because we are poor",
+   "name": "Educational Assistance To Children Of Prisoners",
+   "n": 501
+  },
+  {
+   "question_id": "M5",
+   "ask": "my child stopped going to school because we are poor",
+   "name": "Child Adoption - Tamil Nadu",
+   "n": 502
+  },
+  {
+   "question_id": "M6",
+   "ask": "I want to dig a well on my farm",
+   "name": "Maintenance Of Pregnant Desi Indigenous Cows Ration For BPL Families",
+   "n": 503
+  },
+  {
+   "question_id": "F33",
+   "ask": "I am pregnant and have no money for the hospital",
+   "name": "Maternity Benefit for Women Beneficiaries",
+   "n": 504
+  },
+  {
+   "question_id": "M14",
+   "ask": "I am leaving the army next year, what help is there",
+   "name": "Financial Assistance For Procuring Mobility Equipment To Disabled Ex-Servicemen (All Ranks)",
+   "n": 505
+  },
+  {
+   "question_id": "29",
+   "ask": "schemes for farmers in Nashik",
+   "name": "Group Supply Of Goats And Sheep",
+   "repeat": true,
+   "n": 506
+  },
+  {
+   "question_id": "M14",
+   "ask": "I am leaving the army next year, what help is there",
+   "name": "Financial Assistance to Ex-Servicemen of and above the Age of 60 Years and their Widows",
+   "n": 507
+  },
+  {
+   "question_id": "M14",
+   "ask": "I am leaving the army next year, what help is there",
+   "name": "Financial Assistance to Disabled Ex-Servicemen",
+   "n": 508
+  },
+  {
+   "question_id": "M24",
+   "ask": "schemes for actors and musicians",
+   "name": "Raising the Standard of Tiatr",
+   "n": 509
+  },
+  {
+   "question_id": "M15",
+   "ask": "I got injured on a building site",
+   "name": "Assistance For Major Ailments (Karmika Chikitsa Bhagya) (K.B.O.C.W.W.B)",
+   "n": 510
+  },
+  {
+   "question_id": "M10",
+   "ask": "I want to go abroad to study",
+   "name": "Mukhyamantri Noni Babu Medhavi Shiksha Sahayata Yojana",
+   "n": 511
+  },
+  {
+   "question_id": "M8",
+   "ask": "my husband drinks and beats me",
+   "name": "Water Connection for ₹100 to BPL/Poor Families Residing in Urban Areas of Uttarakhand",
+   "n": 512
+  },
+  {
+   "question_id": "M5",
+   "ask": "my child stopped going to school because we are poor",
+   "name": "Grant of Stipends to the Physically Handicapped Students",
+   "n": 513
+  },
+  {
+   "question_id": "M4",
+   "ask": "I lost my job at the factory",
+   "name": "Scheme for Providing Employment Opportunities by Establishing Piggery, Sheep and Goat Units (General)",
+   "n": 514
+  },
+  {
+   "question_id": "M5",
+   "ask": "my child stopped going to school because we are poor",
+   "name": "Usha Kiran Yojana",
+   "n": 515
+  },
+  {
+   "question_id": "M5",
+   "ask": "my child stopped going to school because we are poor",
+   "name": "Bhagyalaxmi Scheme",
+   "n": 516
+  },
+  {
+   "question_id": "M35",
+   "ask": "help for deaf people in Gujarat",
+   "name": "Supply of Fodder Minikit",
+   "n": 517
+  },
+  {
+   "question_id": "M13",
+   "ask": "my father died while fishing at sea",
+   "name": "Grant of Subsidy for Purchase of Mobile Sea Food Van",
+   "n": 518
+  },
+  {
+   "question_id": "M27",
+   "ask": "crop storage schemes",
+   "name": "Integrated Horticulture Development",
+   "n": 519
+  },
+  {
+   "question_id": "M32",
+   "ask": "help for old people living alone in Kerala",
+   "name": "Abhayakiranam Scheme-Financial Assistance To Destitute Widows",
+   "n": 520
+  },
+  {
+   "question_id": "72",
+   "ask": "I can't walk and need a wheelchair",
+   "name": "Prosthetic Aid Scheme",
+   "n": 521
+  },
+  {
+   "question_id": "69",
+   "ask": "my crops were destroyed by rain",
+   "name": "Assistance for Damage to Agricultural Land and Other Losses",
+   "n": 522
+  },
+  {
+   "question_id": "M10",
+   "ask": "I want to go abroad to study",
+   "name": "Overseas Educational Loan Scheme",
+   "n": 523
+  },
+  {
+   "question_id": "M30",
+   "ask": "schemes for toddy tappers",
+   "name": "\"Annual Insurance Premium for Boat Owners\" under \"Financial Assistance for Availing Subsidy Components for the Development of Marine Fisheries\"",
+   "n": 524
+  },
+  {
+   "question_id": "M4",
+   "ask": "I lost my job at the factory",
+   "name": "Establishment of Tea Factories - Uttarakhand Tea Development Board",
+   "n": 525
+  },
+  {
+   "question_id": "M28",
+   "ask": "schemes for prisoners",
+   "name": "Financial Assistance To Ex-Convicts",
+   "n": 526
+  },
+  {
+   "question_id": "M14",
+   "ask": "I am leaving the army next year, what help is there",
+   "name": "Junior Research Fellowship In Sciences, Humanities, And Social Sciences",
+   "n": 527
+  },
+  {
+   "question_id": "M32",
+   "ask": "help for old people living alone in Kerala",
+   "name": "Mandahasam Scheme To Provide Artificial Dentures To Senior Citizens",
+   "n": 528
+  },
+  {
+   "question_id": "M4",
+   "ask": "I lost my job at the factory",
+   "name": "\"In-Plant Training\" Component of the \"Development of Industries\" Scheme",
+   "n": 529
+  },
+  {
+   "question_id": "83",
+   "ask": "help to buy a solar pump",
+   "name": "Assistance to General Farmers for Installation of Submersible / Centrifugal Motor Pumpsets With Accessories",
+   "n": 530
+  },
+  {
+   "question_id": "M4",
+   "ask": "I lost my job at the factory",
+   "name": "Tea Tourism - Uttarakhand Tea Development Board",
+   "n": 531
+  },
+  {
+   "question_id": "M22",
+   "ask": "schemes for hearing aids",
+   "name": "Fitter Training to Hearing Impaired Persons",
+   "n": 532
+  },
+  {
+   "question_id": "M21",
+   "ask": "schemes for beekeepers",
+   "name": "Sardar Patel Agriculture Research Award",
+   "n": 533
+  },
+  {
+   "question_id": "16",
+   "ask": "schemes for unemployed youth in Goa",
+   "name": "Production of Tiatr in Villages/Urban Areas/Educational Institutions",
+   "repeat": false,
+   "n": 534
+  },
+  {
+   "question_id": "M6",
+   "ask": "I want to dig a well on my farm",
+   "name": "Pradhan Mantri Krishi Sinchayee Yojana: Per Drop More Crop",
+   "n": 535
+  },
+  {
+   "question_id": "F3",
+   "ask": "scholarships for girls in Rajasthan",
+   "name": "Free Scooty Distribution for Girls (GEN-CATEGAORY-EWS)",
+   "n": 536
+  },
+  {
+   "question_id": "M17",
+   "ask": "my baby is underweight",
+   "name": "Maternity Benefit for Women Beneficiaries",
+   "n": 537
+  },
+  {
+   "question_id": "M30",
+   "ask": "schemes for toddy tappers",
+   "name": "\"Conversion/Modernisation of Mechanised Fishing Boats for Deep Sea Fishing\" under \"Financial Assistance for Availing Subsidy Components for the Development of Marine Fisheries\"",
+   "n": 538
+  },
+  {
+   "question_id": "M22",
+   "ask": "schemes for hearing aids",
+   "name": "Bhima Bhoi Bhinnakshyama Samarthya Abhiyan",
+   "n": 539
+  },
+  {
+   "question_id": "12",
+   "ask": "housing schemes in Chhattisgarh",
+   "name": "Safai Karmakaar Putr/Putri Cycle sahayata yojana",
+   "repeat": false,
+   "n": 540
+  },
+  {
+   "question_id": "72",
+   "ask": "I can't walk and need a wheelchair",
+   "name": "Supply of Invalid Carriages (Motorized Tri-cycles) to the Persons With Disabilities",
+   "n": 541
+  },
+  {
+   "question_id": "M11",
+   "ask": "we have no electricity at home",
+   "name": "Alpshankhyak Vikas Nidhi",
+   "n": 542
+  },
+  {
+   "question_id": "69",
+   "ask": "my crops were destroyed by rain",
+   "name": "Mukhyamantri Kisan Sahay Yojana",
+   "n": 543
+  },
+  {
+   "question_id": "M15",
+   "ask": "I got injured on a building site",
+   "name": "Matribhasha Satyagrahi Pension Scheme",
+   "n": 544
+  },
+  {
+   "question_id": "M6",
+   "ask": "I want to dig a well on my farm",
+   "name": "Mukhyamantri Nijee Nalkup Yojana",
+   "n": 545
+  },
+  {
+   "question_id": "F34",
+   "ask": "my son is blind and needs help with school",
+   "name": "Braille Equipment Provision",
+   "n": 546
+  },
+  {
+   "question_id": "F33",
+   "ask": "I am pregnant and have no money for the hospital",
+   "name": "Maternity Benefit to the Female Beneficiary",
+   "n": 547
+  },
+  {
+   "question_id": "M20",
+   "ask": "schemes for truck drivers",
+   "name": "Motor Vehicle Driver-Conductor Welfare Scheme- Pradhanmantri Suraksha Bima Yojana",
+   "n": 548
+  },
+  {
+   "question_id": "M1",
+   "ask": "I want to open a small shop",
+   "name": "Mahila Adhikarita Yojana under NSKFDC- Haryana",
+   "n": 549
+  },
+  {
+   "question_id": "M6",
+   "ask": "I want to dig a well on my farm",
+   "name": "Pradhan Mantri Matsya Sampada Yojana: Establishment of Backyard mini RAS Units - Haryana",
+   "n": 550
+  },
+  {
+   "question_id": "M11",
+   "ask": "we have no electricity at home",
+   "name": "Kisan Suryoday Yojana (KSY)",
+   "n": 551
+  },
+  {
+   "question_id": "M30",
+   "ask": "schemes for toddy tappers",
+   "name": "Financial Assistance To Gad-Hanjis",
+   "n": 552
+  },
+  {
+   "question_id": "F3",
+   "ask": "scholarships for girls in Rajasthan",
+   "name": "Aapki Beti Yojana",
+   "n": 553
+  },
+  {
+   "question_id": "M4",
+   "ask": "I lost my job at the factory",
+   "name": "Animal Husbandry: Assistance to Small and Marginal Farmers",
+   "n": 554
+  },
+  {
+   "question_id": "M3",
+   "ask": "I need help paying for my daughter's wedding",
+   "name": "Assistance for Marriage",
+   "n": 555
+  },
+  {
+   "question_id": "M11",
+   "ask": "we have no electricity at home",
+   "name": "Mukhyamantri Bijli Bill Bakaya Maaf Samadhan Scheme",
+   "n": 556
+  },
+  {
+   "question_id": "67",
+   "ask": "my husband died and I have no income",
+   "name": "Widow/Abandoned/Single Woman Pension Scheme",
+   "n": 557
+  },
+  {
+   "question_id": "M20",
+   "ask": "schemes for truck drivers",
+   "name": "Atal Bhujal Yojana",
+   "n": 558
+  },
+  {
+   "question_id": "M24",
+   "ask": "schemes for actors and musicians",
+   "name": "Artisan Promotion",
+   "n": 559
+  },
+  {
+   "question_id": "F13",
+   "ask": "tractor subsidy",
+   "name": "Supply of Agriculture Machineries Scheme",
+   "n": 560
+  },
+  {
+   "question_id": "M17",
+   "ask": "my baby is underweight",
+   "name": "Paternity Benefit Scheme (HBOCWWB)",
+   "n": 561
+  },
+  {
+   "question_id": "M24",
+   "ask": "schemes for actors and musicians",
+   "name": "\"Grant to Coir Cluster/Societies/Agency\" Component of the \"Development of Coir\" Scheme",
+   "n": 562
+  },
+  {
+   "question_id": "M14",
+   "ask": "I am leaving the army next year, what help is there",
+   "name": "DESW Internship Scheme",
+   "n": 563
+  },
+  {
+   "question_id": "M22",
+   "ask": "schemes for hearing aids",
+   "name": "Government Special School for the Visually Handicapped and the Hearing Impaired",
+   "n": 564
+  },
+  {
+   "question_id": "M16",
+   "ask": "I want to buy an auto to drive for a living",
+   "name": "Motor Vehicle Driver-Conductor Welfare Scheme- Chief Minister Self-Employment Scheme for Drivers/Conductors",
+   "n": 565
+  },
+  {
+   "question_id": "M31",
+   "ask": "money for girls going to college in Punjab",
+   "name": "Skill Upgradation and Vocational Education Scheme: For Worker's Childrens (P.B.O.C.W.W.B)",
+   "n": 566
+  },
+  {
+   "question_id": "M20",
+   "ask": "schemes for truck drivers",
+   "name": "AICTE - Grant For Augmenting Infrastructure In North Eastern Region",
+   "n": 567
+  },
+  {
+   "question_id": "M5",
+   "ask": "my child stopped going to school because we are poor",
+   "name": "Sathya Ammaiyar Ninaivu Government Children Homes",
+   "n": 568
+  },
+  {
+   "question_id": "M28",
+   "ask": "schemes for prisoners",
+   "name": "Self-Employment Scheme For Dependents Of Prisoners",
+   "n": 569
+  },
+  {
+   "question_id": "67",
+   "ask": "my husband died and I have no income",
+   "name": "Indira Gandhi National Widow Pension Scheme (Maharashtra)",
+   "n": 570
+  },
+  {
+   "question_id": "M28",
+   "ask": "schemes for prisoners",
+   "name": "Mukhya Mantri Mahila Sashaktikaran Yojana",
+   "n": 571
+  },
+  {
+   "question_id": "M10",
+   "ask": "I want to go abroad to study",
+   "name": "Chief Minister's Overseas Scholarship Scheme for Minorities",
+   "n": 572
+  },
+  {
+   "question_id": "M14",
+   "ask": "I am leaving the army next year, what help is there",
+   "name": "Simon Sing Horo Special Post-Matric Scholarship",
+   "n": 573
+  },
+  {
+   "question_id": "F20",
+   "ask": "schemes for potters",
+   "name": "Assistance to Traditional Pottery Makers",
+   "n": 574
+  },
+  {
+   "question_id": "M2",
+   "ask": "my crops failed because there was no rain",
+   "name": "National Agriculture Insurance Scheme",
+   "n": 575
+  },
+  {
+   "question_id": "M5",
+   "ask": "my child stopped going to school because we are poor",
+   "name": "Chief Minister’s Girl Child Protection Scheme-II",
+   "n": 576
+  },
+  {
+   "question_id": "M13",
+   "ask": "my father died while fishing at sea",
+   "name": "PMMSY: Establishment of open Sea cages (100-120)m3 vol. - Gujarat",
+   "n": 577
+  },
+  {
+   "question_id": "M30",
+   "ask": "schemes for toddy tappers",
+   "name": "\"Fishing Ban Period Assistance\" under \"Welfare and Relief for Fishermen During Lean Seasons and Natural Calamities Scheme\"",
+   "n": 578
+  },
+  {
+   "question_id": "M7",
+   "ask": "I need glasses, my eyes are weak",
+   "name": "Magnifiers - Tamil Nadu",
+   "n": 579
+  },
+  {
+   "question_id": "F21",
+   "ask": "electric rickshaw schemes",
+   "name": "Supply of Invalid Carriages (Motorized Tri-cycles) to the Persons With Disabilities",
+   "n": 580
+  },
+  {
+   "question_id": "M20",
+   "ask": "schemes for truck drivers",
+   "name": "Annual Tour to the Differently Abled Persons",
+   "n": 581
+  },
+  {
+   "question_id": "M35",
+   "ask": "help for deaf people in Gujarat",
+   "name": "Stipend Scheme For Poultry Farming Training For Divyang People",
+   "n": 582
+  },
+  {
+   "question_id": "M27",
+   "ask": "crop storage schemes",
+   "name": "Integrated Scheme on Agriculture Cooperation",
+   "n": 583
+  },
+  {
+   "question_id": "M9",
+   "ask": "I have cancer and can't pay for treatment",
+   "name": "Labour Welfare Scheme (Health)",
+   "n": 584
+  },
+  {
+   "question_id": "M5",
+   "ask": "my child stopped going to school because we are poor",
+   "name": "Government Service Home - Tamil Nadu",
+   "n": 585
+  },
+  {
+   "question_id": "M4",
+   "ask": "I lost my job at the factory",
+   "name": "Afforestation Schemes Providing Incentives And Employment To Tribals In Forest",
+   "n": 586
+  },
+  {
+   "question_id": "M7",
+   "ask": "I need glasses, my eyes are weak",
+   "name": "Incentive For Eye Donors",
+   "n": 587
+  },
+  {
+   "question_id": "M6",
+   "ask": "I want to dig a well on my farm",
+   "name": "Construction of Artesian Wells in Scheduled Tribe Areas",
+   "n": 588
+  },
+  {
+   "question_id": "M14",
+   "ask": "I am leaving the army next year, what help is there",
+   "name": "One Time Cash Incentive towards Completing ITI, Typewriting, Accountancy, Bookkeeping, Tailoring, Computer Training (Sainik Welfare)",
+   "n": 589
+  },
+  {
+   "question_id": "M3",
+   "ask": "I need help paying for my daughter's wedding",
+   "name": "Mukhyamantri Samuhik Vivah Yojana",
+   "n": 590
+  },
+  {
+   "question_id": "70",
+   "ask": "I want to study but my parents can't afford college",
+   "name": "One Time Financial Support for Economically Weaker Meritorious ST Students",
+   "n": 591
+  },
+  {
+   "question_id": "M27",
+   "ask": "crop storage schemes",
+   "name": "Feed The Seed",
+   "n": 592
+  },
+  {
+   "question_id": "M28",
+   "ask": "schemes for prisoners",
+   "name": "Kaidi Sahay Yojana",
+   "n": 593
+  },
+  {
+   "question_id": "71",
+   "ask": "my father is 70 and has no pension",
+   "name": "Integrated Social Security Scheme: Old Age Pension",
+   "n": 594
+  },
+  {
+   "question_id": "M6",
+   "ask": "I want to dig a well on my farm",
+   "name": "Pradhan Mantri Krishi Sinchayee Yojana - Har Khet Ko Pani (Groundwater Irrigation Scheme) Uttarakhand",
+   "n": 595
+  },
+  {
+   "question_id": "M24",
+   "ask": "schemes for actors and musicians",
+   "name": "Insurance Scheme For Artisans Component of the Development of Handicrafts Scheme",
+   "n": 596
+  },
+  {
+   "question_id": "70",
+   "ask": "I want to study but my parents can't afford college",
+   "name": "Education Loan Scheme - Delhi",
+   "n": 597
+  },
+  {
+   "question_id": "M9",
+   "ask": "I have cancer and can't pay for treatment",
+   "name": "Financial Grants In Aid To SC/ST Patients Suffering From Cancer And Other Malignant Diseases",
+   "n": 598
+  },
+  {
+   "question_id": "M24",
+   "ask": "schemes for actors and musicians",
+   "name": "\"Grant To Handicrafts Societies\" Component of the \"Development of Handicrafts\" Scheme",
+   "n": 599
+  },
+  {
+   "question_id": "M1",
+   "ask": "I want to open a small shop",
+   "name": "Small Business (GBCDC)",
+   "n": 600
+  },
+  {
+   "question_id": "M19",
+   "ask": "schemes for barbers",
+   "name": "Nai Hetu Avashyak Upkaran Sahayata Yojana",
+   "n": 601
+  },
+  {
+   "question_id": "M33",
+   "ask": "loans for young people to start a business in Tamil Nadu",
+   "name": "Early Intervention Centre for Infants and Young Children with Hearing Impairment",
+   "n": 602
+  },
+  {
+   "question_id": "M10",
+   "ask": "I want to go abroad to study",
+   "name": "Loans to Tribal Students for Higher Studies Abroad",
+   "n": 603
+  },
+  {
+   "question_id": "M20",
+   "ask": "schemes for truck drivers",
+   "name": "Motor Vehicle Driver-Conductor Welfare Scheme- Gratuity Assistance in case of Death",
+   "n": 604
+  },
+  {
+   "question_id": "73",
+   "ask": "I want to open a small shop but have no money",
+   "name": "Mukhyamantri Gramin Street Vendor Rin Yojana",
+   "n": 605
+  },
+  {
+   "question_id": "M28",
+   "ask": "schemes for prisoners",
+   "name": "Haryana Shubhra Jyotsna Pension Scheme",
+   "n": 606
+  },
+  {
+   "question_id": "M4",
+   "ask": "I lost my job at the factory",
+   "name": "Berojgari Bhatta Yojna",
+   "n": 607
+  },
+  {
+   "question_id": "M35",
+   "ask": "help for deaf people in Gujarat",
+   "name": "Assistance for Power Driven Chaff Cutter scheme",
+   "n": 608
+  },
+  {
+   "question_id": "M18",
+   "ask": "I make baskets and want to sell more",
+   "name": "Khadi Gramodyog Vikas Yojana: Gramodyog Vikas Yojana",
+   "n": 609
+  },
+  {
+   "question_id": "M34",
+   "ask": "schemes for cattle owners in Haryana",
+   "name": "Special Livestock Insurance Scheme",
+   "n": 610
+  },
+  {
+   "question_id": "89",
+   "ask": "schemes for journalists",
+   "name": "Patrakar Kritadnyata Nidhi Scheme (Journalist Benevolent Fund)",
+   "n": 611
+  },
+  {
+   "question_id": "M13",
+   "ask": "my father died while fishing at sea",
+   "name": "Interest Subsidy on Loans for Agriculture and Allied Activities",
+   "n": 612
+  },
+  {
+   "question_id": "M22",
+   "ask": "schemes for hearing aids",
+   "name": "Cost of Hearing Aid for the Construction Workers",
+   "n": 613
+  },
+  {
+   "question_id": "F21",
+   "ask": "electric rickshaw schemes",
+   "name": "E-Rikshaw Sahayta Yojana",
+   "n": 614
+  },
+  {
+   "question_id": "M20",
+   "ask": "schemes for truck drivers",
+   "name": "\"Infrastructure Subsidy\" under \"Motivation of Entrepreneurs to Start Industries and Fiscal Assistance to Industries\"",
+   "n": 615
+  },
+  {
+   "question_id": "M35",
+   "ask": "help for deaf people in Gujarat",
+   "name": "Prosthetic Aid and Appliances for Person with Disabilities",
+   "n": 616
+  },
+  {
+   "question_id": "M35",
+   "ask": "help for deaf people in Gujarat",
+   "name": "Financial Assistance to Helpless Artists",
+   "n": 617
+  },
+  {
+   "question_id": "M24",
+   "ask": "schemes for actors and musicians",
+   "name": "\"Advanced Training in Handicrafts\" Component of the \"Development of Handicrafts\" Scheme",
+   "n": 618
+  },
+  {
+   "question_id": "M33",
+   "ask": "loans for young people to start a business in Tamil Nadu",
+   "name": "Scheme to Award Scholarship to Young Artists",
+   "n": 619
+  },
+  {
+   "question_id": "F34",
+   "ask": "my son is blind and needs help with school",
+   "name": "Coaching Scheme for Divyang Students",
+   "n": 620
+  },
+  {
+   "question_id": "68",
+   "ask": "I lost my job and need work",
+   "name": "Gujarat Textile Policy: Assistance to SHG for Job Work (Fiscal Incentives to Labour Intensive Unit)",
+   "repeat": false,
+   "n": 621
+  },
+  {
+   "question_id": "69",
+   "ask": "my crops were destroyed by rain",
+   "name": "Weather Based Crop Insurance Scheme",
+   "n": 622
+  },
+  {
+   "question_id": "M28",
+   "ask": "schemes for prisoners",
+   "name": "Loktantra Senani Samman Pension (Police Line Yojana) for the democracy fighters of the state imprisoned under MISA/DIR during the emergency period (from 25.06.1975 to 21.03.1977)",
+   "n": 623
+  },
+  {
+   "question_id": "M1",
+   "ask": "I want to open a small shop",
+   "name": "Deen Dayal Upadhyaya Swawlamban Yojana",
+   "n": 624
+  },
+  {
+   "question_id": "M15",
+   "ask": "I got injured on a building site",
+   "name": "Accidental Death Assistance for the Construction Workers",
+   "n": 625
+  },
+  {
+   "question_id": "M21",
+   "ask": "schemes for beekeepers",
+   "name": "Khadi Gramodyog Vikas Yojana: Gramodyog Vikas Yojana",
+   "n": 626
+  },
+  {
+   "question_id": "M5",
+   "ask": "my child stopped going to school because we are poor",
+   "name": "Out of School Children scheme under Goa Sarva Shiksha Abhivan",
+   "n": 627
+  },
+  {
+   "question_id": "67",
+   "ask": "my husband died and I have no income",
+   "name": "Pension Scheme to Widow- DNH & DD",
+   "n": 628
+  },
+  {
+   "question_id": "F38",
+   "ask": "I need money to buy a cow",
+   "name": "Establishment of Cow Shelters",
+   "n": 629
+  },
+  {
+   "question_id": "M3",
+   "ask": "I need help paying for my daughter's wedding",
+   "name": "Grant for the Marriage of Daughter of Destitute Widow",
+   "n": 630
+  },
+  {
+   "question_id": "M24",
+   "ask": "schemes for actors and musicians",
+   "name": "Utility Based Handicrafts Award",
+   "n": 631
+  },
+  {
+   "question_id": "M6",
+   "ask": "I want to dig a well on my farm",
+   "name": "Mukhyamantri Ayushman Aarogya Yojana",
+   "n": 632
+  },
+  {
+   "question_id": "M35",
+   "ask": "help for deaf people in Gujarat",
+   "name": "Subsidy Scheme On Establishment Of 40 R.I.R. Birds Unit For Divyang People",
+   "n": 633
+  },
+  {
+   "question_id": "M10",
+   "ask": "I want to go abroad to study",
+   "name": "Education Loan Scheme under NSFDC- Haryana",
+   "n": 634
+  },
+  {
+   "question_id": "M31",
+   "ask": "money for girls going to college in Punjab",
+   "name": "Attendance Scholarship Scheme for Girl Students with Disabilities of Rural Areas",
+   "n": 635
+  },
+  {
+   "question_id": "M16",
+   "ask": "I want to buy an auto to drive for a living",
+   "name": "Amma Two Wheeler Scheme for Working Women",
+   "n": 636
+  },
+  {
+   "question_id": "M2",
+   "ask": "my crops failed because there was no rain",
+   "name": "Drip Irrigation Sprinkler",
+   "n": 637
+  },
+  {
+   "question_id": "87",
+   "ask": "help with cancer treatment",
+   "name": "Pension Scheme for Cancer Patients",
+   "n": 638
+  },
+  {
+   "question_id": "M13",
+   "ask": "my father died while fishing at sea",
+   "name": "Fishermen Accident Relief Scheme",
+   "n": 639
+  },
+  {
+   "question_id": "M20",
+   "ask": "schemes for truck drivers",
+   "name": "West Bengal Transport Workers’ Social Security Scheme: Assistance for Education of Children",
+   "n": 640
+  },
+  {
+   "question_id": "M20",
+   "ask": "schemes for truck drivers",
+   "name": "West Bengal Transport Workers’ Social Security Scheme: Assistance for Purchase of Spectacles",
+   "n": 641
+  },
+  {
+   "question_id": "M7",
+   "ask": "I need glasses, my eyes are weak",
+   "name": "Goggles by Welfare of Differently Abled Persons Department",
+   "n": 642
+  },
+  {
+   "question_id": "M34",
+   "ask": "schemes for cattle owners in Haryana",
+   "name": "Scheme for Conservation and Development of Indigenous Cattle and Murrah Development",
+   "n": 643
+  },
+  {
+   "question_id": "M15",
+   "ask": "I got injured on a building site",
+   "name": "Pension for Agitators Who were Jailed for 7 Days or Injured During the Uttarakhand State Movement",
+   "n": 644
+  },
+  {
+   "question_id": "77",
+   "ask": "schemes for widows in Kerala",
+   "name": "Assistance to Traditional Pottery Makers",
+   "repeat": false,
+   "n": 645
+  },
+  {
+   "question_id": "M3",
+   "ask": "I need help paying for my daughter's wedding",
+   "name": "Marriage Grant of Rs.51,000/- to Daughter/Sister of Personnel Killed/ Disabled in War/ Action/Terrorist Attack/Naxalite Attack/IS Duty",
+   "n": 646
+  },
+  {
+   "question_id": "M24",
+   "ask": "schemes for actors and musicians",
+   "name": "Lifetime Contribution to Khell/Khell-Tiatr Awards",
+   "n": 647
+  },
+  {
+   "question_id": "M18",
+   "ask": "I make baskets and want to sell more",
+   "name": "Registration for Crop Procurement",
+   "n": 648
+  },
+  {
+   "question_id": "M9",
+   "ask": "I have cancer and can't pay for treatment",
+   "name": "Financial Assistance for Treatment of Chronic Diseases (HBOCWWB)",
+   "n": 649
+  },
+  {
+   "question_id": "2",
+   "ask": "schemes for widows in Rajasthan",
+   "name": "Financial Assistance for the Treatment of Blind, Disabled, Deaf, Dumb, or Mentally Challenged Ex-Servicemen and their Dependents (Wife and Children)",
+   "repeat": false,
+   "n": 650
+  },
+  {
+   "question_id": "M1",
+   "ask": "I want to open a small shop",
+   "name": "National Pension Scheme For Traders And Self Employed Persons",
+   "n": 651
+  },
+  {
+   "question_id": "M29",
+   "ask": "organic manure schemes",
+   "name": "Development of Manures & Fertilizers: Assistance for Construction/Installation of Biogas Plants",
+   "n": 652
+  },
+  {
+   "question_id": "M9",
+   "ask": "I have cancer and can't pay for treatment",
+   "name": "Financial Assistance for the Treatment of Blind, Disabled, Deaf, Dumb, or Mentally Challenged Ex-Servicemen and their Dependents (Wife and Children)",
+   "n": 653
+  },
+  {
+   "question_id": "M35",
+   "ask": "help for deaf people in Gujarat",
+   "name": "Scheme to Provide Stipend to the Persons With Disabilities of the State for Poultry Training",
+   "n": 654
+  },
+  {
+   "question_id": "M28",
+   "ask": "schemes for prisoners",
+   "name": "Marriage Assistance To Daughters Of Prisoners",
+   "n": 655
+  },
+  {
+   "question_id": "M32",
+   "ask": "help for old people living alone in Kerala",
+   "name": "Snehapoorvam Scheme",
+   "n": 656
+  },
+  {
+   "question_id": "M14",
+   "ask": "I am leaving the army next year, what help is there",
+   "name": "AFFDF-Financial Assistance For Treatment Of Serious Diseases To Non Pensioner Ex-Servicemen (All Ranks)/Widows",
+   "n": 657
+  },
+  {
+   "question_id": "M5",
+   "ask": "my child stopped going to school because we are poor",
+   "name": "Netaji Subhash Chandra Bose Boys Residential Hostel Scheme (Classes 1 to 8)",
+   "n": 658
+  },
+  {
+   "question_id": "M3",
+   "ask": "I need help paying for my daughter's wedding",
+   "name": "Financial Assistance in Marriage of Women Workers or Daughters of Workers- Haryana Labour Welfare Board",
+   "n": 659
+  },
+  {
+   "question_id": "M9",
+   "ask": "I have cancer and can't pay for treatment",
+   "name": "AFFDF-Financial Assistance For Treatment Of Serious Diseases To Non Pensioner Ex-Servicemen (All Ranks)/Widows",
+   "n": 660
+  },
+  {
+   "question_id": "70",
+   "ask": "I want to study but my parents can't afford college",
+   "name": "Grant of Stipends to the Physically Handicapped Students",
+   "n": 661
+  },
+  {
+   "question_id": "M9",
+   "ask": "I have cancer and can't pay for treatment",
+   "name": "Rastriya Arogya Nidhi - Health Minister’s Cancer Patient Fund",
+   "n": 662
+  },
+  {
+   "question_id": "M15",
+   "ask": "I got injured on a building site",
+   "name": "Compensation for Loss of Life and Property Caused by Wild Animals in and around Forest Areas: Assistance in case of Death/Injury/Disability due to Wild Animal Attack",
+   "n": 663
+  },
+  {
+   "question_id": "M1",
+   "ask": "I want to open a small shop",
+   "name": "Small Business Scheme (Gujarat Gopalak Vikas Nigam)",
+   "n": 664
+  },
+  {
+   "question_id": "M2",
+   "ask": "my crops failed because there was no rain",
+   "name": "Krishak Utpadak Kshati Sahayata Yojana",
+   "n": 665
+  },
+  {
+   "question_id": "M27",
+   "ask": "crop storage schemes",
+   "name": "Arka Vertical Garden",
+   "n": 666
+  },
+  {
+   "question_id": "M13",
+   "ask": "my father died while fishing at sea",
+   "name": "Group Accident Insurance Scheme under PMMSY: Accidental death or Permanent Total Disability Gujarat",
+   "n": 667
+  },
+  {
+   "question_id": "M11",
+   "ask": "we have no electricity at home",
+   "name": "Disable Marriage Scheme (Divyang Lagna Sahay)",
+   "n": 668
+  },
+  {
+   "question_id": "M30",
+   "ask": "schemes for toddy tappers",
+   "name": "\"Subsidy for the Purchase of Fiber-reinforced Plastic Cattamaran/ Vallam/ Wooden Nava/ Marine Plywood Canoe With Nets\" under \"Financial Assistance for Availing Subsidy Components for the Development of Marine Fisheries\"",
+   "n": 669
+  },
+  {
+   "question_id": "M11",
+   "ask": "we have no electricity at home",
+   "name": "Incentive Scheme for MSMEs in Powerloom Sector: Waiver of Electricity Duty",
+   "n": 670
+  },
+  {
+   "question_id": "M26",
+   "ask": "schemes for tea garden workers",
+   "name": "Chai Vikas Yojana",
+   "n": 671
+  },
+  {
+   "question_id": "M14",
+   "ask": "I am leaving the army next year, what help is there",
+   "name": "Additional Pension to Widow of Ex-Serviceman having Children",
+   "n": 672
+  },
+  {
+   "question_id": "M18",
+   "ask": "I make baskets and want to sell more",
+   "name": "Futkar Sabji, Phal-Phool Vikreta Hetu Taraju, Baat Evan Tokari Sahaayata Yojana",
+   "n": 673
+  },
+  {
+   "question_id": "83",
+   "ask": "help to buy a solar pump",
+   "name": "Capital Subsidy Scheme for Setting Up Solar Plant in Milk Cooperatives in Gujarat State (Tribal Area)",
+   "n": 674
+  },
+  {
+   "question_id": "M18",
+   "ask": "I make baskets and want to sell more",
+   "name": "Procurement of Food Grains From Farmers at Support Price",
+   "n": 675
+  },
+  {
+   "question_id": "M10",
+   "ask": "I want to go abroad to study",
+   "name": "Financial Assistance to SC Students for Pursuing Higher Studies Abroad",
+   "n": 676
+  },
+  {
+   "question_id": "87",
+   "ask": "help with cancer treatment",
+   "name": "Financial Assistance for Stage III & IV Cancer Patients",
+   "n": 677
+  },
+  {
+   "question_id": "M18",
+   "ask": "I make baskets and want to sell more",
+   "name": "Facilitation of Large Size Godowns in APMC and Taluka-District Purchase Sale Union (General)",
+   "n": 678
+  },
+  {
+   "question_id": "M20",
+   "ask": "schemes for truck drivers",
+   "name": "West Bengal Transport Workers’ Social Security Scheme: Family Pension",
+   "n": 679
+  },
+  {
+   "question_id": "M5",
+   "ask": "my child stopped going to school because we are poor",
+   "name": "Aswasakiranam",
+   "n": 680
+  },
+  {
+   "question_id": "M5",
+   "ask": "my child stopped going to school because we are poor",
+   "name": "Kanyashree Prakalpa",
+   "n": 681
+  },
+  {
+   "question_id": "M26",
+   "ask": "schemes for tea garden workers",
+   "name": "Tea Tourism - Uttarakhand Tea Development Board",
+   "n": 682
+  },
+  {
+   "question_id": "M26",
+   "ask": "schemes for tea garden workers",
+   "name": "Promotion And Development Of Tea Tourism Infrastructure In Assam",
+   "n": 683
+  },
+  {
+   "question_id": "M1",
+   "ask": "I want to open a small shop",
+   "name": "Mahila Samridhi Yojana under NSKFDC- Haryana",
+   "n": 684
+  },
+  {
+   "question_id": "M3",
+   "ask": "I need help paying for my daughter's wedding",
+   "name": "Marriage Gift Scheme (APBOCWWB)",
+   "n": 685
+  },
+  {
+   "question_id": "M12",
+   "ask": "I want to start raising goats",
+   "name": "Scheme for Supply of Male Goat on Subsidy Basis",
+   "n": 686
+  },
+  {
+   "question_id": "M24",
+   "ask": "schemes for actors and musicians",
+   "name": "National Handicrafts Development Programme: Direct Benefit to Artisans - Supports to Artisans in Indigent Circumstances",
+   "n": 687
+  },
+  {
+   "question_id": "M28",
+   "ask": "schemes for prisoners",
+   "name": "Ladli Laxmi Yojana",
+   "n": 688
+  },
+  {
+   "question_id": "M31",
+   "ask": "money for girls going to college in Punjab",
+   "name": "Scholarships to Students with Disabilities Scheme",
+   "n": 689
+  },
+  {
+   "question_id": "M35",
+   "ask": "help for deaf people in Gujarat",
+   "name": "Subsidy Scheme on Establishment of 25 R.I.R. Bird’s unit 40 R.I.R. Bird’s Unit and Stipend for Poultry Farming Training",
+   "n": 690
+  },
+  {
+   "question_id": "M1",
+   "ask": "I want to open a small shop",
+   "name": "Development Support for Coffee in Traditional Areas: Support to Small Growers' Collectives/ SHGs/ Cooperatives for Coffee Marketing",
+   "n": 691
+  },
+  {
+   "question_id": "36",
+   "ask": "schemes for construction workers in Gurugram",
+   "name": "Fare for Visiting Home Town (HBOCWWB)",
+   "repeat": true,
+   "n": 692
+  },
+  {
+   "question_id": "M15",
+   "ask": "I got injured on a building site",
+   "name": "Advance for Purchase or Construction of House (GBOCWWB)",
+   "n": 693
+  },
+  {
+   "question_id": "M12",
+   "ask": "I want to start raising goats",
+   "name": "Krishak Bakri Palan Yojna",
+   "n": 694
+  },
+  {
+   "question_id": "28",
+   "ask": "central schemes for entrepreneurs",
+   "name": "Coir Vikas Yojana- Export Market Promotion Scheme",
+   "n": 695
+  },
+  {
+   "question_id": "M4",
+   "ask": "I lost my job at the factory",
+   "name": "Employment Linked Skill Training Programme (ELSTP)",
+   "n": 696
+  },
+  {
+   "question_id": "28",
+   "ask": "central schemes for entrepreneurs",
+   "name": "National Startup Awards",
+   "n": 697
+  },
+  {
+   "question_id": "M3",
+   "ask": "I need help paying for my daughter's wedding",
+   "name": "Marriage Grant to Orphan Daughter of Ex-Servicemen",
+   "n": 698
+  },
+  {
+   "question_id": "F13",
+   "ask": "tractor subsidy",
+   "name": "Sub-Mission on Agricultural Mechanization (SMAM) for Custom Hiring Centres / Big Farmers - Uttarakhand",
+   "n": 699
+  },
+  {
+   "question_id": "M22",
+   "ask": "schemes for hearing aids",
+   "name": "Financial Assistive Devices for Persons with Disabilities",
+   "n": 700
+  },
+  {
+   "question_id": "F21",
+   "ask": "electric rickshaw schemes",
+   "name": "Scheme to Provide Electric Scooter to Disabled Person",
+   "n": 701
+  },
+  {
+   "question_id": "68",
+   "ask": "I lost my job and need work",
+   "name": "Employment Linked Skill Training Programme (ELSTP)",
+   "n": 702
+  },
+  {
+   "question_id": "70",
+   "ask": "I want to study but my parents can't afford college",
+   "name": "Loan Based Schemes For Safai Karamchari - Education Loan",
+   "n": 703
+  },
+  {
+   "question_id": "M6",
+   "ask": "I want to dig a well on my farm",
+   "name": "Personal Accident Assistance Scheme",
+   "n": 704
+  },
+  {
+   "question_id": "M24",
+   "ask": "schemes for actors and musicians",
+   "name": "Lifetime Contribution to Tiatr Awards (Non-Commercial)",
+   "n": 705
+  },
+  {
+   "question_id": "M24",
+   "ask": "schemes for actors and musicians",
+   "name": "\"Design Development Training For Master Crafts Persons\" Component of the \"Development of Handicrafts\" Scheme",
+   "n": 706
+  },
+  {
+   "question_id": "M10",
+   "ask": "I want to go abroad to study",
+   "name": "Study in India Programme",
+   "n": 707
+  },
+  {
+   "question_id": "M31",
+   "ask": "money for girls going to college in Punjab",
+   "name": "Stipend Scheme (P.B.O.C.W.W.B)",
+   "n": 708
+  },
+  {
+   "question_id": "M14",
+   "ask": "I am leaving the army next year, what help is there",
+   "name": "Rajiv Gandhi National Fellowship For Scheduled Caste Candidates",
+   "n": 709
+  },
+  {
+   "question_id": "M33",
+   "ask": "loans for young people to start a business in Tamil Nadu",
+   "name": "Early Intervention Centre for Children with Cerebral Palsy in SRTC, Chennai and Tiruchirapalli Districts",
+   "n": 710
+  },
+  {
+   "question_id": "M7",
+   "ask": "I need glasses, my eyes are weak",
+   "name": "West Bengal Transport Workers’ Social Security Scheme: Assistance for Purchase of Spectacles",
+   "n": 711
+  },
+  {
+   "question_id": "M20",
+   "ask": "schemes for truck drivers",
+   "name": "Motor Vehicle Driver-Conductor Welfare Scheme- Scholarship",
+   "n": 712
+  },
+  {
+   "question_id": "F36",
+   "ask": "I want to learn tailoring",
+   "name": "Craftsmen Training Scheme",
+   "n": 713
+  },
+  {
+   "question_id": "M26",
+   "ask": "schemes for tea garden workers",
+   "name": "Social Security for Tea Plantation Workers in Assam",
+   "n": 714
+  },
+  {
+   "question_id": "M22",
+   "ask": "schemes for hearing aids",
+   "name": "Assistance to Persons with Disabilities for Purchase/Fitting of Artificial Limbs/Appliances",
+   "n": 715
+  },
+  {
+   "question_id": "F33",
+   "ask": "I am pregnant and have no money for the hospital",
+   "name": "Mukhyamantri Matrupushti Uphar",
+   "n": 716
+  },
+  {
+   "question_id": "M14",
+   "ask": "I am leaving the army next year, what help is there",
+   "name": "Agnipath Yojana",
+   "n": 717
+  },
+  {
+   "question_id": "M11",
+   "ask": "we have no electricity at home",
+   "name": "Distribution of Seeds of more productions varieties/ Hybrids varieties Seeds and fertilizer at subsidies etc. to Adivasi farmers in Tribal Area: Agricultural Fair/Exhibition/Farmer Camp Gujarat",
+   "n": 718
+  },
+  {
+   "question_id": "68",
+   "ask": "I lost my job and need work",
+   "name": "Unemployment Allowance to Disabled Persons",
+   "n": 719
+  },
+  {
+   "question_id": "83",
+   "ask": "help to buy a solar pump",
+   "name": "Solar Power Subsidy Scheme",
+   "n": 720
+  },
+  {
+   "question_id": "75",
+   "ask": "money for my daughter's wedding in Telangana",
+   "name": "Shaadi Mubarak Scheme",
+   "repeat": true,
+   "n": 721
+  },
+  {
+   "question_id": "M4",
+   "ask": "I lost my job at the factory",
+   "name": "Atal Beemit Vyakti Kalyan Yojana",
+   "n": 722
+  },
+  {
+   "question_id": "M5",
+   "ask": "my child stopped going to school because we are poor",
+   "name": "Grant of Financial Assistance to the Poor Parents Having Only One Girl Child Who is Studying 8th to 10th Standard",
+   "n": 723
+  },
+  {
+   "question_id": "16",
+   "ask": "schemes for unemployed youth in Goa",
+   "name": "Revised Scheme For Incentives To Milk Producers",
+   "repeat": false,
+   "n": 724
+  },
+  {
+   "question_id": "F33",
+   "ask": "I am pregnant and have no money for the hospital",
+   "name": "Vandan Matru Yojana",
+   "n": 725
+  },
+  {
+   "question_id": "M35",
+   "ask": "help for deaf people in Gujarat",
+   "name": "Accidental Death Assistance Scheme (GBOCWWB)",
+   "n": 726
+  },
+  {
+   "question_id": "M31",
+   "ask": "money for girls going to college in Punjab",
+   "name": "Skill Upgradation and Vocational Education Scheme: For Worker (P.B.O.C.W.W.B)",
+   "n": 727
+  },
+  {
+   "question_id": "M27",
+   "ask": "crop storage schemes",
+   "name": "Scheme for Integrated Development for Horticulture (HRT-2)",
+   "n": 728
+  },
+  {
+   "question_id": "68",
+   "ask": "I lost my job and need work",
+   "name": "Chief Minister's Self Employment Scheme",
+   "n": 729
+  },
+  {
+   "question_id": "M10",
+   "ask": "I want to go abroad to study",
+   "name": "Dr. Baba Saheb Ambedkar Loan for Higher Study in Foreign Countries",
+   "n": 730
+  },
+  {
+   "question_id": "M29",
+   "ask": "organic manure schemes",
+   "name": "Paramparagat Krishi Vikas Yojana - Uttarakhand",
+   "n": 731
+  },
+  {
+   "question_id": "96",
+   "ask": "I am a 67 year old man in Rajasthan, OBC, family income 80000 a year, below poverty line. Which schemes am I eligible for?",
+   "name": "NSAP - Indira Gandhi National Old Age Pension Scheme",
+   "repeat": true,
+   "n": 732
+  },
+  {
+   "question_id": "M20",
+   "ask": "schemes for truck drivers",
+   "name": "\"Infrastructure Development Subsidy (For IT/ITES)\" under \"Motivation of Entrepreneurs to Start Industries and Fiscal Assistance to Capital Intensive Industries\"",
+   "n": 733
+  },
+  {
+   "question_id": "M11",
+   "ask": "we have no electricity at home",
+   "name": "Sagar Khedu Sarvangi Vikas Yojana",
+   "n": 734
+  }
+ ],
+ "wrong_place": [
+  {
+   "question_id": "M31",
+   "ask": "money for girls going to college in Punjab",
+   "name": "Mukhya Mantri Vidyarthi Kalyan Yojana"
+  },
+  {
+   "question_id": "M32",
+   "ask": "help for old people living alone in Kerala",
+   "name": "\"Employment Incentive\" under \"Motivation of Entrepreneurs to Start Industries and Fiscal Assistance to Industries\""
+  },
+  {
+   "question_id": "M32",
+   "ask": "help for old people living alone in Kerala",
+   "name": "Deen Dayal Antyodaya Yojana - National Urban Livelihoods Mission (DAY-NULM): Support for Urban Homeless – Uttarakhand"
+  },
+  {
+   "question_id": "M32",
+   "ask": "help for old people living alone in Kerala",
+   "name": "Mukhyamantri Tirth Yatra Yojana - Delhi"
+  },
+  {
+   "question_id": "M32",
+   "ask": "help for old people living alone in Kerala",
+   "name": "Old Age Home (Sahara)"
+  },
+  {
+   "question_id": "M32",
+   "ask": "help for old people living alone in Kerala",
+   "name": "Old Age Homes - Tamil Nadu"
+  },
+  {
+   "question_id": "M32",
+   "ask": "help for old people living alone in Kerala",
+   "name": "Samagr Samajik Suraksha Pension Yojana"
+  },
+  {
+   "question_id": "M33",
+   "ask": "loans for young people to start a business in Tamil Nadu",
+   "name": "Bihar Startup Policy"
+  },
+  {
+   "question_id": "M34",
+   "ask": "schemes for cattle owners in Haryana",
+   "name": "Assistance of Concentrate Feed for Pregnant Animals (General Category)"
+  },
+  {
+   "question_id": "M34",
+   "ask": "schemes for cattle owners in Haryana",
+   "name": "Assistance of Concentrate Feed for Pregnant Animals (Scheduled Caste Category)"
+  },
+  {
+   "question_id": "M34",
+   "ask": "schemes for cattle owners in Haryana",
+   "name": "Assistance of Concentrate Feed for Pregnant Animals (Scheduled Tribe Category)"
+  },
+  {
+   "question_id": "M34",
+   "ask": "schemes for cattle owners in Haryana",
+   "name": "Compensation Amount Towards Cattle Injury Caused by Forest Animals"
+  },
+  {
+   "question_id": "M34",
+   "ask": "schemes for cattle owners in Haryana",
+   "name": "Compensation for Loss of Life and Property Caused by Wild Animals in and around Forest Areas: Assistance for Loss of Cattle Due to Wild Animal Attacks"
+  },
+  {
+   "question_id": "M34",
+   "ask": "schemes for cattle owners in Haryana",
+   "name": "Godhan Nyay Yojana"
+  },
+  {
+   "question_id": "M34",
+   "ask": "schemes for cattle owners in Haryana",
+   "name": "Gomantak Govsamvardhan Yojana"
+  },
+  {
+   "question_id": "M34",
+   "ask": "schemes for cattle owners in Haryana",
+   "name": "National Livestock Mission: Livestock Insurance Scheme - Uttarakhand Livestock Development Board"
+  },
+  {
+   "question_id": "M34",
+   "ask": "schemes for cattle owners in Haryana",
+   "name": "Uttam Pashu Puraskar Yojana"
+  },
+  {
+   "question_id": "M35",
+   "ask": "help for deaf people in Gujarat",
+   "name": "Rajasthan Chief Minister's Relief Fund - Medical Help"
+  }
+ ]
+}
