@@ -1,7 +1,7 @@
 <template>
-  <section class="max-w-xl rounded-lg border border-line p-4 sm:p-5" aria-label="Eligibility questions">
+  <section ref="card" class="max-w-xl scroll-my-4 rounded-2xl border border-line bg-panel p-5 shadow-raised sm:p-6" aria-label="Eligibility questions">
     <div v-if="!options" class="min-h-32">
-      <p v-if="!failed" role="status" class="text-soft">Loading the questions…</p>
+      <p v-if="!failed" role="status" class="shimmer inline-block">Loading the questions…</p>
       <div v-else role="alert">
         <p class="text-danger">Couldn't load the questions. Check that the backend and Neo4j are running.</p>
         <button type="button" class="outline-button press mt-3" @click="load">Try again</button>
@@ -9,42 +9,50 @@
     </div>
 
     <form v-else @submit.prevent="next">
-      <p class="text-sm text-soft">Question {{ message.step + 1 }} of {{ STEPS.length }}</p>
-      <h2 :id="headingId" ref="heading" tabindex="-1" class="mt-1 text-lg font-semibold outline-none">{{ step.question }}</h2>
-      <p v-if="step.hint" :id="`${headingId}-hint`" class="mt-1 text-sm text-soft">{{ step.hint }}</p>
+      <!-- One mark for each question: done, this one, still to come. -->
+      <div class="mb-5 flex gap-1.5" aria-hidden="true">
+        <span v-for="(_, i) in STEPS" :key="i" class="h-1.5 flex-1 rounded-full transition-colors duration-300"
+          :class="i < message.step ? 'bg-action' : i === message.step ? 'bg-accent' : 'bg-line'"></span>
+      </div>
 
-      <div class="mt-4">
-        <select v-if="step.field === 'state'" ref="field" v-model="answers.state" :aria-labelledby="headingId" class="field">
-          <option :value="undefined" disabled>Choose a state or territory</option>
-          <option v-for="state in options.states" :key="state">{{ state }}</option>
-        </select>
+      <div :key="message.step" class="rise-in">
+        <p class="text-sm tabular-nums text-soft">Question {{ message.step + 1 }} of {{ STEPS.length }}</p>
+        <h2 :id="headingId" ref="heading" tabindex="-1" class="display mt-1.5 text-[1.375rem] outline-none">{{ step.question }}</h2>
+        <p v-if="step.hint" :id="`${headingId}-hint`" class="mt-1.5 text-sm text-soft">{{ step.hint }}</p>
 
-        <div v-else-if="step.number">
-          <div class="flex items-center gap-2">
-            <span v-if="step.field === 'income'" class="text-lg text-soft" aria-hidden="true">₹</span>
-            <input ref="field" v-model="answers[step.field]" type="text" inputmode="numeric" autocomplete="off" maxlength="14"
-              :aria-labelledby="headingId" :aria-describedby="`${headingId}-hint ${headingId}-error`" :aria-invalid="!!error" class="field" />
+        <div class="mt-5">
+          <select v-if="step.field === 'state'" ref="field" v-model="answers.state" :aria-labelledby="headingId" class="field">
+            <option :value="undefined" disabled>Choose a state or territory</option>
+            <option v-for="state in options.states" :key="state">{{ state }}</option>
+          </select>
+
+          <div v-else-if="step.number">
+            <div class="relative max-w-sm">
+              <span v-if="step.field === 'income'" class="pointer-events-none absolute inset-y-0 left-3.5 flex items-center text-lg text-soft" aria-hidden="true">₹</span>
+              <input ref="field" v-model="answers[step.field]" type="text" inputmode="numeric" autocomplete="off" maxlength="14"
+                :aria-labelledby="headingId" :aria-describedby="`${headingId}-hint ${headingId}-error`" :aria-invalid="!!error"
+                class="field tabular-nums" :class="{ '!pl-9': step.field === 'income', '!border-danger': error }" />
+            </div>
+            <p v-if="step.field === 'income' && number('income') >= 1000" class="mt-2 text-sm tabular-nums text-soft">₹{{ number('income').toLocaleString('en-IN') }} a year</p>
+            <p :id="`${headingId}-error`" role="alert" class="text-sm text-danger" :class="{ 'mt-2': error }">{{ error }}</p>
           </div>
-          <p v-if="step.field === 'income' && number('income') >= 1000" class="mt-2 text-sm text-soft">₹{{ number('income').toLocaleString('en-IN') }} a year</p>
-          <p :id="`${headingId}-error`" role="alert" class="text-sm text-danger" :class="{ 'mt-2': error }">{{ error }}</p>
-        </div>
 
-        <div v-else class="flex flex-wrap gap-2" role="group" :aria-labelledby="headingId">
-          <button v-for="choice in choices" :key="choice" type="button" :aria-pressed="isPicked(choice)" @click="pick(choice)"
-            class="press min-h-11 rounded-md border px-4 py-2 text-left font-medium"
-            :class="isPicked(choice) ? 'border-action bg-tint' : 'border-edge hover:bg-panel'">
-            <span v-if="isPicked(choice)" aria-hidden="true">✓ </span>{{ LABELS[choice] || choice }}
-          </button>
+          <div v-else class="flex flex-wrap gap-2" role="group" :aria-labelledby="headingId">
+            <button v-for="choice in choices" :key="choice" type="button" :aria-pressed="isPicked(choice)" @click="pick(choice)"
+              class="press inline-flex min-h-11 items-center gap-2 rounded-xl border px-4 py-2 text-left font-medium"
+              :class="isPicked(choice) ? 'border-action bg-tint' : 'border-line bg-panel shadow-soft hover:border-edge'">
+              <Icon v-if="isPicked(choice)" name="check" class="!h-4 !w-4 text-action" />{{ LABELS[choice] || choice }}
+            </button>
+          </div>
         </div>
       </div>
 
-      <div class="mt-6 flex flex-wrap items-center gap-2">
+      <div class="mt-7 flex flex-wrap items-center gap-2">
         <button v-if="message.step" type="button" class="outline-button press" @click="go(-1)">Back</button>
-        <button type="submit" :disabled="busy || !canGoOn"
-          class="press h-11 rounded-md bg-action px-5 font-medium text-on-action hover:bg-action-deep disabled:opacity-50">
+        <button type="submit" :disabled="busy || !canGoOn" class="primary-button press">
           {{ isLast ? (picked.length ? 'See schemes' : 'None of these') : 'Next' }}
         </button>
-        <button v-if="step.field !== 'state'" type="button" class="press h-11 px-3 text-soft underline hover:text-ink" :disabled="busy" @click="skip">Skip</button>
+        <button v-if="step.field !== 'state'" type="button" class="press h-11 rounded-xl px-3 text-soft underline hover:text-ink" :disabled="busy" @click="skip">Skip</button>
       </div>
     </form>
   </section>
@@ -53,6 +61,7 @@
 <script setup>
 import { computed, nextTick, onMounted, ref } from 'vue'
 import axios from 'axios'
+import Icon from './Icon.vue'
 import { API_URL } from '../api'
 
 const STEPS = [
@@ -78,6 +87,7 @@ const answers = computed(() => props.message.answers)
 const options = ref(null)
 const failed = ref(false)
 const error = ref('')
+const card = ref(null)
 const heading = ref(null)
 const field = ref(null)
 const headingId = `question-${Math.random().toString(36).slice(2)}`
@@ -109,6 +119,8 @@ onMounted(load)
 async function focusStep() {
   await nextTick()
   ;(field.value || heading.value)?.focus({ preventScroll: true })
+  // A longer question can reach below the question box, so bring all of it into view.
+  card.value?.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })
 }
 
 function isPicked(choice) {

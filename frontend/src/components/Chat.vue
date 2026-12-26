@@ -1,26 +1,26 @@
 <template>
   <div class="flex h-full">
-    <ChatSidebar class="w-64 flex-none border-r border-line max-lg:hidden" v-bind="sidebar" v-on="sidebarEvents" />
+    <ChatSidebar class="w-72 flex-none border-r border-rail-line max-lg:hidden" v-bind="sidebar" v-on="sidebarEvents" />
     <dialog ref="drawer" class="drawer" aria-label="Your chats" @click.self="closeDrawer">
       <ChatSidebar v-bind="sidebar" v-on="sidebarEvents">
         <!-- These are in the header on larger screens. -->
         <div class="flex gap-2">
-          <button type="button" class="outline-button press flex-1" @click="toggleTheme">{{ theme === 'dark' ? 'Light' : 'Dark' }} mode</button>
-          <button type="button" class="outline-button press flex-1" :disabled="!canEnd" @click="endChat(); closeDrawer()">End chat</button>
+          <button type="button" class="press h-11 flex-1 rounded-xl border border-rail-line bg-rail-hover font-medium text-rail-ink" @click="toggleTheme">{{ theme === 'dark' ? 'Light' : 'Dark' }} mode</button>
+          <button type="button" class="press h-11 flex-1 rounded-xl border border-rail-line bg-rail-hover font-medium text-rail-ink disabled:opacity-50" :disabled="!canEnd" @click="endChat(); closeDrawer()">End chat</button>
         </div>
       </ChatSidebar>
     </dialog>
 
     <div class="flex min-w-0 flex-1 flex-col">
-    <header class="flex min-h-14 flex-none items-center gap-1 border-b border-line px-2 pb-1.5 pt-[max(0.375rem,env(safe-area-inset-top))] lg:px-5">
-      <button type="button" class="icon-button press text-soft hover:bg-panel hover:text-ink lg:hidden" aria-label="Open chat list" @click="drawer.showModal()">
+    <header class="flex min-h-16 flex-none items-center gap-1.5 border-b border-line px-2 pb-1.5 pt-[max(0.375rem,env(safe-area-inset-top))] lg:px-6">
+      <button type="button" class="icon-button press text-soft hover:bg-sunken hover:text-ink lg:hidden" aria-label="Open chat list" @click="drawer.showModal()">
         <Icon name="menu" />
       </button>
       <div class="flex min-w-0 flex-1 items-center">
         <RenameInput v-if="renaming === 'header'" class="max-w-md" :title="nameOf(active)"
           @save="renameChat(active.id, $event)" @cancel="renaming = null" />
         <template v-else>
-          <h1 class="truncate font-semibold">
+          <h1 class="truncate font-display text-[1.0625rem] font-semibold tracking-[-0.01em]">
             <template v-if="isEmpty && !active.title"><span class="lg:hidden">Scheme Assistant</span><span class="max-lg:hidden">New chat</span></template>
             <template v-else>{{ nameOf(active) }}</template>
           </h1>
@@ -30,15 +30,16 @@
           </button>
         </template>
       </div>
-      <button type="button" class="icon-button press text-soft hover:bg-panel hover:text-ink max-sm:hidden" @click="toggleTheme" :aria-label="themeLabel" :title="themeLabel">
+      <div class="segmented" role="group" aria-label="Question language">
+        <span class="thumb" :style="{ transform: speechLang === 'mr-IN' ? 'translateX(100%)' : 'none' }" aria-hidden="true"></span>
+        <button v-for="language in LANGUAGES" :key="language.code" type="button" :aria-pressed="speechLang === language.code"
+          @click="speechLang = language.code">{{ language.name }}</button>
+      </div>
+      <button type="button" class="icon-button press text-soft hover:bg-sunken hover:text-ink max-sm:hidden" @click="toggleTheme" :aria-label="themeLabel" :title="themeLabel">
         <Icon :name="theme === 'dark' ? 'sun' : 'moon'" />
       </button>
-      <select v-model="speechLang" aria-label="Question language" class="h-11 flex-none rounded-md bg-transparent px-2 text-base hover:bg-panel">
-        <option value="en-IN">English</option>
-        <option value="mr-IN">मराठी</option>
-      </select>
-      <button type="button" class="outline-button press ml-1 max-sm:hidden" :disabled="!canEnd" @click="endChat">End chat</button>
-      <button v-if="!isEmpty" type="button" class="icon-button press text-soft hover:bg-panel hover:text-ink lg:hidden" aria-label="New chat" title="New chat" @click="newChat">
+      <button type="button" class="outline-button press max-sm:hidden" :disabled="!canEnd" @click="endChat">End chat</button>
+      <button v-if="!isEmpty" type="button" class="icon-button press text-soft hover:bg-sunken hover:text-ink lg:hidden" aria-label="New chat" title="New chat" @click="newChat">
         <Icon name="plus" />
       </button>
     </header>
@@ -47,53 +48,64 @@
       <!-- Floats over the page, so nothing moves when it appears. -->
       <div role="status" class="pointer-events-none absolute inset-x-0 top-3 z-10 flex justify-center">
         <Transition name="toast">
-          <div v-if="deleted" class="pointer-events-auto flex items-center gap-2 rounded-md bg-ink pl-4 pr-1 text-page shadow-lg">
+          <div v-if="deleted" class="pointer-events-auto flex items-center gap-1 rounded-full bg-ink pl-5 pr-1.5 text-page shadow-float">
             Chat deleted
-            <button type="button" class="press h-11 px-3 font-semibold underline" @click="undoDelete">Undo</button>
+            <button type="button" class="press h-11 rounded-full px-3 font-semibold underline" @click="undoDelete">Undo</button>
           </div>
         </Transition>
       </div>
 
       <div v-if="isEmpty" class="scroller h-full overflow-y-auto">
-        <section class="mx-auto max-w-2xl px-5 py-10 sm:py-[14vh]">
-          <h2 class="text-2xl font-semibold tracking-[-0.015em] sm:text-[1.75rem]">What do you need help with?</h2>
-          <p class="mt-2 text-soft">Say who you are, where you live or what you need.</p>
-          <Composer ref="composer" v-model="question" class="mt-6" v-bind="composerState" @send="ask(question)" @speak="toggleListening" />
+        <section class="mx-auto grid min-h-full w-full max-w-2xl content-start px-5 pb-10 pt-3 xl:max-w-6xl xl:grid-cols-[minmax(0,34rem)_minmax(0,1fr)] xl:content-center xl:items-center xl:gap-x-8 xl:px-10 xl:py-10">
+          <SeedHead class="h-[clamp(10rem,30vh,16rem)] xl:order-2 xl:aspect-[5/4] xl:h-auto xl:max-h-[72vh] xl:w-full" :state="seedState" />
 
-          <div class="mt-6 flex flex-col items-start justify-between gap-3 rounded-lg bg-panel p-4 sm:flex-row sm:items-center">
-            <div>
-              <h3 class="font-semibold">Not sure what you can get?</h3>
-              <p class="text-sm text-soft">Answer up to 6 short questions and see the schemes that fit you.</p>
+          <div class="xl:order-1">
+            <h2 class="display text-[2rem] sm:text-[2.5rem]">What do you need help with?</h2>
+            <p class="mt-3 text-lg text-soft">Say who you are, where you live or what you need.</p>
+            <Composer ref="composer" v-model="question" class="mt-7" v-bind="composerState" @send="ask(question)" @speak="toggleListening" />
+
+            <div class="mt-5 flex flex-col items-start justify-between gap-4 rounded-2xl bg-tint p-5 sm:flex-row sm:items-center">
+              <div>
+                <h3 class="font-semibold">Not sure what you can get?</h3>
+                <p class="mt-0.5 text-sm text-soft">Answer up to 6 short questions and see the schemes that fit you.</p>
+              </div>
+              <button type="button" class="primary-button press" :disabled="!!loadingId" @click="startCheck()">Check my eligibility</button>
             </div>
-            <button type="button" class="press h-11 flex-none rounded-md bg-action px-4 font-medium text-on-action hover:bg-action-deep disabled:opacity-50"
-              :disabled="!!loadingId" @click="startCheck()">Check my eligibility</button>
-          </div>
 
-          <h3 class="mt-10 text-sm font-medium text-soft">Examples</h3>
-          <ul class="mt-2 border-t border-line">
-            <li v-for="example in EXAMPLES" :key="example.question" class="border-b border-line">
-              <button type="button" :disabled="!!loadingId" @click="ask(example.question)"
-                class="flex min-h-12 w-full flex-col justify-between gap-x-6 px-2 py-3 text-left transition-colors duration-150 hover:bg-panel active:bg-panel disabled:opacity-50 sm:flex-row sm:items-center">
-                <span class="font-medium">{{ example.question }}</span>
-                <span class="text-sm text-soft">{{ example.hint }}</span>
-              </button>
-            </li>
-          </ul>
-          <p class="mt-6 text-sm text-soft">Collected in July 2026. Check the official page before you apply.</p>
+            <h3 class="mt-9 text-sm font-medium text-soft">Examples</h3>
+            <ul class="mt-2.5 divide-y divide-line overflow-hidden rounded-2xl border border-line bg-panel shadow-soft">
+              <li v-for="example in EXAMPLES" :key="example.question">
+                <button type="button" :disabled="!!loadingId" @click="ask(example.question)"
+                  class="example flex min-h-12 w-full items-center gap-3 px-4 py-3 text-left transition-colors duration-150 hover:bg-sunken active:bg-sunken disabled:opacity-50">
+                  <span class="flex min-w-0 flex-1 flex-col justify-between gap-x-6 sm:flex-row sm:items-center">
+                    <span class="font-medium">{{ example.question }}</span>
+                    <span class="text-sm text-soft sm:whitespace-nowrap">{{ example.hint }}</span>
+                  </span>
+                  <Icon name="right" class="!h-4 !w-4 text-edge" />
+                </button>
+              </li>
+            </ul>
+            <p class="mt-6 text-sm text-soft">
+              Each point is one of the {{ SCHEME_COUNT.toLocaleString('en-IN') }} schemes. Collected in {{ COLLECTED }}. Check the official page before you apply.
+            </p>
+          </div>
         </section>
       </div>
 
       <div v-else class="flex h-full">
         <section class="flex min-w-0 flex-col" :class="hasBoard ? 'w-[40%] flex-none' : 'flex-1'" aria-label="Conversation">
           <div ref="chatWindow" class="scroller flex-1 overflow-y-auto">
-            <div ref="messageList" class="mx-auto max-w-3xl space-y-8 px-4 py-6 sm:px-6" aria-live="polite">
+            <div ref="messageList" class="mx-auto max-w-3xl space-y-8 px-4 py-7 sm:px-6" aria-live="polite">
               <ChatMessage v-for="(message, i) in active.messages" :key="`${active.id}-${i}`" :message="message" :busy="!!loadingId || !!active.ended"
                 v-show="!(active.ended && message.type === 'form')"
                 :wide="wide" :on-board="message === boardMessage"
                 :latest="i === active.messages.length - 1"
                 @ask="ask" @retry="retry" @show="boardIndex = i" @check="startCheck" @checked="checkEligibility" @changed="saveChats" />
-              <div v-if="isLoading" role="status">
-                <p class="text-soft">{{ slow ? 'Still working. The first answer can take a minute or two.' : 'Searching the schemes…' }}</p>
+              <div v-if="isLoading" role="status" class="rise-in">
+                <p class="flex items-center gap-3">
+                  <SeedHead small :count="300" state="searching" class="h-10 w-10 flex-none" />
+                  <span class="shimmer">{{ slow ? 'Still working. The first answer can take a minute or two.' : 'Searching the schemes…' }}</span>
+                </p>
                 <Skeleton v-if="!wide" class="mt-4" />
               </div>
             </div>
@@ -101,19 +113,19 @@
           <div v-if="active.ended" role="status" class="mx-auto flex w-full max-w-3xl flex-wrap items-center gap-2 border-t border-line px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 sm:px-6 sm:pb-5">
             <p class="mr-auto text-soft">This chat has ended.</p>
             <button type="button" class="outline-button press" @click="continueChat">Continue it</button>
-            <button type="button" class="press h-11 rounded-md bg-action px-4 font-medium text-on-action hover:bg-action-deep" @click="newChat">New chat</button>
+            <button type="button" class="primary-button press" @click="newChat">New chat</button>
           </div>
           <Composer v-else ref="composer" v-model="question" v-bind="composerState" @send="ask(question)" @speak="toggleListening"
             class="mx-auto w-full max-w-3xl px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-2 sm:px-5 sm:pb-5" />
         </section>
 
-        <section v-if="hasBoard" ref="board" class="scroller min-w-0 flex-1 overflow-y-auto border-l border-line px-6 py-6" aria-label="Schemes">
+        <section v-if="hasBoard" ref="board" class="scroller min-w-0 flex-1 overflow-y-auto border-l border-line bg-panel px-8 py-7" aria-label="Schemes">
           <div class="max-w-4xl">
             <Skeleton v-if="isLoading" />
             <template v-else>
-              <h2 class="mb-4 text-lg font-semibold">{{ boardMessage.schemes.length }} {{ boardMessage.schemes.length === 1 ? 'scheme' : 'schemes' }}</h2>
+              <h2 class="display mb-5 text-2xl"><span class="tabular-nums">{{ boardMessage.schemes.length }}</span> {{ boardMessage.schemes.length === 1 ? 'scheme' : 'schemes' }}</h2>
               <SchemeList :key="`${active.id}-${active.messages.indexOf(boardMessage)}`" :message="boardMessage" :busy="!!loadingId || !!active.ended" @ask="ask" />
-              <p class="mt-6 text-sm text-soft">Collected in July 2026. Check the official page before you apply.</p>
+              <p class="mt-6 text-sm text-soft">Collected in {{ COLLECTED }}. Check the official page before you apply.</p>
             </template>
           </div>
         </section>
@@ -132,8 +144,10 @@ import Icon from './Icon.vue'
 import Composer from './Composer.vue'
 import RenameInput from './RenameInput.vue'
 import SchemeList from './SchemeList.vue'
+import SeedHead from './SeedHead.vue'
 import Skeleton from './Skeleton.vue'
 import { API_URL } from '../api'
+import { COLLECTED, SCHEME_COUNT } from '../dataset'
 import { theme, toggleTheme } from '../theme'
 
 const STORAGE_KEY = 'scheme_assistant_chats'
@@ -141,6 +155,10 @@ const EXAMPLES = [
   { question: 'Schemes for farmers in Bihar', hint: 'For one state' },
   { question: 'Compare farmer schemes in Bihar and Maharashtra', hint: 'To compare states' },
   { question: 'Central schemes for widows', hint: 'For the whole country' }
+]
+const LANGUAGES = [
+  { code: 'en-IN', name: 'English' },
+  { code: 'mr-IN', name: 'मराठी' }
 ]
 
 const chats = ref(loadChats())
@@ -396,6 +414,8 @@ const listening = ref(false)
 const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition
 const recognition = SpeechRecognition ? new SpeechRecognition() : null
 const composerState = computed(() => ({ busy: !!loadingId.value, listening: listening.value, canSpeak: !!recognition }))
+// The seed head on the first screen stirs as a question is typed, and ripples while it listens.
+const seedState = computed(() => (listening.value ? 'listening' : question.value.trim() ? 'typing' : 'idle'))
 if (recognition) {
   recognition.onresult = (event) => ask(event.results[0][0].transcript, true)
   recognition.onstart = () => (listening.value = true)
