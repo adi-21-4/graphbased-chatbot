@@ -706,8 +706,7 @@ backend/
   requirements.txt     Python packages
   .env, .env.example   Your settings, and a blank copy
   schemes.json         The built data. Not in Git, rebuild it with build_schemes.py
-  data/                The source file and saved vectors. Not in Git. data/umang holds 11 files from an early
-                       trial, which nothing uses
+  data/                The source file and saved vectors. Not in Git
   tests/               Unit tests
 
 frontend/
@@ -749,7 +748,6 @@ Top folder
   README.md              Setup, data and API
   brains.txt             This file
   .vscode/tasks.json     What Ctrl+Shift+B runs
-  package.json           Leftover styling packages. The frontend has its own
 
 
 19. KNOWN LIMITS
