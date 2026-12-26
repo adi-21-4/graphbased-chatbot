@@ -1,0 +1,23 @@
+{
+  "pm-kisan": {
+    "exclusions": "- Institutional land holders.\n- Families where any member holds or held a constitutional post, or is or was a minister, MP, MLA, MLC, mayor or district panchayat chairperson.\n- Families where any member is a serving or retired government employee (except Multi Tasking Staff, Class IV and Group D).\n- Families where any member gets a pension of ₹10,000 or more a month (same exceptions).\n- Families where any member paid income tax in the last assessment year.\n- Families of practising doctors, engineers, lawyers, chartered accountants and architects.\n- Non-resident Indians.",
+    "note": "Land must normally have been in the family's name by 1 February 2019.",
+    "verified_source": "https://pmkisan.gov.in/Documents/RevisedPM-KISANOperationalGuidelines(English).pdf",
+    "verified": "2026-12-26"
+  },
+  "mvpy-bihar": {
+    "benefits": "- A monthly pension of ₹1,100 for people aged 60 or above.",
+    "note": "myScheme still shows the older amounts of ₹400 and ₹500. The state pension department's site says ₹1,100.",
+    "verified_source": "https://www.sspmis.bihar.gov.in/about.jsp",
+    "verified": "2026-12-26"
+  },
+  "pmjjby": {
+    "verified_source": "https://financialservices.gov.in/pradhan-mantri-jeevan-jyoti-bima-yojana-pmjjby",
+    "verified": "2026-12-26"
+  },
+  "mmlby": {
+    "exclusions": "- Families where any member pays income tax.\n- Families where any member is a regular government employee or gets a pension after retiring from government service.\n- Other exclusions apply. See the official site.",
+    "verified_source": "https://pune.gov.in/en/scheme/mukhyamantri-majhi-ladki-bahin-yojana/",
+    "verified": "2026-12-26"
+  }
+}

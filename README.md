@@ -8,18 +8,18 @@ A chatbot that answers questions about Indian government schemes. The schemes ar
 - Light and dark mode: use the moon or sun button at the top. It follows your computer's setting until you choose.
 - Works without the LLM too, using a simpler keyword search.
 
-> **The dataset is sample data.** Don't use it to decide whether someone qualifies for a scheme. See [Dataset](#dataset).
+> **Confirm on the official page before applying.** The 4,687 schemes are real, but they were collected in July 2026 and only 4 have been checked by hand since. See [Dataset](#dataset).
 
 Example questions:
 
 | Type | Example |
 | --- | --- |
-| Find schemes | `schemes for farmers in Patna` |
+| Find schemes | `schemes for farmers in Bihar` |
 | Describe yourself | `I'm a widow and need money` |
 | Count | `how many schemes are available in maharashtra` |
 | Compare | `compare farmer schemes in bihar and maharashtra` |
 | Rank | `which department has the most schemes` |
-| One scheme | `who founded the second one` |
+| One scheme | `what documents do I need for the second one` |
 
 ## How it works
 
@@ -34,20 +34,20 @@ Question
 3. Answer   LLM writes a short reply from the rows; the schemes are listed under it
 ```
 
-For `schemes for farmers in Patna`, the plan is:
+For `schemes for farmers in Bihar`, the plan is:
 
 ```json
-{ "action": "search", "tags": ["Farmer"], "locations": ["Patna"], "department": "", "run_by": "", "scheme_name": "", "group_by": "", "keywords": "" }
+{ "action": "search", "tags": ["Farmer"], "locations": ["Bihar"], "department": "", "run_by": "", "scheme_name": "", "group_by": "", "keywords": "" }
 ```
 
-**Answers come from the graph, not the CSV.** The CSV is only read by the import script. The LLM sees just the few rows Neo4j returns.
+**Answers come from the graph, not the data files.** Those are only read by the import script. The LLM sees just the few rows Neo4j returns.
 
 **The LLM never writes Cypher.** Tags, places and departments must be values that exist in the graph, so it can't search for something made up or change the data.
 
 **Some replies are written by code, not the LLM,** because a small model tends to invent details in these cases:
 
 - Nothing matched.
-- The question asks for something the data lacks, such as documents or eligibility.
+- The question asks for documents, eligibility, amounts or how to apply. The scheme's own text is copied, with its date and official link.
 - Schemes only match part of the question. The closest are listed first, with a count for each part.
 - The question is not about schemes.
 
@@ -89,13 +89,19 @@ Then enter your Neo4j password in `backend\.env`.
 npm --prefix frontend install
 ```
 
-**3. Load the data,** with Neo4j running
+**3. Build the data.** The first run downloads 17 MB.
+
+```powershell
+backend\venv\Scripts\python backend\build_schemes.py
+```
+
+**4. Load the data,** with Neo4j running
 
 ```powershell
 backend\venv\Scripts\python backend\import_schemes.py
 ```
 
-**4. Optional: download the LLM**
+**5. Optional: download the LLM**
 
 ```powershell
 ollama pull qwen2.5-coder:7b
@@ -121,45 +127,40 @@ Then open <http://localhost:5173>.
 
 ## Dataset
 
-`backend/dataset.csv` has 453 schemes, one per row:
+`build_schemes.py` makes `backend/schemes.json`: 4,687 schemes, 680 central and 4,007 from 36 states and union territories.
 
-| Column | Example |
+**Source:** [Indian Government Schemes Dataset 2026](https://huggingface.co/datasets/smartduketech/indian-government-schemes-2025) by SmartDuke Technologies ([schemefit.com](https://schemefit.com)), licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). They collected it from [myscheme.gov.in](https://www.myscheme.gov.in) in July 2026. Changes made here: tidied text, new tags, repeats removed and the corrections below.
+
+| Field | Example |
 | --- | --- |
-| `schemeName` | National Youth Apprenticeship Scheme (must be unique) |
-| `schemeBy` | Central, State, District, Municipal, Taluka or Private |
-| `schemeLocation` | `National`, `Bihar` or `Patna, Bihar` |
-| `foundedBy` | Ministry of Education |
-| `departmentName` | Education Department |
-| `Beneficiary` | Individual, Family, or Individual / Group |
-| `schemeObjective` | To encourage meritorious students to continue their education |
-| `description` | Free text |
-| `tags` | `Merit, Student, Scholarship, Urban` |
+| `name`, `objective` | Pradhan Mantri Kisan Samman Nidhi (PM-KISAN) |
+| `level`, `location` | `Central` and `National`, or `State` and `Bihar` |
+| `government`, `department` | Government of Bihar, Social Welfare Department |
+| `eligibility`, `benefits`, `documents`, `apply` | Copied from the source |
+| `link`, `source`, `collected` | Official link, myScheme page, date collected |
+| `tags` | Assigned by rule from a fixed list in `build_schemes.py` |
+| `exclusions`, `note`, `verified`, `verified_source` | Only for schemes in `corrections.json` |
+| `machine_criteria` | Age, income, gender and caste limits read by the source's software. Not loaded into the graph. |
 
 ### Known limits
 
-The fields agree with each other, but it is still sample data that hasn't been checked against real schemes:
+- **Amounts and rules may be out of date.** For example, myScheme showed ₹400 for Bihar's old-age pension when the state site said ₹1,100.
+- **Exclusions are missing** for all but the schemes in `corrections.json`. The bot says so when asked who is eligible.
+- **`machine_criteria` can be wrong**, for example where rural and urban income limits differ. Don't decide eligibility from it without checking.
+- It has no deadlines or phone numbers.
+- myScheme's terms restrict automated copying of its site. Check with them before publishing or selling something built on this data.
 
-- **It has no eligibility rules, benefit amounts, documents, deadlines or links.** The bot says so when asked.
-- Ministries, departments and aims were assigned by rule from each scheme's topic, not looked up.
-- Descriptions are built from the other columns, so they add no new facts.
+### Correcting a scheme
 
-The original 500-row file had many contradictions, such as fishing schemes under the Ministry of Education. It is still in the git history. 47 rows that became repeats after the corrections were merged.
-
-Replacing it with verified data would improve answers more than a larger model would.
+Add it to `backend/corrections.json` under its `id`, with the official page you checked in `verified_source` and the date in `verified`. Then build and import again, and restart the backend.
 
 ### Updating the data
 
-Edit `dataset.csv`, run the import again, then restart the backend:
+To get a newer copy of the source, delete `backend/data/smartduke/Schemes.csv` before building.
 
-```powershell
-backend\venv\Scripts\python backend\import_schemes.py
-```
+Importing makes the graph match the file, so anything no longer in the file is deleted from the graph. If a load fails part-way, the graph is left as it was.
 
-Each scheme's links are rebuilt from its row. If the load fails part-way, the graph's data is left as it was.
-
-Schemes no longer in the CSV are relabelled `RetiredScheme`, which the app ignores. To delete them for good, along with nodes nothing links to, add `--prune`.
-
-To compare the graph with the CSV without changing anything:
+To compare the graph with the file without changing anything:
 
 ```powershell
 backend\venv\Scripts\python backend\import_schemes.py --check
@@ -167,19 +168,19 @@ backend\venv\Scripts\python backend\import_schemes.py --check
 
 ## Graph model
 
-A `Scheme` node holds its `name`, `objective` and `description`. Everything searches filter on is a separate, shared node:
+A `Scheme` node holds the scheme's text: objective, eligibility, benefits, documents, how to apply and links. Everything searches filter on is a separate, shared node:
 
-| Relationship | From → to | CSV column |
+| Relationship | From → to | Field |
 | --- | --- | --- |
 | `HAS_TAG` | `Scheme` → `Tag`, one per tag | `tags` |
-| `HAS_LOCATION` | `Scheme` → `Location` | `schemeLocation` |
-| `PART_OF` | `Location` → `Location` | `schemeLocation` |
-| `LIES_UNDER` | `Scheme` → `Department` | `departmentName` |
-| `IS_UNDER` | `Scheme` → `SchemeBy` | `schemeBy` |
-| `FOUNDED_BY` | `Scheme` → `Founder` | `foundedBy` |
-| `BENEFITS` | `Scheme` → `Beneficiary` | `Beneficiary` |
+| `HAS_LOCATION` | `Scheme` → `Location` | `location` |
+| `PART_OF` | `Location` → `Location` | `location` |
+| `LIES_UNDER` | `Scheme` → `Department` | `department` |
+| `IS_UNDER` | `Scheme` → `SchemeBy` | `level` |
+| `FOUNDED_BY` | `Scheme` → `Founder` | `government` |
+| `BENEFITS` | `Scheme` → `Beneficiary` | `beneficiaries` |
 
-- **Places form a tree:** Patna → Bihar → National. A search for Patna also finds schemes covering all of Bihar, and counts nationwide ones separately.
+- **Places form a tree:** Bihar → National. A search for Bihar counts nationwide schemes separately. The real data has no schemes below state level.
 - **Tags include the broader group:** a scheme for widows is also tagged `Women`.
 - **A full-text index** on the scheme text finds words no tag covers, such as "boat motor".
 - A uniqueness constraint on each label prevents duplicates and speeds up lookups.
@@ -220,7 +221,7 @@ To point the frontend at another API address, set `VITE_API_URL` in `frontend/.e
   "speech_lang": "en-IN",
   "speech_mode": false,
   "history": [
-    { "question": "schemes for farmers in Patna", "answer": "...", "schemes": ["scheme name", "scheme name"] }
+    { "question": "schemes for farmers in Bihar", "answer": "...", "schemes": ["scheme name", "scheme name"] }
   ]
 }
 ```
@@ -251,8 +252,11 @@ backend/
   graph_query.py       Neo4j connection and queries
   chatbot.py           Translation and text-to-speech
   config.py            Settings from .env
+  build_schemes.py     Makes schemes.json from the published source
+  corrections.json     Facts checked by hand against official sites
   import_schemes.py    Loads and checks the data
-  dataset.csv          The schemes
+  places.py            Finds the state for a city or district
+  tests/               Run with: python -m unittest discover tests (from backend)
 frontend/
   src/style.css             Colours for light and dark mode (change the theme here)
   src/theme.js              Switches and remembers light or dark mode

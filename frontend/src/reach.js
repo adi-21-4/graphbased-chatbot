@@ -5,7 +5,7 @@ export const REACH = {
   national: { label: 'Across India' }
 }
 
-// Locations look like "Patna, Bihar", "Bihar" or "National".
+// Locations look like "Bihar" or "National". "City, State" also works.
 export function reachOf(location) {
   if (!location || location === 'National' || location === 'Pan-India') return 'national'
   return location.includes(', ') ? 'local' : 'state'

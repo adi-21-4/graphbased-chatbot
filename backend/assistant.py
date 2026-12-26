@@ -9,6 +9,7 @@ import re
 
 import llm
 from graph_query import get_vocabulary, run_read_query
+from places import find_places
 
 MAX_SCHEMES = 200
 SCHEMES_SHOWN_TO_LLM = 8
@@ -23,7 +24,7 @@ GROUPS = {
 
 TAG_MATCH = "EXISTS { (s)-[:HAS_TAG]->(:Tag {name: tag}) }"
 
-# Which schemes a place matches. Locations form a tree: Patna -> Bihar -> National.
+# Which schemes a place matches. Locations form a tree: Bihar -> National.
 WITHIN_PLACE = "EXISTS { (s)-[:HAS_LOCATION]->(:Location)-[:PART_OF*0..2]->(p:Location) WHERE p.name IN $places }"
 STATEWIDE = ("EXISTS { (s)-[:HAS_LOCATION]->(:Location {kind: 'state'})<-[:PART_OF]-(p:Location) "
              "WHERE p.name IN $places }")
@@ -67,7 +68,8 @@ Filters (leave empty when not mentioned):
 - tags: who the person is and what they need. Pick only what the user said. "elderly" is
   Senior Citizen, "crops" is Agriculture. Usually one or two tags.
   Put the most defining one first: Widow before Poor, Farmer before Senior Citizen.
-- locations: places the user named. For a comparison include both.
+- locations: places the user named. For a comparison include both. For a city or
+  district, use its state: Pune is Maharashtra.
 - department: only if the user names a department.
 - run_by: only if the user says central, state, municipal, district, taluka or private schemes.
 - scheme_name: only for details. Copy the full name from the earlier list when the user says
@@ -80,15 +82,29 @@ If the new question is a follow-up ("what about Gujarat?"), keep the earlier fil
 If it is a new topic, ignore the earlier ones.
 
 Examples:
-"schemes for farmers in Patna" -> {"action":"search","tags":["Farmer"],"locations":["Patna"],"department":"","run_by":"","scheme_name":"","group_by":"","keywords":""}
+"schemes for farmers in Bihar" -> {"action":"search","tags":["Farmer"],"locations":["Bihar"],"department":"","run_by":"","scheme_name":"","group_by":"","keywords":""}
 "I'm a widow and need money" -> {"action":"search","tags":["Widow"],"locations":[],"department":"","run_by":"","scheme_name":"","group_by":"","keywords":""}
 "health schemes for women" -> {"action":"search","tags":["Women","Health"],"locations":[],"department":"","run_by":"","scheme_name":"","group_by":"","keywords":""}
 "what documents do I need for a pension scheme" -> {"action":"search","tags":["Pension"],"locations":[],"department":"","run_by":"","scheme_name":"","group_by":"","keywords":""}
-"help to buy a boat motor in Gujarat" -> {"action":"search","tags":["Fishing"],"locations":["Gujarat"],"department":"","run_by":"","scheme_name":"","group_by":"","keywords":"boat motor"}
+"help to buy a boat motor in Gujarat" -> {"action":"search","tags":["Fisherman"],"locations":["Gujarat"],"department":"","run_by":"","scheme_name":"","group_by":"","keywords":"boat motor"}
+"how much does Atal Pension Yojana pay" -> {"action":"details","tags":[],"locations":[],"department":"","run_by":"","scheme_name":"Atal Pension Yojana","group_by":"","keywords":""}
 "number of central schemes" -> {"action":"count","tags":[],"locations":[],"department":"","run_by":"Central","scheme_name":"","group_by":"","keywords":""}
 "which department has the most schemes" -> {"action":"group","tags":[],"locations":[],"department":"","run_by":"","scheme_name":"","group_by":"department","keywords":""}
 "who won the cricket match" -> {"action":"off_topic","tags":[],"locations":[],"department":"","run_by":"","scheme_name":"","group_by":"","keywords":""}
 "hello" -> {"action":"chat","tags":[],"locations":[],"department":"","run_by":"","scheme_name":"","group_by":"","keywords":""}"""
+
+
+def _likely_departments(vocab, said):
+    """There are hundreds, too many for the prompt, so offer only those sharing a word with the question."""
+    if not re.search(r"\b(department|dept|ministry)", said):
+        return []
+    common = {"department", "dept", "ministry", "and", "government", "india"}
+    asked = {_singular(w) for w in _words(said)} - common
+
+    def shared(name):
+        return len(asked & {_singular(w) for w in _words(name)})
+
+    return sorted((d for d in vocab["departments"] if shared(d)), key=shared, reverse=True)[:30]
 
 
 def _plan_schema(vocab):
@@ -133,8 +149,38 @@ def _scheme_by_position(question, history):
     return None
 
 
+RANK_BY = {"department": "department", "ministry": "founder", "state": "location", "place": "location",
+           "location": "location"}
+RANKING = re.compile(rf"\bwhich ({'|'.join(RANK_BY)})\b.*\b(most|highest|least)\b", re.I)
+
+
+def _named_scheme(question, plan):
+    """"who is eligible for PM Kisan" names a scheme, but small models sometimes search for farmers instead."""
+    asked_about = EXACT_DATA.sub(" ", question.lower())
+    words = [w for w in re.findall(r"[a-z]{2,}", asked_about) if w not in FILLER_WORDS]
+    topics = {_singular(w) for w in _words(" ".join([*plan["tags"], *plan["locations"]]))} | SYNONYMS.keys()
+    if not words or all(_singular(w) in topics for w in words):
+        return ""
+    names = _closest_schemes(" ".join(words))
+    return names[0] if len(names) == 1 else ""
+
+
+def _use_places_said(plan, question, conversation):
+    """Small models guess a state with a similar name: Nagaland for Nagpur. Returns the words used for places."""
+    named, _ = find_places(question)
+    mentioned, words = find_places(conversation)
+    kept = [p for p in plan["locations"] if p in mentioned or (p == COUNTRY and not named)]
+    if plan["locations"] and not (kept or named) and re.search(r"\b(in|near|from|at)\b", question, re.I):
+        plan["unknown_place"] = True
+    plan["locations"] = list(dict.fromkeys([*kept, *named]))[:3]
+    return words
+
+
 def make_plan(question, history):
+    conversation = " ; ".join([question, *(t["question"] for t in history[-3:])])
+    said = conversation.lower()
     vocab = get_vocabulary()
+    vocab = {**vocab, "departments": _likely_departments(vocab, said)}
     system = (
         f"{PLAN_PROMPT}\n\nAllowed tags: {', '.join(vocab['tags'])}"
         f"\nAllowed locations: {', '.join(vocab['locations'])}"
@@ -148,13 +194,14 @@ def make_plan(question, history):
         _plan_schema(vocab),
     )
     plan["tags"] = list(dict.fromkeys(plan["tags"]))
-    plan["locations"] = list(dict.fromkeys(plan["locations"]))
-    # Small models like to guess a department from the topic, which hides good results.
-    said = " ".join([question, *(t["question"] for t in history[-3:])]).lower()
-    if not re.search(r"\b(department|dept|ministry)", said):
-        plan["department"] = ""
+    place_words = _use_places_said(plan, question, conversation)
+    if plan["action"] == "search" and EXACT_DATA.search(question) and (name := _named_scheme(question, plan)):
+        plan.update(action="details", scheme_name=name)
+    # Small models also mix up what to rank by, so use the word the user said.
+    if plan["action"] == "group" and (ranking := RANKING.search(question)):
+        plan["group_by"] = RANK_BY[ranking.group(1).lower()]
     # Keep only words the user really said and that a tag or place doesn't already cover.
-    covered = _words(" ".join([*plan["tags"], *plan["locations"], plan["department"]]))
+    covered = _words(" ".join([*plan["tags"], *plan["locations"], *place_words, plan["department"]]))
     plan["keywords"] = " ".join(
         w for w in re.findall(r"[a-z]{3,}", plan["keywords"].lower())
         if w in said and _singular(w) not in covered and w not in FILLER_WORDS)
@@ -202,17 +249,15 @@ def keyword_plan(question):
     tags = [t for t in vocab["tags"] if (re.search(rf"\b{t}s?\b", question) if len(t) == 2 else said(t))]
     tags += [tag for word, tag in SYNONYMS.items() if word in words and tag in vocab["tags"]]
     tags = [t for t in dict.fromkeys(tags) if not any(t != other and t in other for other in tags)]
-    locations = [p for p in vocab["locations"] if said(p)]
+    locations, place_words = find_places(question)
     department = next((d for d in vocab["departments"] if said(d)), "")
     run_by = next((b for b in vocab["run_by"] if re.search(rf"\b{b}\s+(government\s+)?schemes?\b", text, re.I)), "")
 
-    used = _words(" ".join([*tags, *locations, department, run_by])) | SYNONYMS.keys()
+    used = _words(" ".join([*tags, *locations, *place_words, department, run_by])) | SYNONYMS.keys()
     keywords = [w for w in words if len(w) > 2 and w not in FILLER_WORDS and w not in used]
 
-    group_by = ""
-    ranking = re.search(r"\bwhich (department|state|place|location|ministry)\b.*\b(most|highest|least)\b", text)
-    if ranking:
-        group_by = {"department": "department", "ministry": "founder"}.get(ranking.group(1), "location")
+    ranking = RANKING.search(text)
+    group_by = RANK_BY[ranking.group(1)] if ranking else ""
     action = ("group" if group_by else
               "count" if re.search(r"\b(how many|number of|count)\b", text) else "search")
     if action == "search" and not (tags or locations or department or run_by or keywords):
@@ -271,14 +316,18 @@ def _closest_schemes(name):
     wanted = _words(name)
     if not wanted:
         return []
-    names = [r["name"] for r in run_read_query("MATCH (s:Scheme) RETURN s.name AS name")]
-    exact = [n for n in names if n.lower() == name.strip().lower()]
+    schemes = run_read_query("MATCH (s:Scheme) RETURN s.name AS name, s.id AS id")
+    names = [s["name"] for s in schemes]
+    # Ids are mostly the usual abbreviation, such as "pmjjby".
+    exact = [s["name"] for s in schemes if name.strip().lower() in (s["name"].lower(), s["id"])]
     if exact:
         return exact
 
     def score(candidate):
         words = _words(candidate)
-        return len(wanted & words) / len(wanted | words)
+        # People shorten names: "PM Kisan" for "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)".
+        shortened = 0.5 if len(wanted) > 1 and wanted <= words else 0
+        return shortened + len(wanted & words) / len(wanted | words)
 
     best = max(map(score, names), default=0)
     return [n for n in names if score(n) == best] if best >= 0.5 else []
@@ -306,7 +355,9 @@ def run_plan(plan):
     if plan["action"] == "group" and plan["group_by"]:
         rel, label = GROUPS[plan["group_by"]]
         clause, params = _filters(plan)
-        cypher = (f"{clause}\nMATCH (s)-[:{rel}]->(g:{label})\n"
+        # "National" isn't a state or place anyone would compare.
+        only = "WHERE g.kind <> 'country'\n" if label == "Location" else ""
+        cypher = (f"{clause}\nMATCH (s)-[:{rel}]->(g:{label})\n{only}"
                   "RETURN g.name AS name, count(DISTINCT s) AS schemes ORDER BY schemes DESC, name LIMIT 10")
         return {"ranking_by": plan["group_by"], "highest_first": run_read_query(cypher, **params)}, [], cypher
 
@@ -342,11 +393,19 @@ def run_plan(plan):
     cypher = clause + SCHEME_DETAILS
     schemes = run_read_query(cypher, limit=MAX_SCHEMES, **params)
     if plan["action"] == "details" and len(schemes) == 1:
-        return {"scheme": schemes[0]}, schemes, cypher
+        return {"scheme": {**schemes[0], **_full_text(schemes[0]["name"])}}, schemes, cypher
     facts["examples"] = [
         {k: s[k] for k in ("name", "objective", "location")} for s in schemes[:SCHEMES_SHOWN_TO_LLM]
     ]
     return facts, schemes, cypher
+
+
+def _full_text(name):
+    """What the scheme list leaves out."""
+    fields = ("benefits", "eligibility", "exclusions", "documents", "apply_modes", "apply_steps", "link",
+              "source", "collected", "note", "verified", "verified_source")
+    found = run_read_query("MATCH (s:Scheme {name: $name}) RETURN properties(s) AS props", name=name)[0]["props"]
+    return {field: found[field] for field in fields if found.get(field)}
 
 
 # ---------- Step 3: answer ----------
@@ -365,20 +424,68 @@ topic, place or department, count and compare them, and describe one scheme."""
 OFF_TOPIC_REPLY = ("I can only help with Indian government schemes. "
                    "Try something like \"schemes for students in Karnataka\".")
 
-# Details the data doesn't have. "Which schemes apply to me" is a normal search, so it must not match.
-MISSING_DATA = re.compile(
-    r"eligib|criteria|documents?\b|paperwork|application|how (do|can|to|should)\b.*\bapply|where\b.*\bapply"
-    r"|how much|amount|deadline|last date|website|phone|helpline", re.I)
+# Questions answered by copying the scheme's own text. "Which schemes apply to me" is a normal search,
+# so it must not match.
+EXACT_DATA = re.compile(
+    r"eligib\w*|criteria|documents?\b|paperwork|application|how (do|can|to|should)\b.*\bapply|where\b.*\bapply"
+    r"|how much|amount|deadline|last date|website|phone|helpline|qualify|who can", re.I)
+SECTIONS = [
+    ("Who can apply", "eligibility", r"eligib|criteria|qualify|who can"),
+    ("Who can't apply", "exclusions", r"eligib|criteria|qualify|who can"),
+    ("Documents", "documents", r"document|paperwork"),
+    ("Benefits", "benefits", r"how much|amount"),
+    ("How to apply", "apply", r"application|\bapply"),
+]
+SECTION_LENGTH = 1500
 
 
-def _missing_data_answer(facts, schemes):
-    """Written by code: asked about documents, small models list plausible ones that aren't in the data."""
-    text = "I don't have eligibility rules, amounts, documents, deadlines or application steps for any scheme."
-    if len(schemes) == 1:
-        return f"{text} For {schemes[0]['name']}, please ask the {schemes[0]['department']}."
-    total = facts["total_matching"]
-    return (f"{text} The {total} schemes that match are listed below with their departments, "
-            "which can tell you.")
+def _cut(text):
+    return text if len(text) <= SECTION_LENGTH else text[:SECTION_LENGTH].rsplit("\n", 1)[0] + "\n(More on the official page.)"
+
+
+def _where_to_check(scheme):
+    """Every answer about one scheme says how old the facts are and where to confirm them."""
+    lines = [f"Note: {scheme['note']}"] if scheme.get("note") else []
+    if scheme.get("verified"):
+        lines.append(f"Checked on {scheme['verified']} against {scheme['verified_source']}")
+    else:
+        lines.append(f"Collected on {scheme['collected']}, so please confirm before applying: {scheme['source']}")
+    if scheme.get("link"):
+        lines.append(f"Official link: {scheme['link']}")
+    return "\n".join(lines)
+
+
+def _exact_answer(question, scheme):
+    """Written by code: asked about documents or amounts, small models add plausible ones that aren't there."""
+    text = {field: scheme.get(field, "") for field in ("eligibility", "exclusions", "benefits")}
+    text["documents"] = "\n".join(f"- {d}" for d in scheme.get("documents", []))
+    text["apply"] = "\n".join(f"{mode}:\n{steps}" if mode else steps for mode, steps in
+                              zip(scheme.get("apply_modes", []), scheme.get("apply_steps", [])))
+    parts = [scheme["name"]]
+    for title, field, asked in SECTIONS:
+        if re.search(asked, question, re.I):
+            if text[field]:
+                parts.append(f"{title}:\n{_cut(text[field])}")
+            elif field == "exclusions":
+                parts.append("My data doesn't list who is excluded, so check the official page.")
+            else:
+                parts.append(f"{title}: not in my data.")
+    if len(parts) == 1:
+        parts.append("I don't have deadlines or phone numbers. The official page is the best place to check.")
+    return "\n\n".join([*parts, _where_to_check(scheme)])
+
+
+def _which_scheme(facts):
+    return (f"That depends on the scheme, and {facts['total_matching']} match. "
+            "Ask about one of the schemes below, e.g. \"documents for the first one\".")
+
+
+def _for_llm(facts):
+    facts = {k: v for k, v in facts.items() if k != "unmatched"}
+    if "scheme" in facts:
+        keep = ("name", "objective", "department", "location", "founder", "benefits", "eligibility")
+        facts["scheme"] = {k: str(facts["scheme"][k])[:900] for k in keep if facts["scheme"].get(k)}
+    return facts
 
 
 def _write_answer(question, facts):
@@ -421,7 +528,8 @@ def _plain_answer(facts):
     """A reply without the LLM."""
     if "scheme" in facts:
         s = facts["scheme"]
-        return f"{s['name']}: {s['objective']}. Run by the {s['department']} ({s['location']}), founded by {s['founder']}."
+        text = f"{s['name']}: {s['objective'].rstrip('.')}. Run by the {s['department']} ({s['location']})."
+        return f"{text}\n\n{_where_to_check(s)}"
     if "highest_first" in facts:
         return "\n".join(f"{r['name']}: {r['schemes']}" for r in facts["highest_first"])
     text = f"I found {facts['total_matching']} matching schemes."
@@ -441,13 +549,16 @@ def _reply(question, facts, schemes, use_llm):
     if "problem" in facts or facts.get("total_matching") == 0 or facts.get("highest_first") == []:
         # With no rows to work from, a small model invents schemes, so don't ask it.
         return _nothing_found(facts)
-    if schemes and MISSING_DATA.search(question):
-        return _missing_data_answer(facts, schemes)
+    if schemes and EXACT_DATA.search(question):
+        if "scheme" not in facts and len(schemes) == 1:
+            facts["scheme"] = {**schemes[0], **_full_text(schemes[0]["name"])}
+        return _exact_answer(question, facts["scheme"]) if "scheme" in facts else _which_scheme(facts)
     if "partial_matches" in facts:
         return _partial_answer(facts, schemes)
     if use_llm:
         try:
-            return _write_answer(question, {k: v for k, v in facts.items() if k != "unmatched"})
+            reply = _write_answer(question, _for_llm(facts))
+            return f"{reply}\n\n{_where_to_check(facts['scheme'])}" if "scheme" in facts else reply
         except llm.LLMUnavailable as e:
             print("LLM could not write the answer:", e)
     return _plain_answer(facts)
@@ -474,7 +585,9 @@ def answer_question(question, history, use_llm=True):
 
     facts, schemes, cypher = run_plan(plan)
     # Checked against the original question: a scheme's own name may contain words like "application".
-    reply = _reply(question if MISSING_DATA.search(question) else llm_question, facts, schemes, use_llm)
+    reply = _reply(question if EXACT_DATA.search(question) else llm_question, facts, schemes, use_llm)
     if facts.get("unmatched"):
         reply = f"Nothing in my data mentions '{facts['unmatched']}', so this is a broader search. {reply}"
+    if plan.get("unknown_place") and "scheme" not in facts:
+        reply = f"I couldn't tell which state you mean, so this isn't limited to one. Add the state's name. {reply}"
     return {"answer": reply, "schemes": schemes, "cypher": cypher}

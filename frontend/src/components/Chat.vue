@@ -70,7 +70,7 @@
               </button>
             </li>
           </ul>
-          <p class="mt-6 text-sm text-soft">This is sample data. Check with the department before you apply.</p>
+          <p class="mt-6 text-sm text-soft">Collected in July 2026. Check the official page before you apply.</p>
         </section>
       </div>
 
@@ -97,7 +97,7 @@
             <template v-else>
               <h2 class="mb-4 text-lg font-semibold">{{ boardMessage.schemes.length }} {{ boardMessage.schemes.length === 1 ? 'scheme' : 'schemes' }}</h2>
               <SchemeList :key="`${active.id}-${active.messages.indexOf(boardMessage)}`" :message="boardMessage" :busy="!!loadingId" @ask="ask" />
-              <p class="mt-6 text-sm text-soft">This is sample data. Check with the department before you apply.</p>
+              <p class="mt-6 text-sm text-soft">Collected in July 2026. Check the official page before you apply.</p>
             </template>
           </div>
         </section>
@@ -122,8 +122,8 @@ import { theme, toggleTheme } from '../theme'
 const API_URL = import.meta.env.VITE_API_URL || 'http://127.0.0.1:5000'
 const STORAGE_KEY = 'scheme_assistant_chats'
 const EXAMPLES = [
-  { question: 'Schemes for farmers in Patna', hint: 'For one city or district' },
-  { question: 'Compare farmer schemes in Bihar and Maharashtra', hint: 'For a whole state' },
+  { question: 'Schemes for farmers in Bihar', hint: 'For one state' },
+  { question: 'Compare farmer schemes in Bihar and Maharashtra', hint: 'To compare states' },
   { question: 'Central schemes for widows', hint: 'For the whole country' }
 ]
 

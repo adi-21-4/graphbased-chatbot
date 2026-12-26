@@ -40,7 +40,7 @@ def clean_history(raw):
             history.append({
                 "question": str(turn["question"])[:300],
                 "answer": str(turn.get("answer") or ""),
-                "schemes": [str(n)[:150] for n in schemes[:5]] if isinstance(schemes, list) else [],
+                "schemes": [str(n)[:400] for n in schemes[:5]] if isinstance(schemes, list) else [],
             })
     return history[-3:]
 

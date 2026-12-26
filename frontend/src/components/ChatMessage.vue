@@ -12,7 +12,8 @@
   </div>
 
   <div v-else>
-    <p class="max-w-[65ch] whitespace-pre-wrap leading-relaxed [overflow-wrap:anywhere]">{{ message.text }}</p>
+    <p class="max-w-[65ch] whitespace-pre-wrap leading-relaxed [overflow-wrap:anywhere]"><template v-for="(part, i) in parts" :key="i"><a
+      v-if="i % 2" :href="part" target="_blank" rel="noopener noreferrer" class="text-action underline">{{ part }}</a><template v-else>{{ part }}</template></template></p>
     <p v-if="message.mode === 'basic'" class="mt-2 text-sm text-soft">Basic search: the AI model is still loading or isn't available.</p>
 
     <template v-if="message.schemes?.length">
@@ -29,8 +30,12 @@
 </template>
 
 <script setup>
+import { computed } from 'vue'
 import SchemeList from './SchemeList.vue'
 
-defineProps({ message: Object, busy: Boolean, wide: Boolean, onBoard: Boolean })
+const props = defineProps({ message: Object, busy: Boolean, wide: Boolean, onBoard: Boolean })
 defineEmits(['ask', 'retry', 'show'])
+
+// Splitting on a captured group puts the links at the odd positions.
+const parts = computed(() => (props.message.text || '').split(/(https?:\/\/\S+)/))
 </script>
